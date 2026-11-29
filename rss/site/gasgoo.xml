@@ -4,15 +4,79 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 29 Nov 2026 06:30:54 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 06:44:21 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>E周看点｜理想汽车自由现金流转正；小米汽车释放入局英国信号</title>
+<link>https://m.gasgoo.com/news/70479496.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479496.html</guid>
+<pubDate>Sun, 29 Nov 2026 17:35:04 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>小智一周要闻 | 小鹏IRON明年下半年全球上市；智元与蓝思科技达成合作</title>
+<link>https://m.gasgoo.com/news/70479339.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479339.html</guid>
+<pubDate>Sun, 29 Nov 2026 15:45:37 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>吉利，用设计为品牌修筑护城河</title>
+<link>https://m.gasgoo.com/news/70479499.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479499.html</guid>
+<pubDate>Sun, 29 Nov 2026 13:23:15 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>魏建军：现在汽车贬值速度太离谱</title>
+<link>https://m.gasgoo.com/news/70479534.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479534.html</guid>
+<pubDate>Sun, 29 Nov 2026 09:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>李想又带头掀桌了</title>
+<link>https://m.gasgoo.com/news/70479533.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479533.html</guid>
+<pubDate>Sun, 29 Nov 2026 09:36:21 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>小鹏科技日：VLA进化、IRON量产、Robotaxi提速</title>
+<link>https://m.gasgoo.com/news/70479506.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479506.html</guid>
+<pubDate>Sun, 29 Nov 2026 09:27:22 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>上汽集团携多款智电新车亮相2026广州国际车展</title>
 <link>https://m.gasgoo.com/news/70479504.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70479504.html</guid>
 <pubDate>Sat, 28 Nov 2026 21:11:49 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>900V超级电混旗舰大七座SUV领克900L开启预售</title>
+<link>https://m.gasgoo.com/news/70479550.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479550.html</guid>
+<pubDate>Sat, 28 Nov 2026 21:09:19 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>一汽奥迪携由奥迪Q9领衔的全新豪华产品矩阵亮相2026广州国际汽车展览会</title>
+<link>https://m.gasgoo.com/news/70479551.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479551.html</guid>
+<pubDate>Sat, 28 Nov 2026 14:14:55 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
@@ -25,106 +89,42 @@
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>AI赋能 标准筑基 生态共创——2026汽车行业数智创新与发展论坛在成果与共识中落下帷幕</title>
-<link>https://m.gasgoo.com/news/70479455.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479455.html</guid>
-<pubDate>Sat, 28 Nov 2026 10:06:50 +0800</pubDate>
+<title>广汽传祺发布“价值金三角”战略，加速向用户驱动型品牌焕新</title>
+<link>https://m.gasgoo.com/news/70479558.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479558.html</guid>
+<pubDate>Sat, 28 Nov 2026 13:36:47 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>动力电池安全竞争，正在从出厂检测走向全生命周期</title>
-<link>https://m.gasgoo.com/news/70479323.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479323.html</guid>
-<pubDate>Sat, 28 Nov 2026 09:50:34 +0800</pubDate>
+<title>东风日产NX7正式上市，限时价11.99万元起</title>
+<link>https://m.gasgoo.com/news/70479552.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479552.html</guid>
+<pubDate>Sat, 28 Nov 2026 13:35:45 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>世界模型与NOMI同台，蔚来回答AI如何落地</title>
-<link>https://m.gasgoo.com/news/70479322.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479322.html</guid>
-<pubDate>Sat, 28 Nov 2026 09:49:07 +0800</pubDate>
+<title>全栈自研筑基、严苛验证护航，长安天枢领航持续进化</title>
+<link>https://m.gasgoo.com/news/70479557.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479557.html</guid>
+<pubDate>Sat, 28 Nov 2026 12:20:50 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>融资周报｜至简动力完成1亿美元融资；章鱼动力完成数亿元新融资</title>
-<link>https://m.gasgoo.com/news/70479319.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479319.html</guid>
-<pubDate>Sat, 28 Nov 2026 07:28:50 +0800</pubDate>
+<title>打造划时代的新电感大家庭SUV，全新瑞虎8 PLUS广州车展全球首秀</title>
+<link>https://m.gasgoo.com/news/70479555.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479555.html</guid>
+<pubDate>Sat, 28 Nov 2026 11:03:45 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>【全球汽车新技术观察】 10月上期〡Linux基金会发布汽车SBOM框架1.0；布朗大学开发类脑成像系统；欧盟Forest项目验证轻量化生物复合材料，减重高达35%</title>
-<link>https://m.gasgoo.com/news/70479377.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479377.html</guid>
-<pubDate>Fri, 27 Nov 2026 21:33:06 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>技术设计双进阶 星途全阵容亮相2026广州车展</title>
-<link>https://m.gasgoo.com/news/70479466.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479466.html</guid>
-<pubDate>Fri, 27 Nov 2026 20:22:14 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>小鹏集团亮相2026广州车展：高阶通用人形机器人IRON正式上岗并登台演讲，计划明年下半年全球上市</title>
-<link>https://m.gasgoo.com/news/70479465.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479465.html</guid>
-<pubDate>Fri, 27 Nov 2026 20:19:13 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>谁在买澎程？官方数据给了答案</title>
-<link>https://m.gasgoo.com/news/70479371.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479371.html</guid>
-<pubDate>Fri, 27 Nov 2026 18:49:41 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>中国延长对美镓、锗、锑出口禁令暂停期限至2027年1月</title>
-<link>https://m.gasgoo.com/news/70479368.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479368.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:59:33 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>又一家车企官宣停产燃油车</title>
-<link>https://m.gasgoo.com/news/70479348.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479348.html</guid>
-<pubDate>Fri, 27 Nov 2026 16:50:08 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>高德把AI Agent送进汽车营销，首批内测已开跑</title>
-<link>https://m.gasgoo.com/news/70479347.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479347.html</guid>
-<pubDate>Fri, 27 Nov 2026 16:46:51 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>启境发布全新品牌标识，双智能旗舰同台亮相广州车展</title>
-<link>https://m.gasgoo.com/news/70479342.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479342.html</guid>
-<pubDate>Fri, 27 Nov 2026 16:05:53 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>巴斯夫出售欧美电池回收业务，收缩电池材料布局</title>
-<link>https://m.gasgoo.com/news/70479343.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479343.html</guid>
-<pubDate>Fri, 27 Nov 2026 16:00:05 +0800</pubDate>
+<title>心有舒境 行有从容 新一代林肯航海家2026广州国际车展焕新上市</title>
+<link>https://m.gasgoo.com/news/70479554.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479554.html</guid>
+<pubDate>Sat, 28 Nov 2026 10:54:46 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
