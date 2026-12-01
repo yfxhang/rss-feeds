@@ -4,10 +4,28 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 06:44:20 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:53:00 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>大众汽车下一代域控核心：NXP的S32K5 MCU</title>
+<link>https://www.shujubang.com/detail/21587</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21587</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>德国人追上来了</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>祛魅特斯拉FSD V15 Reality View，500毫秒延迟只能看不能用</title>
+<link>https://www.shujubang.com/detail/21586</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21586</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>中看不中用</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>9月舱行泊一体SoC市场：联发科增速领跑，英伟达全价位渗透</title>
 <link>https://www.shujubang.com/detail/21585</link>
@@ -41,23 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21578</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <description>汽车AUTOSAR研究：AI化、轻量化、“规范交付”，推进新场景应用落地</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>最先进的域控ZCU，享界S9之ZCU拆解</title>
-<link>https://www.shujubang.com/detail/21583</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21583</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<description>完全不在乎成本</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>9月智驾域控SoC榜单：英伟达份额回落，10万以下高通登顶</title>
-<link>https://www.shujubang.com/detail/21577</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21577</guid>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>

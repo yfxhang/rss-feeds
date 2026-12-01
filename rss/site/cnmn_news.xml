@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 06:44:23 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:53:04 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>“高强韧耐服役再生铝合金制备关键技术及应用”项目通过中国有色金属工业协会科技成果评价</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475696</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475696</guid>
+<pubDate>Tue, 01 Dec 2026 11:22:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铝西南铝成功研制直径13米整体铝合金锻环</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475694</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475694</guid>
+<pubDate>Tue, 01 Dec 2026 11:20:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铝集团举办首届职工创新工作室竞赛</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475693</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475693</guid>
+<pubDate>Tue, 01 Dec 2026 11:04:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国有色集团与华为公司签署战略合作框架协议</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</guid>
+<pubDate>Tue, 01 Dec 2026 11:03:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>有色协会、上期所与中金岭南联合举办期货业务专场培训</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475673</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475482</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475482</guid>
 <pubDate>Mon, 23 Nov 2026 10:52:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>全球铜业共议结构性再平衡与协同发展 2026亚洲铜业周在上海举行</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475481</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475481</guid>
-<pubDate>Mon, 23 Nov 2026 10:49:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>数智赋能启新篇 首届中国有色金属、黄金行业AI作品展播正式启动</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475459</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475459</guid>
-<pubDate>Fri, 20 Nov 2026 14:58:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>从“译出去”到“走进去”：行业媒体国际传播的四重跃迁——2026行业媒体高质量发展创新案例国际传播建设类案例解析</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475458</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475458</guid>
-<pubDate>Fri, 20 Nov 2026 11:12:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026赫章鼎盛鑫矿业发展有限公司招聘公告</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475457</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475457</guid>
-<pubDate>Fri, 20 Nov 2026 11:01:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

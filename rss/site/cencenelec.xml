@@ -4,10 +4,19 @@
 <link>https://www.cencenelec.eu/news-events/news/</link>
 <description>CEN/CENELEC 新闻列表（欧洲标准化委员会），XPath 自建源</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 06:44:33 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:53:13 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cencenelec.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>Launch of the CEN Workshop 'Waste heat-and renewables driven industrial cooling technologies'</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/workshop/2026-11-30-re-witch/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/workshop/2026-11-30-re-witch/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>A new CEN Workshop is being launched to support the development and uptake of innovative thermally driven cooling technologies for industrial applications, making use of waste heat and renewable thermal energy sources. The Workshop builds on the results of the RE-WITCH project (Renewable and Waste heat valorisation in Industries via Technologies for Cooling production and energy Harvesting). The project develops and demonstrates innovative adsorption- and absorption-based cooling technologies driven by low-grade waste heat and renewable energy sources. Industrial activities account for a significant share of European energy demand, while considerable amounts of waste heat remain underexploited. At the same time, industrial processes require substantial cooling capacity at different tempera</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
 <item>
 <title>Help shape new European standards for electronic contracts and mediation</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-tc-447-new-standards/</link>
@@ -49,7 +58,7 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-2026-standards-innovation-education-award/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-2026-standards-innovation-education-award/</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<description>We are delighted to congratulate Professor Camelia Tulcan, from the University of Life Sciences “King Mihai I” in Timișoara, Romania, on receiving the 2026 Standards + Innovation Education Award. The award was presented this week during the EDU4Standards event in Brussels, recognizing her outstanding contribution to bringing standardization into education through innovative teaching, practical learning and international collaboration. Camelia Tulcan has demonstrated a strong commitment to embedding international standards in higher education, research and laboratory practice. She integrates ISO standards into Applied Laboratory Science courses, giving students practical experience in applying internationally recognized standards. She has also led the development of 12 university micro-cred</description>
+<description>We are delighted to congratulate Professor Camelia Tulcan, from the University of Life Sciences “King Mihai I” in Timișoara, Romania, on receiving the 2026 Standards+Innovation Education Award. The award was presented this week during the EDU4Standards event in Brussels, recognizing her outstanding contribution to bringing standardization into education through innovative teaching, practical learning and international collaboration. Camelia Tulcan has demonstrated a strong commitment to embedding international standards in higher education, research and laboratory practice. She integrates ISO standards into Applied Laboratory Science courses, giving students practical experience in applying internationally recognized standards. She has also led the development of 12 university micro-creden</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -76,7 +85,6 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-bebop-standardization-toolkit/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-bebop-standardization-toolkit/</guid>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<description>The first version of the BeBOP Standardization Toolkit was officially showcased on 19th October at the ENEA premises in Brussels, during the project’s 2nd Dissemination Event. The event was dedicated to unlocking the potential of sustainable biomethanol through innovation, research, industry engagement, and standardization. Developed by UNI, the Italian Standards Body, within the framework of the standardization activities set out in the EU-funded BeBOP project (GA n. 101178117), the toolkit provides a public and interactive entry point to the standardization landscape relevant to BeBOP, turning a structured mapping dataset into an accessible, interactive resource for researchers, technical experts, industry stakeholders and other interested users. It currently brings together 100 standard</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -85,14 +93,6 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-anec/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-anec/</guid>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>Supporting the Safe Electrification of Small Craft with EN ISO 16315:2026</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-en-iso-16315-2026-small-craft/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-en-iso-16315-2026-small-craft/</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>

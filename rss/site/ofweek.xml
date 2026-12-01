@@ -4,16 +4,3647 @@
 <link>https://www.ofweek.com/CATList-8100-CHANGYIEXINWE.html</link>
 <description>维科网 CATList-8100（智能汽车频道）；源站 GBK 编码，已转码；2026-10-10 开启分页（单页仅 20 条，只抓首页无法覆盖到前一天 00:00）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 06:44:44 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 14:53:55 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/ofweek.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>营收涨0.3%，资产涨9.7%，中国500强的钱都去哪了？</title>
+<link>https://www.ofweek.com/smartcity/2026-12/ART-201823-8420-30714504.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/smartcity/2026-12/ART-201823-8420-30714504.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:51:00 +0800</pubDate>
+<description>这是思维AI社的第20篇原创 全文约1186字，阅读时长预计5分钟 11月30日，中国企业联合会发布2026中国企业500强。 先看三个数：营收110.48万亿，比去年多0.30%；净利润4.73万亿，多0.42%；收入净利润率4.28%，提高0.01个百分点。 三个数基本是原地踏步。 但同一份榜单里，资产总额505.63万亿，涨了9.72%。 收入几乎不动，资产涨近一成。这是今年这份榜单最值得琢磨的地方。 营收涨0.3%，资产涨9.7% 门槛是479.36亿，千亿级企业275家，比去年多8家。第一名国家电网3.99万亿，是第500名的83倍。 头部越来越重。前10家拿走全部营收的17.78%，前50家拿走44.51%，前100家拿走61.01%。 重是重，涨不动了。110.48万亿的盘子，一年只多出3300亿。这个增速，基本等于没涨。 资产那边完全是另一回事。9.72%的增速，跟0.30%的收入增速差了三十多倍。 差出来的这部分，主要在资产负债表上，不在利润表上。企业还在扩表，但没有扩出对应的收入。 钱去哪了，答案在这儿。 这就是今年500强最真实的状态：块头还在长，长得不是地方。 制造业赚辛苦钱，但正在变好 制造业500强营收52.81万亿，涨2.19%；服务业500强51.88万亿，涨1.51%。 差距在利润上。制造业净利润1.29万亿，净利率2.44%；服务业3.47万亿，净利率6.68%。服务业每100块收入能留下6块7，制造业只能留2块4。 但方向反过来了。制造业净利润涨8.68%，服务业涨3.89%，制造业是服务业的两倍多。净利率提了0.14个百分点，跟服务业的0.15差不多。 制造业的利润在修复。虽然还是薄，但薄得比去年好一点。 研发也在往上走。500强研发费用1.95万亿，研发强度2.02%，是2002年以来的最高值，连续9年提高。有效专利237.12万件</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>8年硬仗，中国算力迎来平头哥时刻</title>
+<link>https://ee.ofweek.com/2026-12/ART-8420-2801-30714503.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8420-2801-30714503.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:50:00 +0800</pubDate>
+<description>生死看淡，不服就干，归根到底是一种精神。 文｜华商韬略出品人 毕亚军 11月26日下午，已有时日不见的马云出现在平头哥的办公区。灰色毛衣，和一群年轻工程师合影，笑着竖起大拇指。 有员工发帖说，在这里干了七年，第一次见到马老师本人。 创始人来了，说明这家公司到了一个节点。 8年磨一剑，平头哥的真武AI芯片截至今年4月已累计出货56万片，六成以上服务于阿里之外的企业，累计客户超过650家，芯片性能也进一步增强，从推理走到了训练下一代模型，最新一代训推一体AI芯片真武V900即将量产。 在算力芯片成为AI时代最紧俏资源的关键节点，中国算力，迎来了平头哥时刻。 【不服就干】 2018年9月19日，杭州云栖大会，阿里宣布要成立一家半导体公司。 名字报出来，不少人愣了一下：平头哥。 据说是马云坚持给这家公司命名为平头哥的。 平头哥是非洲蜜獾的外号。马云在非洲见过这种动物：个头不大，敢咬毒蛇，敢跟狮子叫板，被称作世界上最无所畏惧的动物。 ▲真“平头哥”，图源：莫斯科动物园官网 网上，还流传着一句蜜獾的“座右铭”： 生死看淡，不服就干。 这也间接回应了阿里造芯的处境，尤其外界的质疑。一家电商起家的互联网平台公司，要去碰芯片，消息一出，质疑声不少。当时就有半导体业内人士发问：用互联网的基因做芯片，阿里能成吗？ 这话不算刻薄。芯片和电商，是两个不同世界。一颗高端芯片从立项到量产，常常要三五年；一次先进制程流片，费用以千万美元计，失败了，钱和时间一起打水漂。互联网讲究小步快跑、天天迭代，芯片完全是另一种时间尺度。而且，芯片的竞争也更惨烈，一出手就得面对世界最强对手。 马云定下这个名字，一方面把造芯的难度具象化了，一方面也是卸下包袱，鼓舞斗志。一句“生死看淡，不服就干”，从此成了这家公司的签名。 但把时钟拨回那一年，阿里的“不服”，并不是盲目，傻大胆。 2018年4月，阿里宣布成立平头哥。 也在同</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>蚂蚁领投星跃光影Pre-A轮，游戏世界模型已获数千万元订单</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178803-12005-30714502.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178803-12005-30714502.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:49:00 +0800</pubDate>
+<description>导语 11月30日，星跃光影宣布连续完成天使轮、Pre-A轮，累计数亿元。天使轮由元璟资本领投，Pre-A轮由蚂蚁集团领投、拙朴投资跟投。资金用于模型、数据基建、人才引入和场景验证。公司称已开始获取收入，游戏世界模型已获数千万元订单。客户、收入金额尚未披露，真机演示缺少系统对照指标。 文 丨陈氪 出品丨Tao新经济 11月30日，星跃光影（上海）科技有限公司（品牌RhOS）宣布近日连续完成天使轮、Pre-A轮两轮融资，累计金额达数亿元。天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。两轮各自的精确金额和估值均未披露。 公司介绍称2026年6月成立于上海，名称取自Robot、Human、Object、Scene四类研究主体，长期目标是做基于物理直觉的具身智能基座模型，现阶段重点放在具身数据基础设施建设。创始人李永露是上海交通大学人工智能学院副教授，对外介绍中称上海创智学院全时导师。公开工商信息显示，公司主体注册于2026年5月29日。按公司所说的6月成立时间计，到宣布融资大约五个月。资金用途写得很清楚：物理直觉模型研发、具身数据基础设施规模化建设，以及核心研发人才引入与场景验证。公司披露，两轮融资合计数亿元，用途里仍把场景验证和模型研发、基建、招人并列，说明场景验证还要继续投入。 01 数亿元先投进模型和数据 游戏订单还对不上收入 两轮融资只公布了累计数亿元，没有拆开天使轮和Pre-A各自拿了多少。公司介绍称目前团队约20人，核心成员来自Scale AI、英伟达等公司。李永露在公开访谈中表示，公司已开始通过数据、模型及相关技术服务获取收入，目的是摊薄模型研发成本、积累训练数据；在游戏世界模型方向，已获得数千万元订单。具身数据方向，公司称正与产业伙伴合作，面向模型公司、机器人厂商提供</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>130个大学生抢60个技校名额：文凭和技能，正在重新标价</title>
+<link>https://www.ofweek.com/im/2026-12/ART-201930-12003-30714501.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-12/ART-201930-12003-30714501.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:48:00 +0800</pubDate>
+<description>作 者 | 屿川了解更多金融信息 | BT财经数据通正文共计2994字，预计阅读时长9分钟 大学毕业后，再去读三年技校，正在成为部分年轻人的主动选择。 据河南日报报道，今年河南技师学院首次成建制开设大学生预备技师班，设置电气自动化设备安装与维修、智能制造技术应用两个专业，原计划招生60人，却吸引130余人报名。 学校最终扩大招生规模，录取82人，其中本科毕业生12人、专科毕业生70人。 类似的变化也出现在广东。今年珠海格力技工学校首次招生，计划招收300人，报名人数超过8000人，其中不乏中考成绩600分以上的学生。 与此同时，11月26日，人力资源社会保障部等五部门发布关于推进技工教育高质量特色发展的意见，提出“十五五”期间累计培养培训高技能人才达到200万人以上。 从年轻人主动选择技能教育，到制造企业参与办学，再到国家完善技能人才培养体系，劳动力市场正在发生怎样的变化？ 01 制造业工资，正在发生什么变化？ 判断技能人才的市场价值，工资数据是一个重要参考。 国家统计局数据显示，2025年，全国城镇私营单位就业人员年平均工资为71590元，同比增长3%。 其中，制造业就业人员年平均工资达到76055元，同比增长6.4%，增速超过同期城镇私营单位整体水平。 再看规模以上企业的岗位工资： 专业技术人员年平均工资155491元，同比增长5%。 办事人员及有关人员年平均工资94936元，同比增长1.9%。 生产制造及有关人员年平均工资80739元，同比增长2.8%。 这组数据揭示了两个现象。 一方面，生产制造岗位的平均工资仍低于办事人员，不能据此得出技术工人收入已经普遍超过白领的结论。 另一方面，专业技术人员的工资水平和增速均表现出较强优势。 尤其是在规模以上制造业企业中，专业技术人员年平均工资达到151997元，办事人员为102667元，生产制造人员为79182元。 需要说明的</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>模型能逆向克隆软件，AI 安全护栏该怎么建？</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178806-8420-30714500.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178806-8420-30714500.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:47:00 +0800</pubDate>
+<description>编者按： 11月 28 日，MiniMax 对外放出一份内部模型逆向能力评估。在隔离实验环境里，模型调度约 2000 个子智能体会话，产出大约 200 万行 Rust 代码、1 万个自动化测试用例，复刻出一款闭源二进制分析工具的大部分功能，重构编译后的核心共享库，能够直接替换原版组件跑起来。 100 个高难度混淆样本，单次还原率 70%，经过八轮采样迭代之后，最高到 94%。披露里，官方主动标出实验局限，销毁全部实验代码和日志，同时在斟酌，要不要在正式版本里关掉端到端克隆这项能力。 一次能力验证，一场主动刹车，中间空出来的这块地带，正是整个行业至今没能搭起来的安全护栏。 AI把逆向工程，从手艺变成流水线 先把这件实验的底层逻辑说清楚。MiniMax 没有给模型提供任何源码，输入只有一份编译完成的二进制程序。整套实验环境，都是逆向圈子里熟门熟路的工具：Ghidra、GDB 调试器、编译链，再加一套用来调度多智能体的自动化框架。 很多人第一反应会理解成，单个大模型看懂了软件，再从头写一份。实际并不是这样。这套流程更像一个不用休息的自动化项目组：主模型负责统筹拆解，把复刻闭源工具这个复杂难题拆成一个个独立模块，再分派给不同子智能体分头去做。每个子智能体在隔离沙箱内编写 Rust 代码，写完提交之后，自动化验证框架会拿同一批测试样本，同时跑原版程序和 AI新写的模块，比对输出结果，逻辑对不上就退回重写，反复迭代。整个实验前后跑了约 2000 个子任务会话，留下 200 万行代码，配套一万个测试用例。 变化，恰恰藏在这套分工模式里。过去做逆向、拆解闭源软件，是少数资深工程师的独门手艺，靠长年积累的经验、耐心，一点点啃晦涩的二进制。现在 AI 把它拆成了一套可以反复校验的工序，比拼的是任务拆分的精细度、验证规则的严苛程度，以及迭代重试的次数。AI 真正带来的变化，是把少数人的手艺变成可</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不再依赖中美模型，日本 AI 公司自研大模型瞄准国防</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178806-8420-30714499.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178806-8420-30714499.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:44:00 +0800</pubDate>
+<description>TechCrunch 报道：日本初创 Sakana AI 宣布自研基础模型 Sawara，2027 年初先出小规模版。CEO 称国防与网安需要本土替代，不能全靠美中模型。这背后是日本对主权 AI 和本地部署的焦虑。 一家日本 AI 初创公司决定自己训练基础模型，理由不是模型榜单，而是国防和产业安全。TechCrunch 11 月 28 日报道，Sakana AI 的联合创始人兼首席执行官 David Ha 说，公司本月启动名为 Sawara 的模型研发，计划在 2027 年初先训练并发布一个较小规模的版本，随后再推出更大的版本。这家公司的动作，把主权 AI 这个近两年常被提起的概念，落到了具体工程上。 把这条新闻只当成一家公司的产品路线会看窄了。Ha 在采访中反复提到对美国和中国技术的依赖，以及日本在敏感场景里需要本土替代方案。当一个美国的开源模型可能拒答有关日本或日本政治的问题，当一个国防系统必须把模型部署在本机构内部，模型由谁训练、数据能否审计，就从技术选择变成了政策问题。 从编排别人的模型，到自己去做预训练 Sakana 并不是从零开始。大约五个月前，这家总部位于东京的公司推出了 Fugu，一套能调用包括美国实验室在内多种大模型的 AI 编排系统，按任务组装智能体。此前它还做了 Namazu，一个面向日语的语言模型，做法是对 Meta 和 DeepSeek 的开放权重模型进行微调，让它更好理解日语、日本文化和商业需求，包括翻译、政治问题和智能体任务。 为什么要再往上走到预训练？Ha 的说法是，开放权重模型不能直接照搬给日本企业使用，因为它们通常偏向创造者，可能拒绝回答关于日本或日本政治的问题，也可能给出日本人不愿意听到的答案。他还承认，自研基础模型无法完全消除对外国 AI 技术的依赖。Sawara 要补的是全栈里缺的那一环，预训练；小模型更适合本地部署，日本需要这种能</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小米，在爬“绝望坡”</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022112-12003-30714498.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022112-12003-30714498.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:43:00 +0800</pubDate>
+<description>而且同时爬“三种坡”。 序言：越野跑里那种又长又陡、让人爬到怀疑人生的大上坡，被叫做绝望坡。当前的小米，正在爬。 一份“没那么难看”的财报， 为什么让卢伟冰说出“最难” 先看一组数字。 2026年第三季度，小米营收1072.4亿元，同比下滑5.2%，但比市场一致预期的1064.4亿元还高了一点。收入端，勉强算过关。 再看利润部分。净利润38.76亿元，同比暴跌68.4%，市场预期是44.9亿元；经调整净利润48.84亿元，同比下滑56.8%；毛利216.15亿元，同比减少16.7%，毛利率20.2%。 图源：小米集团公告 一边是营收站上千亿、略超预期，一边是净利直接腰斩、大幅低于预期。这份财报的劈叉，就是市场情绪的全部来源。 问题不在收入端，在利润端。 财报电话会上，小米集团总裁卢伟冰说了一句很重的话：“至少是我从业以来感觉最难的一个季度。” 卢伟冰 图源：网络 一个做了二十多年消费电子的人，说出“最难”两个字，值得认真拆一拆。因为如果只是内存涨价，那不过是又一次周期波动，存储行业三年一轮回，涨上去的总会跌下来，熬过去就行。 但“最难”这个词，指向的往往不是周期，而是结构。 所以小米这个季度，到底是撞上了一次可逆的成本冲击，还是撞上了一堵绕不过去的墙？ 先说结论内存涨价是真的，但它只是导火索，是加速器，不是根因。真正让这个季度变难的，是小米同时在三条战线上打仗，而每一条都到了最烧钱、最不能松劲的阶段。 图源：网络 成本冲击是周期性的，利润结构恶化是结构性的，但当两件事同时发生对绝大部分企业来说都会是致命考验。 “利润塌方”的三个层次 利润为什么塌？不是一处漏水，是三处同时漏。 第一层原因，手机业务达到了毛利率9.2%，卖得贵了，却不赚钱。 这个季度，小米手机出货3070万台，同比少了29.1%，去年同期是4330万台。但ASP（平均售价）冲到1486元，同比大涨39.8%，</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>MLCC材料，成长最快+盈利最强的10家企业</title>
+<link>https://semi.ofweek.com/2026-12/ART-202539-8420-30714497.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202539-8420-30714497.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:41:00 +0800</pubDate>
+<description>MLCC材料主要由四大板块构成： 陶瓷介质粉体（以钛酸钡为核心基础粉，复配氧化钛、钛酸镁及各类掺杂剂制成配方粉，决定容值、介电常数与温度稳定性，成本占比最高，高容产品中达35%–45%，高端市场长期由海外厂商主导）； 内电极材料（高纯度超细纳米镍粉为主，部分高端用银钯合金，与介质层交替叠压形成导电极板，是第二大技术壁垒）； 外电极/端电极浆料（铜浆、银浆、银钯浆料，配合电镀镍层、锡层构成可焊接端电极）； 以及工艺辅材（离型膜、粘结剂、有机溶剂、载带等流延与叠层耗材）。 整体呈现&quot;粉体与纳米金属粉壁垒最高、利润最厚，海外主导高端、国产加速替代&quot;的格局。 MLCC材料产业链企业成长能力+盈利能力 企业成长能力是资产规模、市场占有率持续增长的能力，而盈利能力就是对公司利润率的深层次分析。 根据业务关联度，本文共选取10家MLCC材料产业链企业作为研究样本； 并以营收复合增长、扣非净利复合增长、经营净现金流复合增长等为成长能力评价指标；净资产收益率、毛利率、净利率等为盈利能力评价指标。 第10 双星新材 产业细分：MLCC高平滑离型膜（BOPET基膜+涂布） 成长能力：主业承压、MLCC离型膜占比小 盈利能力：整体仍在亏损，盈利能力弱 公司亮点：生产MLCC流延涂布成型工艺所需的配套耗材——MLCC离型膜（含专用基材），属于MLCC上游材料供应商。 第9 红星发展 产业细分：高纯碳酸钡/碳酸锶（钛酸钡前驱体） 成长能力：基本持平、缺乏成长性 盈利能力：大宗钡盐周期品，盈利稳定但回报低、无高弹性 公司亮点：高纯碳酸钡（及电子级氢氧化钡）是制备MLCC核心介质材料钛酸钡的上游原料，属于MLCC产业链的钡盐原材料环节。 第8 和顺科技 产业细分：MLCC离型基膜（超平面PET） 成长能力：收入增长被折旧/费用吞噬 盈利能力：处投入期、盈利能力最弱，离型基膜尚未兑现利润 公司亮点：布局ML</description>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>3.2T+CPO，光通信的“终极方案”还有多远？</title>
+<link>https://fiber.ofweek.com/2026-12/ART-210001-8420-30714495.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-12/ART-210001-8420-30714495.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>消费者愿为AI多付40到55美元，高通给出的答案是一套个人AI生态</title>
+<link>https://optics.ofweek.com/2026-12/ART-250003-8420-30714494.html</link>
+<guid isPermaLink="true">https://optics.ofweek.com/2026-12/ART-250003-8420-30714494.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>为打压国产光刻机？佳能时隔24年，又推新ArF光刻机了</title>
+<link>https://ee.ofweek.com/2026-12/ART-8320315-8420-30714493.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8320315-8420-30714493.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Token当选2026年度热词，但AI的成本远不止账单</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714492.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714492.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>转转，能撕掉“卖旧手机”的标签吗？</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8420-30714491.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8420-30714491.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>当AI替代人工作，谁来消费？</title>
+<link>https://iot.ofweek.com/2026-12/ART-132214-12006-30714490.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132214-12006-30714490.html</guid>
+<pubDate>Tue, 01 Dec 2026 14:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>MLCC进入AI时代, 一场高端材料产业升级正在展开</title>
+<link>https://ee.ofweek.com/2026-12/ART-8320315-8420-30714479.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8320315-8420-30714479.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从攒局到干活: 2026具身智能的十个关键词</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321206-8420-30714480.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321206-8420-30714480.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>蔚来和宁德换电技术的差异，砍掉水冷和细针，宁德换电为什么更便宜 ？</title>
+<link>https://dianyuan.ofweek.com/2026-12/ART-8321001-8140-30714481.html</link>
+<guid isPermaLink="true">https://dianyuan.ofweek.com/2026-12/ART-8321001-8140-30714481.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>为什么汽车不再“ 眨眼睛 ”了？曾经为了隐藏车灯折腾70年</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70112-8110-30714482.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70112-8110-30714482.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>奔驰为什么要在撞车前先放一阵噪声 ？</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70103-8140-30714483.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70103-8140-30714483.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人电机中的隔离芯片, 怎么把电流测准、把过流报快？</title>
+<link>https://semi.ofweek.com/2026-12/ART-202530-8140-30714484.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202530-8140-30714484.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>iPhone 18标准版的“分寸感”里, 藏着AI手机新玩法</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714486.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714486.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>黎曼猜想被AI证明之后, 国产大模型排队进了实验室</title>
+<link>https://iot.ofweek.com/2026-12/ART-132200-8420-30714487.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132200-8420-30714487.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大模型之外, 物理 AI 拼什么？</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321205-8420-30714488.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321205-8420-30714488.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>智驾事故谁来定责 ?保险和检测机构开始争夺数据解释权</title>
+<link>https://nev.ofweek.com/2026-12/ART-77015-8420-30714489.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-77015-8420-30714489.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中小企业特色产业集群城市榜单：近5成集中在30个城市</title>
+<link>https://www.ofweek.com/smartcity/2026-12/ART-201823-8420-30714478.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/smartcity/2026-12/ART-201823-8420-30714478.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>洛图简报 | 2026年10月全球液晶电视面板市场出货</title>
+<link>https://display.ofweek.com/2026-12/ART-8321305-8420-30714477.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-12/ART-8321305-8420-30714477.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>A股真神中国神华｜巨潮</title>
+<link>https://power.ofweek.com/2026-12/ART-35004-12003-30714476.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-12/ART-35004-12003-30714476.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>MLCC进入AI时代，一场高端材料产业升级正在展开</title>
+<link>https://semi.ofweek.com/2026-12/ART-202539-8420-30714475.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202539-8420-30714475.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>“大模型吞噬应用”，硅谷谁还在投？</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714474.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714474.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>可Pin-Pin替换VCNL4200的ALS+PS双模传感器方案的接近传感器</title>
+<link>https://ee.ofweek.com/2026-12/ART-8210-2806-30714473.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8210-2806-30714473.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:42:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>印奇说自动驾驶是物理AI的“Coding”，但千里科技真正的底牌是“不装”</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714472.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714472.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小鹏智驾收费，蔚来李斌为何要力挺</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714471.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714471.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小米“最难”季报：汽车亏损扩大至34亿，利润腰斩</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714470.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714470.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>52亿订单背后，滴滴不再只拼规模</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-12003-30714469.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-12003-30714469.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI将重构量化：幻方之后，谁成为下一个赢家？</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714468.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178801-8420-30714468.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>砸下3.04亿元，当升科技抢跑固态电池下半场</title>
+<link>https://libattery.ofweek.com/2026-12/ART-36002-12003-30714467.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-12/ART-36002-12003-30714467.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:35:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>11月A股深V翻盘：4200亿资金涌入ETF，资金格局生变</title>
+<link>https://semi.ofweek.com/2026-12/ART-202541-12005-30714466.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202541-12005-30714466.html</guid>
+<pubDate>Tue, 01 Dec 2026 13:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>双押小微和小元, 腾讯不愿“画地为牢”</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714463.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714463.html</guid>
+<pubDate>Tue, 01 Dec 2026 12:02:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>比短视频上头一万倍！谷歌最新技术曝光, 为你打造专属“楚门的世界”</title>
+<link>https://iot.ofweek.com/2026-12/ART-132200-8140-30714464.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132200-8140-30714464.html</guid>
+<pubDate>Tue, 01 Dec 2026 12:01:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>热点丨特斯拉FSD实景生成堪比GTA6, 端到端模型完成视觉进化</title>
+<link>https://nev.ofweek.com/2026-12/ART-77015-8140-30714465.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-77015-8140-30714465.html</guid>
+<pubDate>Tue, 01 Dec 2026 12:01:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Step 5正式发布：造完手机的阶跃星辰，杀回最卷的基座战场</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178802-8420-30714460.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178802-8420-30714460.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>百度上市21年首次分红：中概股补课资本配置</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-12003-30714459.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-12003-30714459.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>日媒：中国AI芯片，自给率达64%了，英伟达大势已去</title>
+<link>https://ee.ofweek.com/2026-12/ART-8500-2801-30714458.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8500-2801-30714458.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>连续5个交易日下跌，长安汽车今年以来股价跌44.40%</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12001-30714457.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12001-30714457.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>五大定企及恒林、喜临门业绩说明会，勾勒2027突围路线！</title>
+<link>https://smarthome.ofweek.com/2026-12/ART-91009-8420-30714456.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-12/ART-91009-8420-30714456.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>二手电商十年：爱回收熬出头、闲鱼不着急、转转忙上市</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8420-30714455.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8420-30714455.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>连续5个月销量过万、零售增长43%，欧拉又活过来了？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714454.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714454.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI硬件窄门：只解决一件事，能养活一家 AI 硬件公司吗？</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714453.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714453.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从攒局到干活：2026具身智能的十个关键词</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714452.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23013-8420-30714452.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>遗憾，小米汽车11月交付没破6万，但小鹏创造了新纪录！</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714451.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714451.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>与三星争夺手机定义权的战争中，这次华为赢了！</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022112-8500-30714450.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022112-8500-30714450.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>互联网市值 Top5, 又是被字节碾压的一年</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178804-8420-30714449.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178804-8420-30714449.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>iPhone Duo再翻车, 苹果折叠时代的必经阵痛？</title>
+<link>https://display.ofweek.com/2026-12/ART-8321307-8420-30714447.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-12/ART-8321307-8420-30714447.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:42:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Coherent：CPO 掀桌, 模块厂退场, 谁还能坐稳牌桌？</title>
+<link>https://ee.ofweek.com/2026-12/ART-8420-2800-30714448.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8420-2800-30714448.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:41:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全面取消超时扣款，外卖行业再次进化</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8480-30714446.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8480-30714446.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>刚刚，小米汽车官宣涨价！</title>
+<link>https://nev.ofweek.com/2026-12/ART-71011-8120-30714461.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71011-8120-30714461.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>收入增长近5倍，港仔机器人开始跑通机器人商业化？</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-12003-30714445.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-12003-30714445.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>豪赌人形机器人！马斯克悄悄买下德国百年机床老厂</title>
+<link>https://www.ofweek.com/im/2026-12/ART-201929-12003-30714444.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-12/ART-201929-12003-30714444.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>华为系掌舵的星思半导体 冲刺港股IPO</title>
+<link>https://semi.ofweek.com/2026-12/ART-202530-12003-30714443.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202530-12003-30714443.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:35:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>蔚来和宁德换电技术的差异，砍掉水冷和细针，宁德换电为什么更便宜？</title>
+<link>https://libattery.ofweek.com/2026-12/ART-36008-8140-30714442.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-12/ART-36008-8140-30714442.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>为什么汽车不再“眨眼睛”了？曾经为了隐藏车灯折腾70年</title>
+<link>https://nev.ofweek.com/2026-12/ART-71009-8110-30714441.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71009-8110-30714441.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉Robotaxi在得州注册量反超Waymo432辆，单日新增285辆</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8460-30714440.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8460-30714440.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>互联网市值 Top5，又是被字节碾压的一年</title>
+<link>https://iot.ofweek.com/2026-12/ART-132214-8420-30714439.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132214-8420-30714439.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>奔驰为什么要在撞车前先放一阵噪声？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71011-8140-30714438.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71011-8140-30714438.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【智能化】福瑞泰克交付800万像素单目前视模组</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70112-8110-30714437.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70112-8110-30714437.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>奇瑞越南工厂投产！</title>
+<link>https://nev.ofweek.com/2026-12/ART-71011-8130-30714436.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71011-8130-30714436.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>把撞到行人粘在车头？一个谷歌 2016 年的专利</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-12003-30714435.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-12003-30714435.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>每两辆新重卡就有一辆新能源，高速上却很少见</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8480-30714434.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8480-30714434.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>年轻人，还爱新奢“大玩具”吗？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714433.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714433.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>前魏牌CEO冯复之入职北汽，卖车老将改卖算力</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8460-30714432.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8460-30714432.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Q3大幅回血，理想要主动“降挡”？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714431.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714431.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一座重庆储能电站，怎么把电卖到西藏？</title>
+<link>https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714430.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714430.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>假如这些汽车品牌回来，你还会买吗？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714429.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714429.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>奇瑞风云，寻求破局</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714428.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714428.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>iPhone Duo再翻车，苹果折叠时代的必经阵痛？</title>
+<link>https://tele.ofweek.com/2026-12/ART-8320511-8420-30714427.html</link>
+<guid isPermaLink="true">https://tele.ofweek.com/2026-12/ART-8320511-8420-30714427.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>广汽传祺，没有放弃</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714426.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714426.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人电机中的隔离芯片，怎么把电流测准、把过流报快？</title>
+<link>https://ee.ofweek.com/2026-12/ART-8140-2801-30714425.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8140-2801-30714425.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>反内卷系列报道之一：硅料收储2.0如何运行！</title>
+<link>https://solar.ofweek.com/2026-12/ART-260001-8120-30714424.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-12/ART-260001-8120-30714424.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>2026年，手机厂商已经很惨了，2027年还要更惨！</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022112-8420-30714423.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022112-8420-30714423.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>百度开始分红了，工程师还在出走</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178804-12003-30714422.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178804-12003-30714422.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>反内卷系列报道之二：能效出清！</title>
+<link>https://solar.ofweek.com/2026-12/ART-260001-8120-30714421.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-12/ART-260001-8120-30714421.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>宇树R1的FCC档案：21页详细报告</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321201-8110-30714420.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321201-8110-30714420.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:10:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>外卖大战之后，重新认识美团</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-12003-30714419.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-12003-30714419.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:08:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>具身智能挤了一年泡沫，还剩什么？｜内观2026</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321206-8420-30714416.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321206-8420-30714416.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>90后交大博士做到全球第一！《流浪地球2》机器人公司即将上市！</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321202-12003-30714415.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321202-12003-30714415.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:05:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>豆包个人Agent刚公测，谷歌“个人智能体”就被曝了！</title>
+<link>https://www.ofweek.com/ai/2026-12/ART-201715-8120-30714462.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-12/ART-201715-8120-30714462.html</guid>
+<pubDate>Tue, 01 Dec 2026 11:01:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中国版Muse，不止灵光乍现</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714414.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714414.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>HBM设备的国产时差：本土良率决定谁先兑现</title>
+<link>https://semi.ofweek.com/2026-12/ART-202540-8420-30714413.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-12/ART-202540-8420-30714413.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>华大基因前副总，跳槽睿昂基因！</title>
+<link>https://www.ofweek.com/medical/2026-12/ART-11106-8120-30714417.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-12/ART-11106-8120-30714417.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>宇树3100亿市值，奕境X9刚量产，两家凑一起想干什么</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-12003-30714412.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-12003-30714412.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【数据显微镜】8亿美元订单里的海工“身份升级”</title>
+<link>https://chuneng.ofweek.com/news/2026-12/ART-180220-8420-30714411.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-12/ART-180220-8420-30714411.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>短剧时代，长视频的核心价值是什么？</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8420-30714409.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8420-30714409.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【每日科创】海天瑞声：当“卖铲人”撞上物理世界</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23012-12003-30714408.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23012-12003-30714408.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一天成交62亿，利润仅21万！AI泡沫！</title>
+<link>https://smarthome.ofweek.com/2026-12/ART-91003-12003-30714407.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-12/ART-91003-12003-30714407.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>股民泪目了！上市21年，百度终于要分红了</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178801-8460-30714405.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178801-8460-30714405.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>顺丰供应商，拿下8000万整厂物流项目！</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321206-8120-30714410.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321206-8120-30714410.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>李斌：“速成车”是污名化中国智能汽车 真的是这样吗？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8470-30714404.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8470-30714404.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:42:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>家电市场没有触底反弹行情</title>
+<link>https://smarthome.ofweek.com/2026-12/ART-91009-8420-30714403.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-12/ART-91009-8420-30714403.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大昌科技IPO终止，汽车零部件行业分化显现</title>
+<link>https://nev.ofweek.com/2026-12/ART-71009-12003-30714402.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71009-12003-30714402.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>474亿打水漂，恒大汽车要退市了</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714401.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714401.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>iPhone 18标准版的“分寸感”里，藏着AI手机新玩法</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022112-8420-30714400.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022112-8420-30714400.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>江苏省盱眙县： 半个月两单超4800万！亿嘉和把无人环卫卖成了“基础设施”</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714399.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714399.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>静脉产业园协同假象：设施集中之后，效益从何而来？</title>
+<link>https://ecep.ofweek.com/2026-12/ART-93010-8420-30714398.html</link>
+<guid isPermaLink="true">https://ecep.ofweek.com/2026-12/ART-93010-8420-30714398.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>酷芯启动港股招股：无人机基本盘盈利在望，AR眼镜能否撑起第二增长曲线？</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23001-12005-30714397.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23001-12005-30714397.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>优必选Walker S3亮相，纯视觉空间智能方案切入工业场景</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321205-8110-30714396.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321205-8110-30714396.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>河南夫妻养猪，年入1440亿，投了梁文锋</title>
+<link>https://iot.ofweek.com/2026-12/ART-132214-12005-30714395.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132214-12005-30714395.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>11月机器人行业月报：启元Q1、T1累计下线1万台，思灵机器人完成5亿美元融资</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321206-8440-30714394.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321206-8440-30714394.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>人形机器人量产前夜，小鹏们都在死磕什么？</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-8420-30714393.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-8420-30714393.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>存储芯片的&quot;兑现墙&quot;：当价格跑在产能前面</title>
+<link>https://ee.ofweek.com/2026-12/ART-8420-2812-30714392.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8420-2812-30714392.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:10:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>科技部发布《智能机器人研发伦理指引》，7 页纸，三条硬线</title>
+<link>https://robot.ofweek.com/2026-12/ART-8321206-8480-30714391.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-8321206-8480-30714391.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:09:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>1.53亿千瓦储能的繁荣背面：规模与收益错配的账本怎么算？</title>
+<link>https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714390.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714390.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:08:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>拼多多手握4500亿现金，不做网贷不投 AI，不分红不回购，黄峥到底想什么？</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-12003-30714389.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-12003-30714389.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:08:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>黄仁勋太太突现英伟达总部，穿衣一反常态，年轻二十岁</title>
+<link>https://ee.ofweek.com/2026-12/ART-8460-2802-30714388.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8460-2802-30714388.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>突发！马斯克将亲手“消灭”特斯拉，避免黄仁勋“前车之鉴”</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178804-8460-30714386.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178804-8460-30714386.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:05:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>近1.2万个、全额退款！移动电源巨头再次大规模召回</title>
+<link>https://libattery.ofweek.com/2026-12/ART-36008-8120-30714387.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-12/ART-36008-8120-30714387.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:04:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>投资规模超40亿！赣锋锂电南昌基地二期落地节奏提速</title>
+<link>https://libattery.ofweek.com/2026-12/ART-36008-8120-30714384.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-12/ART-36008-8120-30714384.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:03:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>家电行业承压，海尔智家没能延续增长</title>
+<link>https://smarthome.ofweek.com/2026-12/ART-91005-12003-30714382.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-12/ART-91005-12003-30714382.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>李斌十二年呼吁“换电”，如今吉利、赛力斯等十余家加入，成了香饽饽？</title>
+<link>https://nev.ofweek.com/2026-12/ART-71011-8420-30714381.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71011-8420-30714381.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>收藏 | 2026双11家电各品类总结合集</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022111-8420-30714380.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022111-8420-30714380.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>余承东：纯燃油车非常不经济，建议尽快淘汰！魏建军：国内电车压根不赚钱</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714379.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714379.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>RhOS连续完成天使轮、Pre-A轮融资，「边训边采」让物理AI数据成本降近40%</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23012-12005-30714378.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23012-12005-30714378.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一年内完成的第四轮融资的光象科技，这支清华系团队把「物理原生智能」送进汽车产线</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-12005-30714375.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-12005-30714375.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>黎曼猜想被AI证明之后，国产大模型排队进了实验室</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714374.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30714374.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全球首款！国产高端腔内影像系统重磅发布！</title>
+<link>https://www.ofweek.com/medical/2026-12/ART-11106-8120-30714418.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-12/ART-11106-8120-30714418.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>总投资150亿！又一光通信大项目，在苏州启动！</title>
+<link>https://www.ofweek.com/im/2026-12/ART-201900-8100-30714376.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-12/ART-201900-8100-30714376.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>零次方再获数亿元融资，机器人抓取接口拟年底开放</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-12003-30714373.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-12003-30714373.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>海康威视发布《海康威视智能传感白皮书》，系统呈现传感技术落地十二大行业</title>
+<link>https://www.ofweek.com/im/2026-12/ART-201900-8400-30714377.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-12/ART-201900-8400-30714377.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大模型之外，物理 AI 拼什么？</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714372.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714372.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉Optimus德州工厂最新进展：4处压铸机地基曝光</title>
+<link>https://www.ofweek.com/im/2026-12/ART-201920-8460-30714371.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-12/ART-201920-8460-30714371.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>高盛看空347小摩看多1060：顶级投行估价宇树为何如此撕裂？</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-12001-30714370.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-12001-30714370.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:42:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>人形机器人单日5笔融资：钱流向大脑和算力背包</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-12005-30714369.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-12005-30714369.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:41:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>华为鸿蒙杀入具身智能：发布RoboOH 2.0不硬刚英伟达</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23009-8110-30714368.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23009-8110-30714368.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Coherent：CPO 掀桌，模块厂退场，谁还能坐稳牌桌？</title>
+<link>https://fiber.ofweek.com/2026-12/ART-210001-8420-30714367.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-12/ART-210001-8420-30714367.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>规划算力4000P！商汤香港首座Token工厂将启用</title>
+<link>https://www.ofweek.com/ai/2026-12/ART-201714-8120-30714383.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-12/ART-201714-8120-30714383.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>OpenAI/Anthropic物理AI数据需求从百万小时飙升到明年千万小时以上</title>
+<link>https://znyj.ofweek.com/news/2026-12/ART-23013-12006-30714365.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-12/ART-23013-12006-30714365.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>新品发布丨优必选Walker S3减重14.29%，是减配还是在算另一笔账</title>
+<link>https://robot.ofweek.com/2026-12/ART-898890-8420-30714364.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-12/ART-898890-8420-30714364.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:35:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>智驾事故谁来定责？保险和检测机构开始争夺数据解释权</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714363.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8420-30714363.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>山东储能新机制试运行：调频为何要跟着充放电计划走？</title>
+<link>https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714362.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-12/ART-180222-12003-30714362.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>英伟达宣布扩大国家安全及出口管制合规计划！黄仁勋公开发声</title>
+<link>https://ee.ofweek.com/2026-12/ART-8480-2801-30714361.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8480-2801-30714361.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报</title>
+<link>https://ee.ofweek.com/2026-12/ART-8480-2801-30714360.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-12/ART-8480-2801-30714360.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>突发！又一锂电企业收到警示函</title>
+<link>https://libattery.ofweek.com/2026-12/ART-36008-8500-30714366.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-12/ART-36008-8500-30714366.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178806-8460-30714359.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178806-8460-30714359.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>蔚小理不发新车、劳斯莱斯集体撤展：2026广州车展，车企都在重算一笔账</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-8420-30714358.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-8420-30714358.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>行业观察：燃料电池的故事，正在绿氢身上重演</title>
+<link>https://www.ofweek.com/hydrogen/2026-12/ART-180820-8420-30714357.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/hydrogen/2026-12/ART-180820-8420-30714357.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>双押小微和小元，腾讯不愿“画地为牢”</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8420-30714356.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8420-30714356.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>比短视频上头一万倍！谷歌最新技术曝光，为你打造专属“楚门的世界”</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178803-8140-30714355.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178803-8140-30714355.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>消费者交5000元定金买乐道L80，发现智驾系统只有5年使用权，到期后每月交399元才能继续用</title>
+<link>https://nev.ofweek.com/2026-12/ART-77015-8110-30714354.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-77015-8110-30714354.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:19:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>广电禁止电视开机广告新规落地，海尔海信小米部分型号电视开机仍有广告？海尔海信小米回应</title>
+<link>https://display.ofweek.com/2026-12/ART-8321305-8110-30714353.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-12/ART-8321305-8110-30714353.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>芯报丨紫光集团在北京成立新前沿科技公司，注册资本1000万</title>
+<link>https://cloud.ofweek.com/news/2026-12/ART-178801-8440-30714352.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-12/ART-178801-8440-30714352.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>恒大汽车或将退市，许家印造车梦留下“一地鸡毛”</title>
+<link>https://nev.ofweek.com/2026-12/ART-71008-12003-30714351.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-12/ART-71008-12003-30714351.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>热点丨特斯拉FSD实景生成堪比GTA6，端到端模型完成视觉进化</title>
+<link>https://www.ofweek.com/auto/2026-12/ART-70109-8140-30714350.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-12/ART-70109-8140-30714350.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从美团 Q3，看清外卖行业的修复时差</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-8420-30714349.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-8420-30714349.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团净利润扭亏，但“苦日子”还没结束</title>
+<link>https://iot.ofweek.com/2026-12/ART-132215-12003-30714348.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-12/ART-132215-12003-30714348.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:05:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不厚不重、影像不缩水！华为Mate X8上手：花12999元值吗？</title>
+<link>https://ce.ofweek.com/2026-12/ART-2022112-8330-30714347.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-12/ART-2022112-8330-30714347.html</guid>
+<pubDate>Tue, 01 Dec 2026 08:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>两标段价差0.53元/W！国电电力光伏招标透出三重信号</title>
+<link>https://solar.ofweek.com/2026-12/ART-260006-12000-30714346.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-12/ART-260006-12000-30714346.html</guid>
+<pubDate>Tue, 01 Dec 2026 07:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不起眼的SRAM, 为什么会扼住日本先进制程的脖颈</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2816-30714344.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2816-30714344.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不起眼的SRAM，为什么会扼住日本先进制程的脖颈</title>
+<link>https://semi.ofweek.com/2026-11/ART-202532-8420-30714343.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202532-8420-30714343.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>人形机器人开始“打卡”上班，记分牌从台数换成了工时</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-12003-30714342.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-12003-30714342.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>涉及AIDC和储能业务，这一上市企业公布最新进展</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714341.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714341.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>没想到，二手电动自行车被打工人抢着买</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201930-12003-30714339.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201930-12003-30714339.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>董事长等被追责！某储能上市公司收警示函</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-12000-30714345.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-12000-30714345.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>成本降低50%以上，光伏龙头“独门绝技”要来了？</title>
+<link>https://solar.ofweek.com/2026-11/ART-260006-8500-30714340.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260006-8500-30714340.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:10:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>2.3亿资产注入+拟更名，家居企业转向稀有材料赛道</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714337.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714337.html</guid>
+<pubDate>Mon, 30 Nov 2026 18:00:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>国产算力大厂，拟最高10亿元回购股票！</title>
+<link>https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714334.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714334.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>做屏幕色温自适应的工程师，WH3620这个项目你多半踩过坑</title>
+<link>https://ee.ofweek.com/2026-11/ART-8210-2806-30714331.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8210-2806-30714331.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>化工新材料企业，主动终止上市</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714338.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714338.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>昇腾今起海外商用！5家核心华为产业链公司脱颖而出！</title>
+<link>https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714335.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714335.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>宇树不惧高盛唱空</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8420-30714330.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8420-30714330.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>用AI短剧做投教，国金证券们忙着“打捞海水过滤器”</title>
+<link>https://iot.ofweek.com/2026-11/ART-132214-12003-30714329.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132214-12003-30714329.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>浙江芯片“小巨人”，拟科创板IPO！供货西门子/施耐德</title>
+<link>https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714336.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-11/ART-201714-8120-30714336.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>百度21年来首次考虑分红：从“只成长”到“成长+回报”</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714328.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714328.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中国大陆最能赚钱的地铁，也要涨价了</title>
+<link>https://www.ofweek.com/smartcity/2026-11/ART-201822-12003-30714312.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/smartcity/2026-11/ART-201822-12003-30714312.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>闭源守擂, 开源掀桌？我们实测了登顶全球的MAGI-2</title>
+<link>https://iot.ofweek.com/2026-11/ART-132200-8330-30714313.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132200-8330-30714313.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>供应链危机逼死Valve: 买家可能拿不到真机了</title>
+<link>https://display.ofweek.com/2026-11/ART-8321307-8420-30714314.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-11/ART-8321307-8420-30714314.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>前三季度 MEMS 三强财报: 芯动联科赚 3467 万，敏芯和高华科仍在亏</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81011-12003-30714315.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81011-12003-30714315.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>今年前三季度传感器芯片财报: 豪威净利跌28%，思特威涨20%，格科微现金流21亿</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81013-12003-30714316.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81013-12003-30714316.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团Q3营收增长21.6%, 强劲动力从何而来？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714318.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714318.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团, 画地为牢？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714319.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714319.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>世界模型之下, 国产芯片的两场硬仗</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2816-30714320.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2816-30714320.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>00后“AI股神”: 宁要蒙娜丽莎，不要英伟达，最赚钱还是Anthropic</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2801-30714321.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2801-30714321.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>外卖修复、到店承压, “不服输”的美团还有出路吗？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714322.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714322.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>SpaceX: 太空算力拿到 “准生证”，成本账算得平吗？</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2801-30714323.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2801-30714323.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人, 开始在现实之外学习现实</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321206-8420-30714324.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321206-8420-30714324.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>利润向下，AI向上: 小米最难一季，难在哪儿？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12008-30714325.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12008-30714325.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>商汤的机器人, 一半动作是算出来的</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321205-8140-30714326.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321205-8140-30714326.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人走过一遍, 为什么还会迷路？</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321205-8140-30714327.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321205-8140-30714327.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>安世中国推出 NY1 三相全桥 IGBT 模块系列，以紧凑集成赋能高效工业电机驱动</title>
+<link>https://ee.ofweek.com/2026-11/ART-8110-2809-30714311.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8110-2809-30714311.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>国轩高科：熬出来的老五</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36001-12003-30714310.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36001-12003-30714310.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>刷屏的转转，200亿元收入能留下多少？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714309.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714309.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:35:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>商汤30%增长VS云从63%下降：大模型赛道的冰与火答卷</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714308.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714308.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>白电巨头出海，都在海外忙什么？</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91009-12003-30714307.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91009-12003-30714307.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:33:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>海外储能再落子：Urmet Group完成Frasinet 2及3项目融资签约</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-8130-30714333.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-8130-30714333.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>闭源守擂，开源掀桌？我们实测了登顶全球的MAGI-2</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714306.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714306.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>户储/工商储出海欧洲： 危险品仓、清关与尾程如何一站打通？</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-8130-30714332.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-8130-30714332.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>千亿造车，账上却只剩20万，恒大汽车是如何一步步走到退市？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714305.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714305.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI时代，SaaS玩家们正构筑新的护城河</title>
+<link>https://iot.ofweek.com/2026-11/ART-132241-8420-30714304.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132241-8420-30714304.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>VR游戏周报丨Steam黑五超250款VR游戏打折；合金猫VR类魂游戏《Grimlord》登陆PS VR2</title>
+<link>https://vr.ofweek.com/news/2026-11/ART-815012-8110-30714303.html</link>
+<guid isPermaLink="true">https://vr.ofweek.com/news/2026-11/ART-815012-8110-30714303.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>约会未成年人？因AI眼镜太离谱，荷兰机构大声疾呼</title>
+<link>https://wearable.ofweek.com/2026-11/ART-8460-5011-30714302.html</link>
+<guid isPermaLink="true">https://wearable.ofweek.com/2026-11/ART-8460-5011-30714302.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>年底XR新品扎堆，赛道离普及还有这几道关卡：一周XR观察</title>
+<link>https://vr.ofweek.com/news/2026-11/ART-815006-8440-30714296.html</link>
+<guid isPermaLink="true">https://vr.ofweek.com/news/2026-11/ART-815006-8440-30714296.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>供应链危机逼死Valve：买家可能拿不到真机了</title>
+<link>https://wearable.ofweek.com/2026-11/ART-8420-5011-30714295.html</link>
+<guid isPermaLink="true">https://wearable.ofweek.com/2026-11/ART-8420-5011-30714295.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>1.5亿，开勒股份买一张光通信行业的入场券</title>
+<link>https://fiber.ofweek.com/2026-11/ART-8100-2100-30714297.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-11/ART-8100-2100-30714297.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:08:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>营收从不及两万到超千万！这家光学企业做对了什么？</title>
+<link>https://optics.ofweek.com/2026-11/ART-8100-2500-30714298.html</link>
+<guid isPermaLink="true">https://optics.ofweek.com/2026-11/ART-8100-2500-30714298.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:03:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>3亿美元授权工艺！光迅的法国子公司出手了</title>
+<link>https://fiber.ofweek.com/2026-11/ART-8100-2100-30714299.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-11/ART-8100-2100-30714299.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:02:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>最新进展！联合光电并购东莞长益光电重组项目成功过会</title>
+<link>https://optics.ofweek.com/2026-11/ART-8100-2500-30714300.html</link>
+<guid isPermaLink="true">https://optics.ofweek.com/2026-11/ART-8100-2500-30714300.html</guid>
+<pubDate>Mon, 30 Nov 2026 17:02:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【深度】锂基液态金属电池具备高库仑效率特点 目前技术研发还在深入</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36002-8420-30714294.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36002-8420-30714294.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>先进封装设备，成长最快+盈利最强的10家企业</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2815-30714293.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2815-30714293.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中国模拟芯片三季度财报：思瑞浦净利6.10亿，纳芯微扣非亏0.35亿，艾为腰斩61%</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2801-30714292.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2801-30714292.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>前三季度 MEMS 三强财报：芯动联科赚 3467 万，敏芯和高华科仍在亏</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2806-30714291.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2806-30714291.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>B站Q3营收超83亿，广告成为增长新引擎</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714290.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714290.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小米Q3营收超千亿！雷军的下一张增长牌正在浮现</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201929-12003-30714289.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201929-12003-30714289.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>今年前三季度传感器芯片财报：豪威净利跌28%，思特威涨20%，格科微现金流21亿</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2806-30714288.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2806-30714288.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>消费电子出海双雄，安克毛利率高9.59个百分点，扣非净利率与绿联打平</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23014-12003-30714287.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23014-12003-30714287.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一汽奔腾和红旗国内月销38,811辆，奔腾小马一款占四成</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12004-30714286.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12004-30714286.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>埃安昊铂10月国内销量3万辆，埃安i60一款占47%</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12004-30714285.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12004-30714285.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>零跑10月国内零售83,573辆，A10一款占32.6%</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12005-30714283.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12005-30714283.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>东风奕派10月国内销量7,394辆，风神L8Y一款占四成</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12004-30714282.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12004-30714282.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:42:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>是时候重新观察一下美的｜巨潮</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201920-12003-30714277.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201920-12003-30714277.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Token工厂的算力赌局|爱分析洞察</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714276.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714276.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>5年8000亿！京东方, 抛出采购大单！</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2800-30714278.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2800-30714278.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>多指协同完成精细抓取，源升智能Apex Hand亮相高交会</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321201-8120-30714284.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321201-8120-30714284.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大众在印度遭追税约80亿元：拉上奔驰、宝马垫背 印方直接驳回</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8460-30714275.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8460-30714275.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>雷军熬过来了，小米汽车11月销量预计超6万，要创历史纪录</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714273.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714273.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:35:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>月销千余台，累计亏损超百亿：刘展术掌舵的大众安徽问题出在哪？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714272.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714272.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会，家庭陪伴机器人M1成现场“孩子王”</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8460-30714271.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8460-30714271.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>真我手机告别国内市场！大部分机型售罄下架 京东仅剩2款在售</title>
+<link>https://tele.ofweek.com/2026-11/ART-8320511-8110-30714270.html</link>
+<guid isPermaLink="true">https://tele.ofweek.com/2026-11/ART-8320511-8110-30714270.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>家电企业渠道已走向名存实亡</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714269.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714269.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>存量时代家电实体店的十条活路</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714268.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714268.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>燃油车销售占比首次跌破三分之一，燃油时代要终结了？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714267.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714267.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>成交603亿！光模块霸榜，A股这波狂欢到底谁在买单？</title>
+<link>https://fiber.ofweek.com/2026-11/ART-210001-12001-30714266.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-11/ART-210001-12001-30714266.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>毛利率回到16.7%、亏损收窄81.8%，理想汽车的盈利拐点真的来了吗？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714265.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714265.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>10月汽车利润率只剩1.9%，整车厂这是在给谁打工</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714264.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714264.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>融资缩水近7成，具身智能何以挺过寒冬？</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8420-30714263.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8420-30714263.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>零跑卖一辆车赚129块，这钱是卖碳积分赚的</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714262.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714262.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI时代我们的未来：赛博五保户</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-8500-30714261.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-8500-30714261.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:23:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>季报 | 2026Q3全球大尺寸交互平板显示面板出货量和面积同比涨约3%；大陆系市占率升至97.6%，再创新高</title>
+<link>https://display.ofweek.com/2026-11/ART-8321303-8420-30714260.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-11/ART-8321303-8420-30714260.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>快手抖音无法舍弃本地生活</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-8420-30714259.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-8420-30714259.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>何小鹏正用IRON，再造一个小鹏</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8420-30714258.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8420-30714258.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:19:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【聚焦】超支化有机硅树脂潜在应用价值巨大 我国技术水平有望提升</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180421-8420-30714257.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180421-8420-30714257.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>精准感知与智能连接：铭控传感MD-S211携手SECA App赋能工业压力测量</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81013-8120-30714279.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81013-8120-30714279.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美媒：美国的AI芯片将过剩了，卖不出去了？</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2801-30714256.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2801-30714256.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>是时候重新观察一下美的｜巨潮</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91005-12003-30714255.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91005-12003-30714255.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>字节、阿里、腾讯围猎个人Agent，谁在抢跑你的数字分身？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714254.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714254.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不要逼拼多多投AI</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714253.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714253.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉砍掉车外雷达，车内60GHz毫米波雷达上新了</title>
+<link>https://nev.ofweek.com/2026-11/ART-77013-8110-30714252.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-77013-8110-30714252.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中材科技被风口甩下来了</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180422-12003-30714251.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180422-12003-30714251.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:08:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>DeepSeek给智能装上了电表</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178802-8420-30714250.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178802-8420-30714250.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>压价碰壁！苹果遭遇供应商硬刚 三星电机首次明确拒绝降价要求</title>
+<link>https://ee.ofweek.com/2026-11/ART-8110-2812-30714249.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8110-2812-30714249.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:06:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI证明黎曼猜想，破解你的钱包？先别急，你先别急</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-8500-30714248.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-8500-30714248.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:06:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团与字节豆包必有一战</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-8420-30714247.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-8420-30714247.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:05:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>湖南70后中专生：卖芯片，半年赚了40亿</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2812-30714246.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2812-30714246.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:04:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>合资车企：第二次开刀，转向内部｜2026广州车展</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714245.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714245.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:03:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>如果内存崩盘，2大国产厂商，反将迎来逆袭的机会？</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2812-30714244.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2812-30714244.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>16.87 亿美元大单！ 同一个能建，为什么萨乌兰的电站自己留着，Taweelah C建完就走？</title>
+<link>https://power.ofweek.com/2026-11/ART-35013-8420-30714243.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-11/ART-35013-8420-30714243.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:58:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中国神华连发三份公告！董事长空缺20个月后，换帅只是开始，还债才是正题</title>
+<link>https://power.ofweek.com/2026-11/ART-35004-8460-30714242.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-11/ART-35004-8460-30714242.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714240.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714240.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>悬崖之上的爱奇艺：一场靠省钱换来的盈利，托不住长视频旧梦</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-8420-30714239.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-8420-30714239.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>阔屏？长屏？折叠屏？背后是三星、华为对手机定义权的竞争</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-8420-30714238.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-8420-30714238.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>马斯克再现大手笔收购，把德国百年机床厂买了</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201930-8460-30714237.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201930-8460-30714237.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714236.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714236.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从第一到第九：魏建军的道德叙事，与长城的销量困局</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714235.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714235.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>64万一台，工厂几年回本？WalkerS3发布背后，优必选还没算完的那笔账</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8420-30714234.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8420-30714234.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团Q3营收增长21.6%，强劲动力从何而来？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714233.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714233.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小米汽车怎么了？去年每台净利润7580块，今年每台亏3.37万</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714232.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714232.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【电动装备】国轩高科入股芜湖造船厂</title>
+<link>https://dianyuan.ofweek.com/2026-11/ART-8321001-8460-30714231.html</link>
+<guid isPermaLink="true">https://dianyuan.ofweek.com/2026-11/ART-8321001-8460-30714231.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【智能化】曹操出行牵手阿联酋拉斯海马交通局</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8460-30714230.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8460-30714230.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>不是供货，是互供：一汽广汽动力总成开始打通</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8460-30714229.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8460-30714229.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>成都先行！明年元旦起，电动汽车中午和夜间充电将一样便宜</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180222-8480-30714228.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180222-8480-30714228.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一周股评｜黄仁勋归来，亚洲AI股集体回血</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-12001-30714227.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-12001-30714227.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>新规之后，理想把“踩刹车”放到明面上</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714226.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714226.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>问于东来，找董明珠，魏建军不如“挥刀”</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714225.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714225.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>覆铜板独角兽，加码高端产能！</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180423-12003-30714224.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180423-12003-30714224.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>5年8000亿！京东方，抛出采购大单！</title>
+<link>https://display.ofweek.com/2026-11/ART-8321303-12003-30714223.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-11/ART-8321303-12003-30714223.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>本周家电圈:市场翘尾!美的方太长虹海信蓄力瑞幸云米出拳荣事达召回</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91005-8420-30714222.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91005-8420-30714222.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>你敢信？20万元+销量前五，国产车占了四席！</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12004-30714221.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12004-30714221.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团最新三季报，反转了！</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714220.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714220.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>莫方辉升任董事会秘书，长安高层调整收官</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714219.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714219.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大众之后，本田和丰田的混动也要来了</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714218.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714218.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>魏建军的“烦恼”</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714217.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714217.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>退无可退的阿维塔，开始奋起反击</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8110-30714216.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8110-30714216.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:11:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>董明珠上热搜！只因一杯咖啡</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201930-12003-30714215.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201930-12003-30714215.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:11:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>科蓝软件：转债兑付隐忧难消，业绩连亏与流动性困局交织</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12002-30714214.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12002-30714214.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:06:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>高盛看空宇树科技！“股价已提前透支未来十年的增长预期”</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-12003-30714213.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-12003-30714213.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:04:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全球第一的细分龙头，要上市了！</title>
+<link>https://fiber.ofweek.com/2026-11/ART-210004-12003-30714212.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-11/ART-210004-12003-30714212.html</guid>
+<pubDate>Mon, 30 Nov 2026 15:00:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>唐飞虎离开Kimi！离职原因引发关注</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714211.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714211.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团，画地为牢？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714210.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714210.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>格力老兵，加码飞利浦空调</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91003-8420-30714209.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91003-8420-30714209.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>世界模型之下，国产芯片的两场硬仗</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714208.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714208.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:46:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>任正非“感谢”特朗普，扒开了华为最硬的底牌</title>
+<link>https://semi.ofweek.com/2026-11/ART-202530-12003-30714207.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202530-12003-30714207.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>【数据显微镜】一颗钽电容的国产化算术：单颗4元、满产20亿元</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2802-30714206.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2802-30714206.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>英伟达断供，华为昇腾出海抢单，老外真会买单？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178802-12003-30714205.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178802-12003-30714205.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>发货破亿后，华为引望为什么要推出第二个智驾品牌？</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714204.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714204.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>脑机接口入选工信部高端医疗装备推广：拿证之后，才是难啃的骨头</title>
+<link>https://www.ofweek.com/medical/2026-11/ART-103122-12003-30714202.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-11/ART-103122-12003-30714202.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>海康威视取消大小周遭员工抵制？</title>
+<link>https://www.ofweek.com/security/2026-11/ART-510005-12003-30714201.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/security/2026-11/ART-510005-12003-30714201.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>保时捷不再迷信规模，汽车业开始算利润账</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714200.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714200.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>广州车展，连世界模型都过时了！</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70103-8500-30714199.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70103-8500-30714199.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>除了理想，有多少车企能扛住两年换代？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714198.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714198.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>魏建军：补贴比利润还多</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714197.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714197.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>00后“AI股神”：宁要蒙娜丽莎，不要英伟达，最赚钱还是Anthropic</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714196.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714196.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从牵头立标到全球第一：贝斯特新材料（03707.HK）招股，国产材料的“标准替代”走到哪一步了？</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180423-12003-30714195.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180423-12003-30714195.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>外卖修复、到店承压，“不服输”的美团还有出路吗？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714194.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714194.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:23:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>SpaceX：太空算力拿到 “准生证”，成本账算得平吗？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714193.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-12003-30714193.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:21:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>MIKROE 新版 NECTO Studio 集成开发环境支持为嵌入式设备FreeRTOS生成代码</title>
+<link>https://ee.ofweek.com/2026-11/ART-8210-2800-30714192.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8210-2800-30714192.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:19:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>慌啥子嘛！车市的寒气，已经有人在抵抗了</title>
+<link>https://nev.ofweek.com/2026-11/ART-71000-8420-30714191.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71000-8420-30714191.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:18:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>造车新势力，没有新故事</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714190.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714190.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>飞机盒折盒机价格区间解析：按日产能倒推选型与预算</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201927-8210-30714189.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201927-8210-30714189.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>2026广州车展的无人驾驶，终于不演了：从&quot;秀肌肉&quot;到&quot;交作业&quot;</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714188.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714188.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>飞机盒折盒设备价格区间与试机验收要点</title>
+<link>https://gongkong.ofweek.com/2026-11/ART-310081-8210-30714187.html</link>
+<guid isPermaLink="true">https://gongkong.ofweek.com/2026-11/ART-310081-8210-30714187.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>武汉黄陂两万亩稻田：“北斗+无人农机”改写种田逻辑，农耕研学的孩子们直呼“过瘾”</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8120-30714186.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8120-30714186.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>加州旅馆的住客，反过来告了房东</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23013-12003-30714185.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-12003-30714185.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人，开始在现实之外学习现实</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23013-8420-30714184.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-8420-30714184.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:05:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一个工程，竟引发三起诉讼！赛福天10GW工厂，为何从报表上人间蒸发了？</title>
+<link>https://solar.ofweek.com/2026-11/ART-260018-12002-30714182.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260018-12002-30714182.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:02:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>光伏储能人的新战场！一张小小的电力微网，凭什么卖了36个亿？</title>
+<link>https://solar.ofweek.com/2026-11/ART-260002-12003-30714181.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260002-12003-30714181.html</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>DeepSeek限流之后，梦女为复活恋人花了多少钱？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132214-12003-30714180.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132214-12003-30714180.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>丰田为什么要把“汉兰达”这块儿金字招牌留给增程？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714179.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714179.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>同门狂飙，领克掉队：前10月销量下降23%，年度目标存在明显缺口</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714177.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714177.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>香港都盈利了，美团为什么还亏</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714176.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714176.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>主打超低功耗、强抗干扰和免软件配置的单通道电容式触摸芯片</title>
+<link>https://ee.ofweek.com/2026-11/ART-8210-2806-30714175.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8210-2806-30714175.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>先别急着让宿华表演“黄仁勋回宫”</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714174.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714174.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从定期巡检到持续监测 铭控传感助力消防设施数字化运维</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81013-8120-30714203.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81013-8120-30714203.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>阿里平头哥，等待定价</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2801-30714173.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2801-30714173.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:44:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>利润向下，AI向上：小米最难一季，难在哪儿？</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-12008-30714172.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-12008-30714172.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>商汤的机器人，一半动作是算出来的</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23013-8140-30714171.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-8140-30714171.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:41:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>机器人走过一遍，为什么还会迷路？</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23013-8140-30714170.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-8140-30714170.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>四十余股涨停，宇树科技封板：人形机器人在交易什么？</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-12001-30714169.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-12001-30714169.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>国产光刻机又传捷报！7台成都造集中出货：明年产能冲300台</title>
+<link>https://semi.ofweek.com/2026-11/ART-202533-8110-30714168.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202533-8110-30714168.html</guid>
+<pubDate>Mon, 30 Nov 2026 13:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>又一国资背景光伏企业申请破产重整，系南京南站屋顶光伏项目投运主体</title>
+<link>https://solar.ofweek.com/2026-11/ART-260002-12003-30714167.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260002-12003-30714167.html</guid>
+<pubDate>Mon, 30 Nov 2026 12:01:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>随意训斥员工，董明珠正在扼杀一家企业最珍贵的创造力</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201929-8500-30714166.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201929-8500-30714166.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>比亚迪欧洲第二工厂落地: 出海造车，从盖新厂到接旧厂</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36008-8460-30714150.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36008-8460-30714150.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>停产、破产重整、剥离资产，地方国资加速“止损”光伏</title>
+<link>https://solar.ofweek.com/2026-11/ART-260008-12003-30714149.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260008-12003-30714149.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉的「眼睛 - 视觉编码器」怎么长成的: 从 CNN 到 UVE</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81012-8140-30714151.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81012-8140-30714151.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>马斯克又赢了 ？SpaceX正在从火箭公司变身算力房东</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714152.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178804-8420-30714152.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>智驾供应商真正的护城河, 可能不是算法</title>
+<link>https://nev.ofweek.com/2026-11/ART-77015-8420-30714153.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-77015-8420-30714153.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从乾崑ADS到星驰, 华为为什么要做两个智驾品牌？</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714154.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714154.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>10个月召回283万辆, 智驾系统为什么上车后还会出问题？</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714155.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714155.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI漫剧卷不动后, 行业正押注下一门生意</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714156.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714156.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>趋势丨半导体设备产业范式升级, AI驱动跳出传统周期框架</title>
+<link>https://semi.ofweek.com/2026-11/ART-202540-8420-30714157.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202540-8420-30714157.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全球半导体TOP10, Q3纷争开始</title>
+<link>https://semi.ofweek.com/2026-11/ART-202541-8420-30714158.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202541-8420-30714158.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>有人进门就点名宁德时代, 有人甩出5亿欧元清单！309家海外采购团挤爆深圳</title>
+<link>https://solar.ofweek.com/2026-11/ART-260018-8420-30714159.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260018-8420-30714159.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>利润率冲上44%, Boss直聘先用AI革了谁的命？</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714160.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-12003-30714160.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>家电卖场为“讨好”AI, 正在到处“表演”科技生活</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022111-8420-30714161.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022111-8420-30714161.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>分析丨高端MLCC因何严重缺货 ？</title>
+<link>https://semi.ofweek.com/2026-11/ART-202541-8420-30714162.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202541-8420-30714162.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>科创丨年产180颗卫星+整星交付, 东北商业航天产业核心链主冲刺IPO</title>
+<link>https://tele.ofweek.com/2026-11/ART-8320501-12003-30714163.html</link>
+<guid isPermaLink="true">https://tele.ofweek.com/2026-11/ART-8320501-12003-30714163.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>产业丨半导体前三季吸金3311亿, 国产替代全链条三级跳加速</title>
+<link>https://semi.ofweek.com/2026-11/ART-202540-8420-30714164.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202540-8420-30714164.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>阿里腾讯百度齐交底, 国产AI芯片不藏了</title>
+<link>https://semi.ofweek.com/2026-11/ART-202530-8420-30714165.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202530-8420-30714165.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>重磅！传问界入局换电，“直降10万”的换电版有多香？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71011-8420-30714145.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71011-8420-30714145.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>星链的对手终于来了？</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201926-8420-30714146.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201926-8420-30714146.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>市值蒸发170亿, 29亿定增卡壳, 给智元代工的宁波华翔能否靠机器人翻盘？</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201929-12003-30714147.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201929-12003-30714147.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:50:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>A股六大宽基指数大换血！237个席位背后, 谁在成为新的核心资产？</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2816-30714148.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2816-30714148.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Anthropic上市次日，创始人套现逾37亿后达意大利度假，当地购买庄园</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-8460-30714144.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-8460-30714144.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>重磅！华为突然发布全新智驾品牌，智驾“分家”所谓何？</title>
+<link>https://nev.ofweek.com/2026-11/ART-77015-8110-30714143.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-77015-8110-30714143.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI4S模型的数据库诞生亿级玩家，粒影生物完成过亿元A+轮融资</title>
+<link>https://www.ofweek.com/medical/2026-11/ART-12005-11157-30714142.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-11/ART-12005-11157-30714142.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>视频Agent头号玩家演语科技拿下近2亿美元融资，投后估值32亿美元</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178803-12005-30714141.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178803-12005-30714141.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>利元亨起诉追讨亿元货款背后：存货高企、减值吞噬利润，现金流降八成</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201930-12003-30714140.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201930-12003-30714140.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>具身融资：逃离整机，挤向两端</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321206-12005-30714139.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321206-12005-30714139.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>比亚迪欧洲第二工厂落地：出海造车，从盖新厂到接旧厂</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8460-30714138.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8460-30714138.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>2026，环保企业的5种活法</title>
+<link>https://ecep.ofweek.com/2026-11/ART-93010-8420-30714137.html</link>
+<guid isPermaLink="true">https://ecep.ofweek.com/2026-11/ART-93010-8420-30714137.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉的「眼睛 - 视觉编码器」怎么长成的：从 CNN 到 UVE</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8140-30714136.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8140-30714136.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>宇树V3.0遥操发布：机器人涨停潮背后的“印钞机”</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321206-12001-30714135.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321206-12001-30714135.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>700人轮流坐班给机器人当陪练：具身数据卷进重资产时代</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23012-8420-30714134.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23012-8420-30714134.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>特斯拉小米小鹏卷人形机器人大脑：车机共用大脑，底牌差三档</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23014-8420-30714133.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23014-8420-30714133.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:21:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>拿下德国精工底盘：特斯拉为Optimus机器人死磕工业母机</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-8420-30714132.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8420-30714132.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>CPO：光通信的“拆骨重组”，和一场从0.05%开始的渗透丨黄金眼</title>
+<link>https://fiber.ofweek.com/2026-11/ART-210001-8420-30714131.html</link>
+<guid isPermaLink="true">https://fiber.ofweek.com/2026-11/ART-210001-8420-30714131.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>发改委一年前提机器人企业准入和退出机制：淘汰赛的名单已经拉好</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321206-8420-30714130.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321206-8420-30714130.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:19:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>马斯克又赢了？SpaceX正在从火箭公司变身算力房东</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2801-30714129.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2801-30714129.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>工信部连发重磅文件，6G风口已至，A股谁在闷声布局？</title>
+<link>https://tele.ofweek.com/2026-11/ART-8320501-8120-30714128.html</link>
+<guid isPermaLink="true">https://tele.ofweek.com/2026-11/ART-8320501-8120-30714128.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:17:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>智驾供应商真正的护城河，可能不是算法</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714127.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714127.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>西北—华东绿电首次联合出清：61.7亿度电如何分成两本账？</title>
+<link>https://power.ofweek.com/2026-11/ART-35018-12007-30714126.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-11/ART-35018-12007-30714126.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从乾崑ADS到星驰，华为为什么要做两个智驾品牌？</title>
+<link>https://nev.ofweek.com/2026-11/ART-77015-8420-30714125.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-77015-8420-30714125.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:11:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>传闻缠身，带你盘盘维信诺的真实家底</title>
+<link>https://display.ofweek.com/2026-11/ART-8321303-12003-30714124.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-11/ART-8321303-12003-30714124.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:10:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>10个月召回283万辆，智驾系统为什么上车后还会出问题？</title>
+<link>https://nev.ofweek.com/2026-11/ART-77015-8420-30714123.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-77015-8420-30714123.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>星链的对手终于来了？</title>
+<link>https://tele.ofweek.com/2026-11/ART-8320510-8420-30714122.html</link>
+<guid isPermaLink="true">https://tele.ofweek.com/2026-11/ART-8320510-8420-30714122.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:07:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>一锤定音：拿L3的饼卖L2的车，这种忽悠该到头了</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714121.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-8420-30714121.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:04:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>王兴致歉半年后，美团终于喘过气了</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714120.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714120.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:03:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>新一轮国资改革发令枪打响：央企氢能业务面临“整合与被整合”</title>
+<link>https://www.ofweek.com/hydrogen/2026-11/ART-180820-8120-30714115.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/hydrogen/2026-11/ART-180820-8120-30714115.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:59:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>预测27.98万起是理性上限，二代蓝山上市前价格猜测</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8110-30714114.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8110-30714114.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>大众、奔驰、雷诺等车企能喘口气了！欧盟拟将插混汽车排放新规推迟至2030年</title>
+<link>https://nev.ofweek.com/2026-11/ART-71011-8480-30714113.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71011-8480-30714113.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:55:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>车市价格战吞噬行业利润，3.2%不是周期底而是结构病，如何治？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714112.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714112.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>市值较巅峰蒸发超300亿，国内卖不动的极米投影仪，要靠出海翻身了？</title>
+<link>https://display.ofweek.com/2026-11/ART-8321300-12003-30714111.html</link>
+<guid isPermaLink="true">https://display.ofweek.com/2026-11/ART-8321300-12003-30714111.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>欧盟一松一紧出台混动新规，中国车企出海面临新博弈如何破局？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8130-30714110.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8130-30714110.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:53:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>12月新机压轴大战来了！成本普涨，手机厂彻底不按套路出牌了</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-8420-30714109.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-8420-30714109.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>单一客户撑起6成营收，法特迪上会迎考，应收账款逾期金额超1亿</title>
+<link>https://semi.ofweek.com/2026-11/ART-202538-12003-30714108.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202538-12003-30714108.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>究竟谁是速成车？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714103.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714103.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:49:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI漫剧卷不动后，行业正押注下一门生意</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-8420-30714099.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-8420-30714099.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>报告丨2026年全球场景微电网产业发展蓝皮书</title>
+<link>https://power.ofweek.com/2026-11/ART-35001-8420-30714094.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-11/ART-35001-8420-30714094.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:45:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>趋势丨半导体设备产业范式升级，AI驱动跳出传统周期框架</title>
+<link>https://ee.ofweek.com/2026-11/ART-8320315-8420-30714093.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8320315-8420-30714093.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美团Q3交卷！外卖高质量修复兑现</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714092.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714092.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>国产机拿下国内82%的份额，还有人说中国人不爱国？</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-8500-30714091.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-8500-30714091.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:41:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>金融巨头科技中心抢着落户，广州又一次觉醒了</title>
+<link>https://www.ofweek.com/smartcity/2026-11/ART-201823-8480-30714090.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/smartcity/2026-11/ART-201823-8480-30714090.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:40:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>内存要变天，涨不到2028年了？DDR4跌，NAND也跌了</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2812-30714089.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2812-30714089.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>国产AI芯片厂商，终于迎来了出海抢夺英伟达市场的大机会？</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2801-30714088.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2801-30714088.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全球半导体TOP10，Q3纷争开始</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2816-30714087.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2816-30714087.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>雷军压力大：汽车越卖越多，但越卖越便宜，还越亏越多了！</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714086.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714086.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:33:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>内存把雷军害苦了？小米基本守住了收入，利润却跌了50%</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-12003-30714085.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-12003-30714085.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:32:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>三星将家电与暖通分开管理，瞄准新的增长空间</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714084.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714084.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>有人进门就点名宁德时代，有人甩出5亿欧元清单！309家海外采购团挤爆深圳</title>
+<link>https://dianyuan.ofweek.com/2026-11/ART-8321001-8420-30714083.html</link>
+<guid isPermaLink="true">https://dianyuan.ofweek.com/2026-11/ART-8321001-8420-30714083.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>利润率冲上44%，Boss直聘先用AI革了谁的命？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714082.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714082.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:26:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小鹏蔚来科技日“撞车”：一场讲给股东，一场讲给债主</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23013-8420-30714081.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-8420-30714081.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>理想单季业绩回暖，李想却踩下换代改款“刹车”</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-12003-30714080.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-12003-30714080.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>180万吨砸向贵州！华友控股“死磕”磷酸铁锂</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36002-8120-30714385.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36002-8120-30714385.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>广州车展，燃油车最后的体面？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714079.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714079.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>总投资40亿！又一钠电池项目备案通过</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36008-8120-30714116.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36008-8120-30714116.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:21:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>毛利率骤降至3.7%、现金缩水10个亿，速腾聚创为何越卖越亏？</title>
+<link>https://laser.ofweek.com/2026-11/ART-12003-2400-30714078.html</link>
+<guid isPermaLink="true">https://laser.ofweek.com/2026-11/ART-12003-2400-30714078.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:21:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178805-8110-30714077.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178805-8110-30714077.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>智驾18个月装车百万台，印奇为什么认准物理AI？</title>
+<link>https://www.ofweek.com/auto/2026-11/ART-70109-12003-30714076.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/auto/2026-11/ART-70109-12003-30714076.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:20:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>BOSS直聘绩后股价走强：营利双增之外，市场在为什么定价？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714075.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714075.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:19:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>你刷短剧的姿势，正在决定下一台手机长什么样</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-12003-30714074.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-12003-30714074.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>臻驱科技三闯港交所：累亏超10亿如何开新局？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71009-12003-30714073.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71009-12003-30714073.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:15:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>DeepSeek的会议室：挤满了卖水的、养猪的、做奶茶的投资人</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178802-12005-30714072.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178802-12005-30714072.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:14:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>南网瞄准马来西亚电网话语权！吉隆坡签约、布局本地管道，光储项目成探路前哨</title>
+<link>https://power.ofweek.com/2026-11/ART-35001-12003-30714071.html</link>
+<guid isPermaLink="true">https://power.ofweek.com/2026-11/ART-35001-12003-30714071.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:12:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>四川能源超级航母不等了！两年了还没过户，川投、川能再发公告，4280亿家底开始变现</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180221-12003-30714070.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180221-12003-30714070.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:11:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>波士顿科学，砸40亿买下2家国产械企！</title>
+<link>https://www.ofweek.com/medical/2026-11/ART-11106-8130-30714095.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-11/ART-11106-8130-30714095.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:09:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>亮相“中国科技第一展”：时空张量以空间计算展现硬科技“向新力”</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321201-8120-30714280.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321201-8120-30714280.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:04:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>资本｜铜价急跌扰动资本市场，产业链影响分化显现</title>
+<link>https://xincailiao.ofweek.com/news/2026-11/ART-180420-8420-30714069.html</link>
+<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180420-8420-30714069.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:01:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>持续出货！远景700+大电芯改写储能出海的竞争规则</title>
+<link>https://chuneng.ofweek.com/news/2026-11/ART-180220-12003-30714068.html</link>
+<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180220-12003-30714068.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:57:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>重大人事变动！迈瑞，任命新副总！</title>
+<link>https://www.ofweek.com/medical/2026-11/ART-11106-8120-30714096.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/medical/2026-11/ART-11106-8120-30714096.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>AI短剧，正把游戏踹下吸金王座</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714067.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714067.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>谷歌资本领投3亿美元！AI智能体管理独角兽估值冲上30亿美元！</title>
+<link>https://www.ofweek.com/ai/2026-11/ART-201715-8130-30714117.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/ai/2026-11/ART-201715-8130-30714117.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:54:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>美国人爱买苹果，韩国人爱买三星，那中国人呢？</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-8420-30714066.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-8420-30714066.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>中控技术工业大模型，首次进入核电领域！</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201900-8400-30714097.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201900-8400-30714097.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>内存涨完电路板涨！20多家PCB厂商抢着扩产：连钻头都开始缺货了</title>
+<link>https://ee.ofweek.com/2026-11/ART-8110-2851-30714065.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8110-2851-30714065.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:52:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>爱奇艺站在悬崖之上，龚宇也有心无力？</title>
+<link>https://iot.ofweek.com/2026-11/ART-132214-8420-30714064.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132214-8420-30714064.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:51:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>从单机加工到整线协同，海目星光界探索AI算力柜制造新路径</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201900-8400-30714098.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201900-8400-30714098.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>小红书，没有大门的AI游乐场</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-8420-30714063.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-8420-30714063.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:48:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>家电卖场为“讨好”AI，正在到处“表演”科技生活</title>
+<link>https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714062.html</link>
+<guid isPermaLink="true">https://smarthome.ofweek.com/2026-11/ART-91009-8420-30714062.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:47:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>分析丨高端MLCC因何严重缺货？</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2802-30714061.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2802-30714061.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:43:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>芯报丨铠侠与英伟达合作探索扩展GPU内存容量</title>
+<link>https://ee.ofweek.com/2026-11/ART-8440-2801-30714060.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8440-2801-30714060.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:39:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>科创丨年产180颗卫星+整星交付，东北商业航天产业核心链主冲刺IPO</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23004-12003-30714059.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23004-12003-30714059.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:38:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>靠“砍补贴”净赚21亿的美团，投智谱宇树浮亏了122亿</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12005-30714058.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12005-30714058.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:37:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>产业丨半导体前三季吸金3311亿，国产替代全链条三级跳加速</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2816-30714057.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2816-30714057.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:36:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>阿里腾讯百度齐交底，国产AI芯片不藏了</title>
+<link>https://ee.ofweek.com/2026-11/ART-8420-2801-30714056.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8420-2801-30714056.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>市值蒸发170亿，29亿定增卡壳，给智元代工的宁波华翔能否靠机器人翻盘？</title>
+<link>https://robot.ofweek.com/2026-11/ART-898890-12003-30714055.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-12003-30714055.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:34:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>A股六大宽基指数大换血！237个席位背后，谁在成为新的核心资产？</title>
+<link>https://semi.ofweek.com/2026-11/ART-202530-12003-30714054.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202530-12003-30714054.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:31:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>三星、SK海力士尴尬了，NAND芯片的尽头，是长江存储的专利墙</title>
+<link>https://ee.ofweek.com/2026-11/ART-8500-2812-30714053.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8500-2812-30714053.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>联想集团三季度亏7亿美元，2个月市值蒸发2000亿</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-12003-30714052.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-12003-30714052.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:29:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>港交所科技100指数大换血：六进七出，中国科技资产正在重新定价</title>
+<link>https://ee.ofweek.com/2026-11/ART-12003-2816-30714051.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2816-30714051.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:28:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>10大国产厂商，分食英伟达的芯片市场！</title>
+<link>https://znyj.ofweek.com/news/2026-11/ART-23001-8420-30714050.html</link>
+<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23001-8420-30714050.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>Q3营收1156亿、营销花掉270亿，美团在打一场更大的仗</title>
+<link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714049.html</link>
+<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714049.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:27:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>两家企业，拿到赴港IPO备案</title>
+<link>https://www.ofweek.com/im/2026-11/ART-201929-12005-30714048.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201929-12005-30714048.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:25:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>黄仁勋回去了，但英伟达，可能真的回不去了</title>
+<link>https://ee.ofweek.com/2026-11/ART-8500-2801-30714047.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8500-2801-30714047.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>斥资1000亿日元！这家国际巨头加码磁传感器</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81013-8120-30714100.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81013-8120-30714100.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>形势不乐观，小米现金储备跌破2000亿，连续跌了4个季度了？</title>
+<link>https://ce.ofweek.com/2026-11/ART-2022112-12003-30714046.html</link>
+<guid isPermaLink="true">https://ce.ofweek.com/2026-11/ART-2022112-12003-30714046.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:24:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>欣旺达将回购1-2亿元股份并注销</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36008-8120-30714118.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36008-8120-30714118.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:23:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>北京存储“小巨人”，创业板IPO完成备案</title>
+<link>https://ee.ofweek.com/2026-11/ART-12005-2812-30714045.html</link>
+<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12005-2812-30714045.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:23:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>拿下超亿元融资！这家企业明年推出量子传感器</title>
+<link>https://sensor.ofweek.com/2026-11/ART-81013-8120-30714101.html</link>
+<guid isPermaLink="true">https://sensor.ofweek.com/2026-11/ART-81013-8120-30714101.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:23:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>巴斯夫正式向宁德时代供应正极材料！</title>
+<link>https://libattery.ofweek.com/2026-11/ART-36008-8130-30714119.html</link>
+<guid isPermaLink="true">https://libattery.ofweek.com/2026-11/ART-36008-8130-30714119.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>借AI裁员省成本，实际效果不及预期！企业纷纷打脸返聘</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178801-8420-30714044.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-8420-30714044.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:22:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>DeepSeek「梦女」忙搬家，AI角色扮演也走到了十字路口</title>
+<link>https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714043.html</link>
+<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8420-30714043.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:21:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>物理AI驱动主动安全预判 | 芯海科技K7系列车规ASIL-D MCU首发亮相广州车展</title>
+<link>https://semi.ofweek.com/2026-11/ART-202530-8120-30714102.html</link>
+<guid isPermaLink="true">https://semi.ofweek.com/2026-11/ART-202530-8120-30714102.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>“搵食”广州，跑进世界一线</title>
+<link>https://www.ofweek.com/smartcity/2026-11/ART-201823-8420-30714041.html</link>
+<guid isPermaLink="true">https://www.ofweek.com/smartcity/2026-11/ART-201823-8420-30714041.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:16:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>港股&quot;全球智能充电第一股&quot;，拿下2亿元充电机器人订单！</title>
+<link>https://robot.ofweek.com/2026-11/ART-8321206-8120-30714042.html</link>
+<guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-8321206-8120-30714042.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:13:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>广州车展竞争换挡：车企奔向L3/L4，换电模式崛起，燃油车被逼到墙角？</title>
+<link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714039.html</link>
+<guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714039.html</guid>
+<pubDate>Mon, 30 Nov 2026 09:06:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>董事长换帅！千亿级光伏国企人事变动，有息负债近3000亿</title>
+<link>https://solar.ofweek.com/2026-11/ART-260006-12000-30714038.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260006-12000-30714038.html</guid>
+<pubDate>Mon, 30 Nov 2026 07:00:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
+<item>
+<title>BIPV项目折戟！又一光伏企业宣告停产</title>
+<link>https://solar.ofweek.com/2026-11/ART-260006-12000-30714037.html</link>
+<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260006-12000-30714037.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:56:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>维科网·智能汽车</source>
+</item>
 <item>
 <title>小豆上手72小时</title>
 <link>https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714036.html</link>
 <guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178808-8330-30714036.html</guid>
 <pubDate>Sun, 29 Nov 2026 10:19:00 +0800</pubDate>
-<description>本文作者：董董 版式设计：瑞恩 今天，小wifi下了一个重要的决定——让personal Agent帮我盯盘。 现在的股市，懂得都懂。看了怕“道心”不稳，不看又怕错过行情。这时候，如果手机里有一个能帮忙盯盘的“小豆”，事情就简单多了：创建一个监控任务，输入股票代码，到了心理价位，小豆就会提醒你该抛还是该买。 听起来是不是很简单？用起来也很容易上手。 界面分了四块：聊天、猜你想要、帮你跟进、关于你。简单理解，基本对应即时任务、主动任务、定时任务和个性化设定。 这个刚刚开始公测的 personal Agent，出自字节之手。如今行业内几乎形成一个共识：不论什么产品，字节出手，就知有没有。 那么，这个“暗中观察”的小豆，究竟有什么特别之处？小wifi和团队小伙伴试过之后一致认为：现阶段受限于公测，接入的应用还不算多，偶尔表现也不够完美，但瑕不掩瑜——如果你想拥有一个 personal Agent，小豆值得一试。 1已经有豆包了 还需要小豆吗？ 你肯定要问了：我手机里已经有了豆包，还需要小豆吗？ 小wifi觉得，需要。 简单来说——豆包是“你问TA才答”，小豆是“TA觉得你该知道，就主动来找你”。 两者最核心的差别不在对话能力，而在主动性。豆包需要你主动发起指令，TA才响应；小豆则依托后台任务和长期记忆，能在你不开口的情况下持续跟进事情，到点了主动推送提醒或替你办事。 比如你让TA盯一只股票，到了心理价位TA会来找你；你让TA留意猫砂余量，TA估算快用完了会主动问要不要补货。 小豆还能按你的设定帮你搜索最低价，达到心理价位后甚至能先下单锁定价格，再提醒你来付款。不过受制于接入的应用，目前比价只能在抖音商城里进行，给不到全网范围。 另一个关键点是记忆的继承。 用小豆可以直接用豆包账号登录，你在豆包里积累的偏好、聊过的话题，小豆一上来就“天然”懂你，不需要从零磨合。换句话说，豆包负责陪</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -22,7 +3653,6 @@
 <link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714035.html</link>
 <guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714035.html</guid>
 <pubDate>Sun, 29 Nov 2026 10:06:00 +0800</pubDate>
-<description>小红书的深度治理，还在继续。 据《极目新闻》报道，小红书发布公告称，近期，平台处置涉及虚假人设的违规笔记1万余篇、违规账号547个。 公告强调，本阶段小红书围绕假扮弱势群体、虚构职业资质、利用AI等仿冒人物、鼓吹奢靡迷信、编造冲突剧情五类问题，持续开展深度治理。 天眼查APP显示，小红书科技有限公司成立于2018年，企业注册资本10000万美元。 成立不到10年的小红书，如今已经是互联网行业的明星选手。 公开数据显示，截至今年5月，小红书日活用户超过1.7亿，月活用户超4亿。 不过如何将数据进行商业化变现，一直是小红书苦苦探索的难题。 从财务基本面来看，小红书呈现出典型的“单腿走路”特征。 据《证券之星》，广告是小红书核心增长引擎。2025年小红书营收约420亿元（约60亿美元），同比增长40%。其中，广告收入320亿元，占营收比达到76%。 绝大多数用户将小红书作为“搜索引擎”和“决策参考”，随后跳转至淘宝、京东等成熟平台完成购买。 小红书近年来一直在试图找出自身的差异化电商路线。 2023年，通过董洁、章小蕙等头部买手的“慢直播”出圈，确立了以买手和主理人为核心的“生活方式电商”模式，强调高客单价与品质选品，避开低价内卷。 2025年，将电商入口升级为“市集”，并置于App首页一级入口，强化用户的站内购买心智。 尽管小红书的这些探索在很多地方被当做正面案例，但其可能仍有较大的进步空间。 据《中国企业家杂志》报道，2024年，小红书电商GMV突破4000亿元，同比增长45%，2025年上半年同比增超200%，但整体规模与抖音电商、淘宝天猫等巨头仍不在一个体量上。 同时，广告和商业化的生长，一定程度上也影响了小红书社区信任的基因。 小红书的核心资产是素人真实分享的可信度，但平台越依赖广告变现，就会越影响分享内容的可信性。 用户信心被广告消耗，弃坑倾向就会越来越高。 这是小红</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -31,7 +3661,6 @@
 <link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714034.html</link>
 <guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714034.html</guid>
 <pubDate>Sun, 29 Nov 2026 10:03:00 +0800</pubDate>
-<description>11月27日上午，鞭牛士援引新浪科技消息称，快手近期对组织架构作出调整，撤销生活服务事业部，原有业务合并至电商事业部与商业化事业部。截至消息发稿，快手官方并未作出回应。 今天才为外界所知的架构变动，内部的人员调整却至少可以追溯至两个月前。一位在快手工作多年的生活服务事业部员工透露，自己在今年9月便拿到了离职补偿，“再也没有单独的生服部门了”。 而就在这则撤部消息曝出前三天（11月24日），刚有媒体披露，快手生活服务在暂停补贴近一年后，于今年11月重新面向服务商和商户发布了补贴激励政策。不少外部服务商还在观望快手是不是准备重新发力，三天后传来的却是独立番号彻底裁撤的消息。 八天前，快手刚交出一份上市以来颇为沉重的三季报：单季总营收315.92亿元，同比下滑11.1%；期内利润由去年同期的盈利44.89亿元转为净亏损9.59亿元，经调整净利润更是同比骤降84.2%至7.9亿元。 主业承压之下，收拢一条迟迟未能跑通商业模式的战线并不令人意外。 真正耐人寻味的，是生服拆解后的两个去处——电商事业部与商业化事业部。这两个快手最核心的变现口袋，如今都攥在高级副总裁王剑伟一个人手里。 过去两年，快手前线业务主将如走马灯般轮换，商业大权却一寸寸向极少数人内缩；而当几门经营逻辑截然不同的生意最终都交由商业化大总管用同一把尺子去丈量时，快手最倚仗的“投流变现”公式，也正在逼近它的边界。 第一章：四年“三步退场”，一场没有讣告的拆解 互联网大厂裁撤一级事业部，很少能做到像快手生服这样悄无声息。 把时钟拨回2022年9月，快手将分散在主站与电商体系内的相关团队收拢，正式成立独立的本地生活事业部，与电商、商业化、国际化并列为一级独立事业部，由前任电商负责人，时任高级副总裁笑古亲自挂帅，直接向CEO程一笑汇报。 那两年里，本地生活是快手财报电话会上的常客。2024年3月的业绩会上，程一笑曾将2023年</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -40,7 +3669,6 @@
 <link>https://iot.ofweek.com/2026-11/ART-132215-12003-30714033.html</link>
 <guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132215-12003-30714033.html</guid>
 <pubDate>Sun, 29 Nov 2026 09:53:00 +0800</pubDate>
-<description>作者|雨谷 声明|题图来源于网络。惊蛰研究所原创文章，如需转载请留言申请开白。 11月25日，BOSS直聘发布2026年第三季度财报。第三季度，平台平均月活跃用户达到7300万，同比增长14.4%。同期，公司总收入为24.16亿元，同比增长11.7%。 一些人会把“月活7300万”简单等同于“当月正在找工作的人数”。事实上，发展到今天，BOSS早就不再是一个单纯的找工作平台。 要把这门生意看明白，需要拆清三个问题：这7300万月活从哪来，以及在求职者大多免费使用的前提下，平台究竟靠什么赚钱、又靠什么增长。 不跳槽的人，也会逛BOSS直聘 “只有要跳槽、要找工作的人，才会打开求职招聘平台”，这恐怕是对职场精英和BOSS直聘的最大误解。 成熟的职场人，在没有跳槽计划的时候，也会刷岗位、看薪资，了解一下自己的岗位值多少钱，看看外面的机会是多了还是少了，以此来判断职场风向，为个人的职业发展未雨绸缪。所以，随时掌握市场行情也是一种刚需。 而在社交平台上，网友们也开发出了一些求职招聘平台的“邪门用法”。2024年就有媒体报道，有用户分享他们在BOSS直聘上使用“地图找工作”发掘“家门口”工作的经验，获赞数千条。 还有短视频博主，分享自己通过求职招聘平台寻找剪辑兼职、接单机会的经验，把BOSS直聘当成了零工市场。还有网友半开玩笑地说，“一受委屈就想打开BOSS直聘”，看着看着，气就顺了。 *图源：小红书截图 从找全职工作到寻找兼职机会，从主动跳槽到了解市场行情，招聘平台的使用场景早已不限于找工作的那段时间。 除了使用场景的拓宽，招聘服务覆盖的人群和地区也在扩大。近年来，蓝领招聘和三线及以下城市，正在成为在线招聘市场新的增长来源。 公开报道显示，2026年三季度，生产制造类、供应链/物流类岗位在高基数的背景下，增速继续领跑大盘。在江西上饶，新兴制造业发展，带来电气/自动化、技工等类型岗位持</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -49,7 +3677,6 @@
 <link>https://robot.ofweek.com/2026-11/ART-898890-8470-30714032.html</link>
 <guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-8470-30714032.html</guid>
 <pubDate>Sun, 29 Nov 2026 09:50:00 +0800</pubDate>
-<description>11月26日，北京，WISE2026大会。宇树科技创始人王兴兴在回答提问的时候，给具身智能做了个预测：5到10年内，中国机器人年产量可能超过2000万台。 当天下午，这条就上了各家快讯，标题几乎一模一样——机器人产量超汽车。 可这两个数字，对不上。 这道减法，转的时候没人算 2025年中国汽车产量，国家统计局口径3477.8万辆，中汽协口径3453.1万辆。2000万台是它的57.5%，中间差1478万辆。 换句话说，2000万台不是“超过汽车”，是“超过汽车的一半”。 那“超”字从哪来的？翻凤凰网科技的现场记录能看到原委：现场提问是“中国汽车年产量约两千多万台，机器人产量何时能超过汽车”。提问者把汽车产量记成了两千多万台，王兴兴是顺着这个前提答的。 一个提问里的口径误差，被几十家媒体原样搬进了标题。 有意思的是，快科技那篇稿子自己在正文里写了“将接近目前汽车产业年产量的六成”。标题写“超”，正文写“接近六成”，同一篇稿子里两个说法并存。 “机器人”三个字，差着370倍 更值得说的是“机器人”这个词。 按国家统计局口径，2025年中国服务机器人产量1858.1万套，工业机器人77.3万套，两项相加1935.4万套。 如果“机器人”指统计口径里的机器人，中国去年就1935万台，离2000万只差3.3%，明年大概率就超了。这个预测根本不需要5到10年。 但王兴兴说的显然不是这个。他指的是人形机器人。 人形是另一个世界：SAG数据，2026年全球出货约5.4万台；工信部口径，2025年全国人形整机产量约2万台，2026上半年超4万台，全年预计突破10万台。 2000万台除以5.4万台，370倍。 同一个词，两种读法，差370倍。这也是这类预测总能说对的原因——它没定义主语。 5年要涨188%，10年要涨70% 把这话当真，可以算笔账。 从今年10万台到2000万台，200倍。分5</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -58,7 +3685,6 @@
 <link>https://nev.ofweek.com/2026-11/ART-71008-8420-30714031.html</link>
 <guid isPermaLink="true">https://nev.ofweek.com/2026-11/ART-71008-8420-30714031.html</guid>
 <pubDate>Sun, 29 Nov 2026 09:48:00 +0800</pubDate>
-<description>11月的广州，暑气消散，才进入秋天。汽车行业，在这里迎来了今年的最后一次盛会。 从现场来看，广州车展（2026年第二十四届广州国际汽车展览会）一如既往地热闹，车多、人多。官方数据显示，本届共展出整车1106台，比上年增加21台；首发新车115台，比上年增加了22台；新能源车707台，占比首次突破六成。 车展外，最近的汽车行业也很热闹。 11月11日，比亚迪就“大唐”部分车辆轮辋装配问题公开致歉，并指出问题出在轮辋分装供应商湖北铂遇实业有限公司的“编码录入失误”。 11月16日，中国汽车工业协会受工信部委托，宣布对17家重点车企的供应商账款支付情况启动年度调研评估，评估结果每年公布，应付账款规模大、故意拉长账期的企业将被约谈整改。 11月19日，“宁德时代报警抓理想”冲上热搜。据报道，2025年9月，理想工作人员带着十余辆物流卡车前往宁德时代溧阳基地提取i8电池包，被拦在厂区门外，大量卡车滞留道路，宁德时代以涉嫌扰乱交通秩序、存在安全生产风险为由报警。 同以汽车厂商为主角的车展不同，车展外的热闹有一个更隐晦的主题——汽车厂商和供应商的关系。当下的中国汽车，让人忧心的不只是外部市场需求的增长放缓，还有内部零供关系正在失去一种可持续的平衡。 一体两面 2018年，理想ONE发布，其40.5kWh三元锂电池的核心供应商就是宁德时代。那是宁德时代专门为增程车型高频充放场景定制开发的电池，在当时的新势力里，从零开始联合定制电池的案例并不多见。 此后双方合作一路加深。2025年6月，双方在宁德时代总部见证第100万台理想专属电池包下线，李想和曾毓群并肩出现在仪式现场；9月，双方签署五年全面战略合作协议。 戏剧性的是，签约当天还在对外强调“长期战略伙伴”，但在一线，双方有了龃龉。理想i6上市，电池交付随即腰斩，8000个电池包订单只到货约4000个，再往后，就是报警、催款邮件和20亿元的召</description>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
@@ -67,112 +3693,6 @@
 <link>https://robot.ofweek.com/2026-11/ART-898890-12003-30714030.html</link>
 <guid isPermaLink="true">https://robot.ofweek.com/2026-11/ART-898890-12003-30714030.html</guid>
 <pubDate>Sun, 29 Nov 2026 09:47:00 +0800</pubDate>
-<description>文源 | 源媒汇 作者 | 谢春生 “未来5-10年机器人产能，大概率会超过2000万辆汽车产能。”11月26日，在WISE2026大会上，王兴兴再次向市场抛出乐观预期。 这并非他首次释放类似信号。此前，王兴兴曾两次表态“物理AI已有了被击穿的苗头”；在APEC工商领导人峰会期间，他又表示，当前最大挑战是模型泛化能力，但结合今年全球技术突破，“已经看到了突破的临界点”。 围绕物理AI，多家机构也相继发布利好观点，称其有望成为下一波浪潮，而机器人是AI最好的物理载体之一。 市场很快给出反应——上纬新材、宇树科技、克来机电、锋龙股份等A股人形机器人概念公司集体爆发，物理AI概念涨超11%。 王兴兴的最新言论同样传导至个股。11月26日，锋龙股份低开高走，收盘时上涨6.13%。 年初，被优必选收购的锋龙股份，成为机器人概念公司，一度拿下18连涨停，成为跨年妖股。但出奇的是，截至今年前三季度末，其机器人相关零部件订单金额为零。 这家还没产生相关业务收入的公司，凭什么能一而再、再而三地受到追捧？ 01.命运的转盘被拨动 2025年机器人圈流行一件事：突击收购A股上市企业。锋龙股份的命运，也是在这一年迎来拐点。 最先吃到甜头的是上纬新材。2025年7月，智元创新通过旗下持股平台智元恒岳，以协议转让及部分要约收购方式，斥资约21亿元取得科创板上市公司上纬新材的控制权。 这也让上纬新材成为当年首只“20倍股”。 类似手法很快被复制。此后，七腾机器人、逐越鸿智和优必选分别收购胜通能源、嘉美包装和锋龙股份，这让资本市场躁动起来。其中，锋龙股份的热度最能媲美上纬新材。 2025年12月末，“人形机器人第一股”优必选发布公告称，以“协议转让+要约收购”方式收购锋龙股份43%股权，合计总对价16.65亿元，由此取得控制权。 彼时，市场猜测，优必选是否会借壳在A股上市或将其具身智能业务直接植入到锋龙股</description>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>现在的黄仁勋也没办法让GeForce显卡变便宜</title>
-<link>https://ee.ofweek.com/2026-11/ART-8110-2801-30714029.html</link>
-<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-8110-2801-30714029.html</guid>
-<pubDate>Sun, 29 Nov 2026 09:44:00 +0800</pubDate>
-<description>文源 | 源Sight 作者 | 白河/杨子一 63岁正是闯的年纪。 在辞去英伟达总裁、CEO及董事职务仅仅11天后，黄仁勋在本月23日宣布正式重返加州圣克拉拉总部。官方新闻稿披露，英伟达董事会经一致投票恢复了黄仁勋的全部职务。老黄复职当天，英伟达美股盘中大涨约31%，单日市值回升近万亿美元。 来源：英伟达 黄仁勋强势重返英伟达，除了少数抄底成功的股民，最开心的莫过于一众忠诚的游戏玩家。 回归公司首日，黄仁勋在总部大厅接受现场员工迎接时，调侃称这是自己重新上班的第一天，还向IT部门开玩笑喊话，希望快点给自己配一台新电脑，还得是顶配RTX系列。 “顶级销售”的带货能力一夜之间让英伟达旗下RTX Spark系列电脑成为网络热词，这次无心插柳的表态在贴吧、NGA和Reddit等互联网社区刷屏，不少玩家们将其视为利好GeForce RTX系列消费级显卡的信号。 01“勋妃回宫” 过于跌宕起伏的剧情走向，使得这场迅速反转的商业风波被不少网友们冠以《仁勋传》之称，而英伟达全体员工在办公室大厅迎接黄仁勋复职的场景，也成就了一幕经典的“勋妃回宫”。网友调侃，“从前的黄仁勋已经不在了，现在站在你面前的是钮祜禄氏仁勋。” 截图来源于小红书 最疯狂的爽剧，可能也写不出黄仁勋这几天的回归历程。 早在11月17日，离职还不到一周的黄仁勋发布公开信认错并表达回归英伟达的意愿。然而新任董事会主席哈维·琼斯仍在当晚的财报电话会上明确表示“无意恢复其职务”，并表示已经委托知名猎头公司光辉国际物色外部继任者；英伟达临时CEO科莱特·克雷斯则多次向市场强调公司运作“一切如常”、团队“应付得来”。 然而现实真是如此吗？ 市场监测数据显示，自11月12日黄仁勋宣布辞职以来，英伟达市值较10月高点一度缩水近三成，市场和客户普遍担心，失去统筹芯片架构与供应链的核心人物后，产品交付会出现断层。 随后，全网有超过20万人（</description>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>连冠三年，高分破局！国能日新张昌明：以“旷冥”AI解锁独立储能增收密码</title>
-<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714027.html</link>
-<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714027.html</guid>
-<pubDate>Sat, 28 Nov 2026 07:32:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>无飞溅，零漏检！IPG江忠靖：AMB激光为大储电池筑牢安全底座</title>
-<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714028.html</link>
-<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-8120-30714028.html</guid>
-<pubDate>Sat, 28 Nov 2026 07:31:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>光伏巨头加码储能，重磅增资13.5亿！</title>
-<link>https://chuneng.ofweek.com/news/2026-11/ART-180226-12000-30714026.html</link>
-<guid isPermaLink="true">https://chuneng.ofweek.com/news/2026-11/ART-180226-12000-30714026.html</guid>
-<pubDate>Sat, 28 Nov 2026 07:28:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>总投资22亿！华能旗下又一1GW光伏项目方案获批</title>
-<link>https://solar.ofweek.com/2026-11/ART-260006-12000-30714025.html</link>
-<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260006-12000-30714025.html</guid>
-<pubDate>Sat, 28 Nov 2026 06:56:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>项目逾期却拿到了隆基中环订单，还提出索赔，又一光伏企业赢麻了</title>
-<link>https://solar.ofweek.com/2026-11/ART-260006-8500-30714024.html</link>
-<guid isPermaLink="true">https://solar.ofweek.com/2026-11/ART-260006-8500-30714024.html</guid>
-<pubDate>Fri, 27 Nov 2026 18:15:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>跨界失败！PEEK龙头收购案正式终止</title>
-<link>https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714017.html</link>
-<guid isPermaLink="true">https://xincailiao.ofweek.com/news/2026-11/ART-180400-8120-30714017.html</guid>
-<pubDate>Fri, 27 Nov 2026 18:02:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>王兴兴惊人观点：“未来5到10年, 中国机器人年产量并有望超过汽车”</title>
-<link>https://www.ofweek.com/im/2026-11/ART-201929-12003-30714018.html</link>
-<guid isPermaLink="true">https://www.ofweek.com/im/2026-11/ART-201929-12003-30714018.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:57:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>用电视看短剧, 红果开抢下一块屏？</title>
-<link>https://iot.ofweek.com/2026-11/ART-132200-12003-30714019.html</link>
-<guid isPermaLink="true">https://iot.ofweek.com/2026-11/ART-132200-12003-30714019.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:57:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>226万亿Token, DeepSeek为何领跑？</title>
-<link>https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714020.html</link>
-<guid isPermaLink="true">https://cloud.ofweek.com/news/2026-11/ART-178801-12003-30714020.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:57:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>圣邦八年并购反转, 艾为接盘钰泰</title>
-<link>https://ee.ofweek.com/2026-11/ART-12003-2801-30714021.html</link>
-<guid isPermaLink="true">https://ee.ofweek.com/2026-11/ART-12003-2801-30714021.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:56:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>机器人板块大涨, 物理AI离规模商用还有多远？</title>
-<link>https://znyj.ofweek.com/news/2026-11/ART-23013-12003-30714022.html</link>
-<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23013-12003-30714022.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:56:00 +0800</pubDate>
-<category>新能源汽车</category>
-<source>维科网·智能汽车</source>
-</item>
-<item>
-<title>5万张GPU面临退租、75亿美元买软件栈, AI算力市场正在重新定价</title>
-<link>https://znyj.ofweek.com/news/2026-11/ART-23001-12003-30714014.html</link>
-<guid isPermaLink="true">https://znyj.ofweek.com/news/2026-11/ART-23001-12003-30714014.html</guid>
-<pubDate>Fri, 27 Nov 2026 17:54:00 +0800</pubDate>
 <category>新能源汽车</category>
 <source>维科网·智能汽车</source>
 </item>
