@@ -4,16 +4,34 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 01 Dec 2026 14:53:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:52:46 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>​自动驾驶与具身智能算法领域的重大突破：扩散块击破内存墙</title>
+<link>https://www.shujubang.com/detail/21589</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21589</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<description>彻底改变智驾芯片重点</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>大众汽车下一代域控核心：NXP的S32K5 MCU</title>
 <link>https://www.shujubang.com/detail/21587</link>
 <guid isPermaLink="true">https://www.shujubang.com/detail/21587</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <description>德国人追上来了</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>2026年乘用车线控制动研究报告</title>
+<link>https://www.shujubang.com/detail/21588</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21588</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<description>线控制动：EMB量产提速，厂商加码核心零部件布局</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
@@ -41,24 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21584</guid>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
 <description>德国人追上来了</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026-2027年新能源乘用车800-1000V高压平台及供应链全景研究报告</title>
-<link>https://www.shujubang.com/detail/21579</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21579</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<description>乘用车800V架构：26年渗透率倍增，千伏兆瓦超充、单芯片全域融合控制等加速量产</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026-2027年汽车AUTOSAR平台研究报告</title>
-<link>https://www.shujubang.com/detail/21578</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21578</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<description>汽车AUTOSAR研究：AI化、轻量化、“规范交付”，推进新场景应用落地</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>

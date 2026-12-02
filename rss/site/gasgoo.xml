@@ -4,148 +4,148 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 01 Dec 2026 14:53:03 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:52:48 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
 <item>
-<title>2026年10月乘用车自主品牌销量榜：比亚迪以420,362辆断层领跑丨盖世汽车研究院</title>
-<link>https://m.gasgoo.com/news/70479726.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479726.html</guid>
-<pubDate>Tue, 01 Dec 2026 14:18:20 +0800</pubDate>
+<title>欧摩威旗下ATE展示全干式线控制动方案，布局售后市场新需求</title>
+<link>https://m.gasgoo.com/news/70479890.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479890.html</guid>
+<pubDate>Wed, 02 Dec 2026 19:08:39 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>小米汽车11月交付连续两月站上5万辆关口，YU7 GT同步官宣价格调整方案</title>
-<link>https://m.gasgoo.com/news/70479725.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479725.html</guid>
-<pubDate>Tue, 01 Dec 2026 14:08:05 +0800</pubDate>
+<title>法雷奥售后亮相2026法兰克福上海汽配展，展示全新项目推动业务转型与价值重塑</title>
+<link>https://m.gasgoo.com/news/70479884.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479884.html</guid>
+<pubDate>Wed, 02 Dec 2026 18:22:09 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>长安启源11月全球销量63853辆</title>
-<link>https://m.gasgoo.com/news/70479724.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479724.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:56:03 +0800</pubDate>
+<title>美国全面禁止中国联网汽车法案将于下周投票表决</title>
+<link>https://m.gasgoo.com/news/70479875.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479875.html</guid>
+<pubDate>Wed, 02 Dec 2026 17:27:01 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>蔚来11月交付新车34323台</title>
-<link>https://m.gasgoo.com/news/70479723.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479723.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:51:51 +0800</pubDate>
+<title>发动机还在，但钱换了花法</title>
+<link>https://m.gasgoo.com/news/70479864.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479864.html</guid>
+<pubDate>Wed, 02 Dec 2026 15:53:48 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>大众安徽11月全球交付5,528台，国内销量同比增长58%</title>
-<link>https://m.gasgoo.com/news/70479721.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479721.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:49:21 +0800</pubDate>
+<title>布雷博推出欧七标准制动套件，粉尘排放最高降90%</title>
+<link>https://m.gasgoo.com/news/70479863.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479863.html</guid>
+<pubDate>Wed, 02 Dec 2026 15:09:59 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>安森美与丰田自动织机达成电动压缩机合作</title>
-<link>https://m.gasgoo.com/news/70479722.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479722.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:47:30 +0800</pubDate>
+<title>均胜电子发布新一代灵巧手</title>
+<link>https://m.gasgoo.com/news/70479854.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479854.html</guid>
+<pubDate>Wed, 02 Dec 2026 14:34:39 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>理想汽车11月交付45,250辆，MEGA交付量创历史新高</title>
-<link>https://m.gasgoo.com/news/70479720.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479720.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:43:25 +0800</pubDate>
+<title>吉利汽车前11月海外销量首破百万辆，新能源占比提升至63.9%</title>
+<link>https://m.gasgoo.com/news/70479853.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479853.html</guid>
+<pubDate>Wed, 02 Dec 2026 14:28:04 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>累计节省生产成本约3000万元，中国一汽扩大工业级3D打印设备部署</title>
-<link>https://m.gasgoo.com/news/70479711.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479711.html</guid>
-<pubDate>Tue, 01 Dec 2026 13:04:07 +0800</pubDate>
+<title>腾势汽车11月销量达15044辆，新品攻势与全球化布局双线提速</title>
+<link>https://m.gasgoo.com/news/70479851.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479851.html</guid>
+<pubDate>Wed, 02 Dec 2026 14:24:54 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>【国际快讯】欧盟对华混动车配额今日正式生效；比亚迪德国部分车型降价近四成；奔驰重启自愿离职方案</title>
-<link>https://m.gasgoo.com/news/70479714.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479714.html</guid>
-<pubDate>Tue, 01 Dec 2026 12:23:10 +0800</pubDate>
+<title>长安汽车11月销量24.22万辆，海外连续10个月高增</title>
+<link>https://m.gasgoo.com/news/70479850.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479850.html</guid>
+<pubDate>Wed, 02 Dec 2026 14:22:51 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>极氪11月交付3.3万辆，量产车下线突破100万辆</title>
-<link>https://m.gasgoo.com/news/70479713.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479713.html</guid>
-<pubDate>Tue, 01 Dec 2026 12:17:41 +0800</pubDate>
+<title>博世亮相2026上海法兰克福汽配展：全链路赋能行业合作伙伴</title>
+<link>https://m.gasgoo.com/news/70479852.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479852.html</guid>
+<pubDate>Wed, 02 Dec 2026 14:22:25 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>上汽通用五菱11月销量14.1万辆，新能源占75%</title>
-<link>https://m.gasgoo.com/news/70479712.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479712.html</guid>
-<pubDate>Tue, 01 Dec 2026 11:53:47 +0800</pubDate>
+<title>2026年10月轿车/SUV车型销量榜：银河星愿、比亚迪元分别登顶丨盖世汽车研究院</title>
+<link>https://m.gasgoo.com/news/70479849.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479849.html</guid>
+<pubDate>Wed, 02 Dec 2026 13:38:40 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>11月，零跑月销量再破10万！</title>
-<link>https://m.gasgoo.com/news/70479710.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479710.html</guid>
-<pubDate>Tue, 01 Dec 2026 11:29:12 +0800</pubDate>
+<title>蔚来能源与浙江高速能源签约，浙江高速服务区换电站已达114座</title>
+<link>https://m.gasgoo.com/news/70479848.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479848.html</guid>
+<pubDate>Wed, 02 Dec 2026 13:10:17 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>“车轮战”，大家不同步了？</title>
-<link>https://m.gasgoo.com/news/70479705.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479705.html</guid>
-<pubDate>Tue, 01 Dec 2026 11:06:53 +0800</pubDate>
+<title>尼得科智动选用安森美技术，用于混动汽车DC-DC转换器</title>
+<link>https://m.gasgoo.com/news/70479847.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479847.html</guid>
+<pubDate>Wed, 02 Dec 2026 13:07:53 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>地平线余凯回应 BIS 新规：当前整体不存在断货，部分备货可支撑4-6个月</title>
-<link>https://m.gasgoo.com/news/70479703.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479703.html</guid>
-<pubDate>Tue, 01 Dec 2026 09:56:30 +0800</pubDate>
+<title>中国汽车预计明年占英国新车销量四分之一</title>
+<link>https://m.gasgoo.com/news/70479843.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479843.html</guid>
+<pubDate>Wed, 02 Dec 2026 12:43:03 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>全球汽车内饰企业ENTEOR独立运营，原佛瑞亚内饰业务分拆落地</title>
-<link>https://m.gasgoo.com/news/70479702.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479702.html</guid>
-<pubDate>Tue, 01 Dec 2026 09:51:12 +0800</pubDate>
+<title>新能源11月销量“战报”：零跑破11万、比亚迪超50万</title>
+<link>https://m.gasgoo.com/news/70479838.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479838.html</guid>
+<pubDate>Wed, 02 Dec 2026 12:33:41 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>“车轮战”，大家不同步了？</title>
-<link>https://m.gasgoo.com/news/70479705.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479705.html</guid>
+<title>晓莺说 | 中国车企海外造车，究竟贵在哪里？</title>
+<link>https://m.gasgoo.com/news/70479599.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479599.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>又一中国车企加码巴西，当地汽车业呼吁设限</title>
-<link>https://m.gasgoo.com/news/70479654.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479654.html</guid>
+<title>汽车热管理公司，去数据中心搞“副业”</title>
+<link>https://m.gasgoo.com/news/70479731.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479731.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>【国际快讯】比亚迪德国部分车型降价近四成</title>
-<link>https://m.gasgoo.com/news/70479714.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70479714.html</guid>
+<title>国际 | 中国品牌明年或占英国新车销量25%</title>
+<link>https://m.gasgoo.com/news/70479840.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70479840.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
