@@ -4,10 +4,66 @@
 <link>https://www.sac.gov.cn/xw/bzhyw/index.html</link>
 <description>国家标准化管理委员会「标准化要闻」；页面本身是 jpaas 动态组件（无静态条目），本源直接调它的 build/unit 接口取列表片段</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 02 Dec 2026 21:52:52 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 02:10:01 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/sac_bzhyw.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>我国提出的数据管理领域国际标准提案正式立项</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_fa91a8643a8b4a84b1badd46540f60c9.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_fa91a8643a8b4a84b1badd46540f60c9.html</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>《铁路标准化发展“十五五”规划》发布</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_29998d99c734423caeadac44de3eacbe.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_29998d99c734423caeadac44de3eacbe.html</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>《甲醇燃料水上加注作业安全规程》强制性国家标准发布</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_06bf8359e8e44f5a82d31392f679899a.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_06bf8359e8e44f5a82d31392f679899a.html</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>我国提出的分散式多能系统领域国际标准提案获批立项</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_b59cfb0d433349e1a4e43cbe34a86691.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_b59cfb0d433349e1a4e43cbe34a86691.html</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>护航婴幼儿出行 婴幼儿背带（袋）国家标准将实施</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_22649f5ebd0a460e80a8e9d4f287050e.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_22649f5ebd0a460e80a8e9d4f287050e.html</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>两项自行车国家标准将实施</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_5b2779c02b4a435891cee087647da1bc.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_5b2779c02b4a435891cee087647da1bc.html</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
+<item>
+<title>信息无障碍国家标准修订发布</title>
+<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_5e81517ed6ad4bb58de88c43d1211db5.html</link>
+<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_5e81517ed6ad4bb58de88c43d1211db5.html</guid>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<category>标准政策及法规</category>
+<source>国家标准化管理委员会·标准化要闻</source>
+</item>
 <item>
 <title>我国牵头提出的基因组信息学数据通用要求国际标准成功立项</title>
 <link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_3c392aa03a954448afb9fb04fb0f8155.html</link>
@@ -109,62 +165,6 @@
 <link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_683dddb8da9b40bfaec3f0e6e8c4bd7b.html</link>
 <guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_683dddb8da9b40bfaec3f0e6e8c4bd7b.html</guid>
 <pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>《社区嵌入式服务设施 适老化设施配置规范》国家标准发布</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_8ded4ba1eaf0451fb57b67ab6ce1cef1.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_8ded4ba1eaf0451fb57b67ab6ce1cef1.html</guid>
-<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>国家市场监督管理总局局长刘桂平会见国际标准化组织（ISO）主席哈立德·苏菲</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_1acab47a29564e9991ef7fb81ca0c33f.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_1acab47a29564e9991ef7fb81ca0c33f.html</guid>
-<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>市场监管总局批准发布一批重要国家标准</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_011b22934d6745339b303a5ed750a779.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_011b22934d6745339b303a5ed750a779.html</guid>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>中非标准化合作交流会在京举办</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_8a1bec67e3f34a63b0f218422adcfe0f.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_8a1bec67e3f34a63b0f218422adcfe0f.html</guid>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>织密公共消防安全“标准防护网” 一批消防领域强制性国家标准发布</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_89fdbafb81eb470896593fae33d941c2.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_89fdbafb81eb470896593fae33d941c2.html</guid>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>第九届虹桥国际经济论坛“以标准助力科技创新与产业创新融合发展”分论坛成功举办</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_083f20089d5f466a8114daf84974a239.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_083f20089d5f466a8114daf84974a239.html</guid>
-<pubDate>Sat, 07 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>国家标准化管理委员会·标准化要闻</source>
-</item>
-<item>
-<title>守护职业健康 筑牢安全防线 眼面防护具特殊防护强制性国家标准正式发布</title>
-<link>https://www.sac.gov.cn/xw/bzhyw/art/2026/art_25810e0f7b5b455e98c7adbfbb106d9c.html</link>
-<guid isPermaLink="true">https://www.sac.gov.cn/xw/bzhyw/art/2026/art_25810e0f7b5b455e98c7adbfbb106d9c.html</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
 <category>标准政策及法规</category>
 <source>国家标准化管理委员会·标准化要闻</source>
 </item>

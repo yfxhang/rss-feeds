@@ -4,10 +4,19 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 02 Dec 2026 21:52:46 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 02:09:58 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026年L4出行生态研究报告</title>
+<link>https://www.shujubang.com/detail/21590</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21590</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<description>L4出行研究：市场迎来商业化拐点</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>​自动驾驶与具身智能算法领域的重大突破：扩散块击破内存墙</title>
 <link>https://www.shujubang.com/detail/21589</link>
@@ -50,15 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21585</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <description>佐思汽研智驾数据库</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>全球首搭曲面屏，2027版保时捷卡宴座舱域控制器拆解</title>
-<link>https://www.shujubang.com/detail/21584</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21584</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<description>德国人追上来了</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
