@@ -4,10 +4,34 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 07:15:26 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 06:43:27 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>欧冶半导体获高端合资品牌CMS定点，配套车型2027年量产</title>
+<link>https://m.gasgoo.com/news/70480217.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480217.html</guid>
+<pubDate>Sat, 05 Dec 2026 10:30:27 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>融资周报 | 智元完成数十亿元融资；光象科技完成数亿元融资</title>
+<link>https://m.gasgoo.com/news/70480139.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480139.html</guid>
+<pubDate>Sat, 05 Dec 2026 08:08:07 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>机器人，会是国产芯片的新机会吗？</title>
+<link>https://m.gasgoo.com/news/70480128.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480128.html</guid>
+<pubDate>Sat, 05 Dec 2026 07:30:26 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>这家车企召回近80万辆，涉及中国市场吗？</title>
 <link>https://m.gasgoo.com/news/70480179.html</link>
@@ -101,30 +125,6 @@
 <link>https://m.gasgoo.com/news/70480138.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70480138.html</guid>
 <pubDate>Fri, 04 Dec 2026 15:04:58 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>POLYN亮相AUTO TECH China 2026展示VibroSense TMS</title>
-<link>https://m.gasgoo.com/news/70480130.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480130.html</guid>
-<pubDate>Fri, 04 Dec 2026 14:45:46 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>Melexis推出高密度矩阵控制方案，驱动汽车外饰照明迈入新一代</title>
-<link>https://m.gasgoo.com/news/70480127.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480127.html</guid>
-<pubDate>Fri, 04 Dec 2026 13:16:08 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>车卖到130多国后，研发提速与“慢验证”怎么解？</title>
-<link>https://m.gasgoo.com/news/70480125.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480125.html</guid>
-<pubDate>Fri, 04 Dec 2026 13:07:09 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
