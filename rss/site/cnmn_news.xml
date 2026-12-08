@@ -4,10 +4,50 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 07 Dec 2026 06:48:01 +0800</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 13:02:55 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026腾冲科学家论坛——算力金属产业研讨会暨稀贵金属论坛举行</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475874</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475874</guid>
+<pubDate>Mon, 07 Dec 2026 11:58:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>融创无界 智启新局 2026第七届钛民品发展大会在娄底召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475873</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475873</guid>
+<pubDate>Mon, 07 Dec 2026 11:50:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>锚定攻坚目标 聚力冲刺收官——有研新材奋力打好年终攻坚战</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</guid>
+<pubDate>Mon, 07 Dec 2026 08:43:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国有色金属工业协会与哈萨克斯坦矿业联盟签署合作备忘录 推动中哈有色金属矿业务实合作</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475843</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475843</guid>
+<pubDate>Mon, 07 Dec 2026 08:22:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>西部矿业集团有限公司连续21年位居青海企业50强榜首</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</guid>
+<pubDate>Mon, 07 Dec 2026 08:17:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>重塑硅产业竞争逻辑：逆周期跨周期的协同调节</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475799</link>
@@ -125,46 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</guid>
 <pubDate>Tue, 01 Dec 2026 11:03:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>有色协会、上期所与中金岭南联合举办期货业务专场培训</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475673</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475673</guid>
-<pubDate>Fri, 27 Nov 2026 21:42:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>有色协会锂业分会2025—2026年度工作会在成都召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475672</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475672</guid>
-<pubDate>Fri, 27 Nov 2026 21:39:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026第三届中国国际锂业大会在成都召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475671</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475671</guid>
-<pubDate>Fri, 27 Nov 2026 21:32:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国航空器拥有者及驾驶员协会理事长张峰接受纪律审查和监察调查</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475669</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475669</guid>
-<pubDate>Fri, 27 Nov 2026 19:45:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>第十届有色金属行业生态环境保护大会在南昌召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475653</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475653</guid>
-<pubDate>Fri, 27 Nov 2026 13:59:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

@@ -4,10 +4,28 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 07 Dec 2026 06:47:57 +0800</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 13:02:48 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026年智能汽车训练闭环研究报告</title>
+<link>https://www.shujubang.com/detail/21592</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21592</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<description>智驾训练闭环研究：三条技术路线正在拼成一条流水线</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>GPT-6、Anthropic Fable5.2暴击专用模型，具身专用模型价值严重缩水</title>
+<link>https://www.shujubang.com/detail/21593</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21593</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<description>世界模型，估值缩水</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026年物理AI在仓储物流行业落地应用研究报告</title>
 <link>https://www.shujubang.com/detail/21591</link>
@@ -41,24 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21587</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <description>德国人追上来了</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026年乘用车线控制动研究报告</title>
-<link>https://www.shujubang.com/detail/21588</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21588</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<description>线控制动：EMB量产提速，厂商加码核心零部件布局</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>祛魅特斯拉FSD V15 Reality View，500毫秒延迟只能看不能用</title>
-<link>https://www.shujubang.com/detail/21586</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21586</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>中看不中用</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
