@@ -4,148 +4,148 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:02:50 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:51:45 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
 <item>
-<title>雷军押注的机器人企业，重启A股IPO</title>
-<link>https://m.gasgoo.com/news/70480402.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480402.html</guid>
-<pubDate>Tue, 08 Dec 2026 11:43:11 +0800</pubDate>
+<title>AMD 收购 Robotec.ai，开始抢仿真的入口</title>
+<link>https://m.gasgoo.com/news/70480500.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480500.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:33:20 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>傲意科技联合五一视界展示EMG-EGO多模态数据采集方案</title>
-<link>https://m.gasgoo.com/news/70480390.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480390.html</guid>
-<pubDate>Tue, 08 Dec 2026 10:30:06 +0800</pubDate>
+<title>累计投放超4000台，国轩高科CTB电池跑通重卡干线场景</title>
+<link>https://m.gasgoo.com/news/70480499.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480499.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:24:59 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>岚图官宣，王一博出任品牌全球代言人</title>
-<link>https://m.gasgoo.com/news/70480397.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480397.html</guid>
-<pubDate>Tue, 08 Dec 2026 10:18:34 +0800</pubDate>
+<title>优必选的机器人，要去中国电信“打工”了</title>
+<link>https://m.gasgoo.com/news/70480498.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480498.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:02:59 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>2.05米、负载超50kg，“成都造”全尺寸人形机器人发布</title>
-<link>https://m.gasgoo.com/news/70480396.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480396.html</guid>
-<pubDate>Tue, 08 Dec 2026 09:51:27 +0800</pubDate>
+<title>极氪007GT在澳大利亚上市 起售价55900澳元</title>
+<link>https://m.gasgoo.com/news/70480293.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480293.html</guid>
+<pubDate>Wed, 09 Dec 2026 08:11:17 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>拿下三星重工订单，这家韩国机器人公司股价涨停</title>
-<link>https://m.gasgoo.com/news/70480395.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480395.html</guid>
-<pubDate>Tue, 08 Dec 2026 09:25:14 +0800</pubDate>
+<title>千寻智能开源具身基础模型Spirit v1.8，Scaling指数提升约25%</title>
+<link>https://m.gasgoo.com/news/70480485.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480485.html</guid>
+<pubDate>Wed, 09 Dec 2026 08:10:39 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>无人物流车部署从数周缩至数小时，轻舟智航发布L4无图方案</title>
-<link>https://m.gasgoo.com/news/70480391.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480391.html</guid>
-<pubDate>Tue, 08 Dec 2026 08:18:39 +0800</pubDate>
+<title>还剩一年，纯电车能耗不达标，将来可能上不了牌？</title>
+<link>https://m.gasgoo.com/news/70480461.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480461.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:55:45 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>延续GT-R元素 全新一代日产Skyline轿车亮相</title>
-<link>https://m.gasgoo.com/news/70480300.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480300.html</guid>
-<pubDate>Tue, 08 Dec 2026 08:11:08 +0800</pubDate>
+<title>亿纬锂能披露100C+赛车电芯，瞄准超高功率动力电池市场</title>
+<link>https://m.gasgoo.com/news/70480456.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480456.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:50:39 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>MG全新混动SUV谍照曝光 尺寸对标途观</title>
-<link>https://m.gasgoo.com/news/70480315.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480315.html</guid>
-<pubDate>Tue, 08 Dec 2026 08:10:42 +0800</pubDate>
+<title>小米澎程N90登顶11月增程车销量榜，接棒N70</title>
+<link>https://m.gasgoo.com/news/70480458.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480458.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:50:12 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>奕派科技前11月出口近10万辆，2027年将推进海外专属车型开发</title>
-<link>https://m.gasgoo.com/news/70480356.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480356.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:58:00 +0800</pubDate>
+<title>奕境X9上市后加速交付，6周交付7600辆</title>
+<link>https://m.gasgoo.com/news/70480454.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480454.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:45:40 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>灵心巧手进入汽车座椅产线，单工位产出较人工提升30%</title>
-<link>https://m.gasgoo.com/news/70480358.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480358.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:50:09 +0800</pubDate>
+<title>国内首个智能网联新能源车险上线，覆盖L2至L4级车型</title>
+<link>https://m.gasgoo.com/news/70480457.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480457.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:45:33 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>东安动力首台甲醇直喷增压发动机点火成功，热效率超45%</title>
-<link>https://m.gasgoo.com/news/70480360.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480360.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:45:07 +0800</pubDate>
+<title>哈飞空客与HRC推进碳纤维回收，项目迎来首轮交付</title>
+<link>https://m.gasgoo.com/news/70480455.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480455.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:40:48 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>Momenta迈向L3自动驾驶，奥迪E7X获公共道路测试牌照</title>
-<link>https://m.gasgoo.com/news/70480357.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480357.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:40:19 +0800</pubDate>
+<title>当年轻人执掌本田，不再怀念“自己开车”</title>
+<link>https://m.gasgoo.com/news/70480464.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480464.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:28:30 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>SUV和轿车破不了的“不可能三角”，将成就“瓦罐时代”</title>
-<link>https://m.gasgoo.com/news/70480364.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480364.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:39:31 +0800</pubDate>
+<title>下一场智驾价格战，光靠技术降本不够了</title>
+<link>https://m.gasgoo.com/news/70480434.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480434.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:27:28 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>地瓜机器人芯片出货破千万片，新一代旭日7系列首次亮相</title>
-<link>https://m.gasgoo.com/news/70480359.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480359.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:35:55 +0800</pubDate>
+<title>汽车的“保质期”，要由算力决定了？</title>
+<link>https://m.gasgoo.com/news/70480463.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480463.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:27:12 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>长安马自达11月产量破万辆，冲刺全年5万辆出口目标</title>
-<link>https://m.gasgoo.com/news/70480362.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480362.html</guid>
-<pubDate>Tue, 08 Dec 2026 07:12:44 +0800</pubDate>
+<title>11月车市再变：新能源零售罕见下滑，但渗透率突破70%</title>
+<link>https://m.gasgoo.com/news/70480462.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480462.html</guid>
+<pubDate>Wed, 09 Dec 2026 07:25:10 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>每周多干2.5小时，德国汽车工业保卫战</title>
-<link>https://m.gasgoo.com/news/70480353.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480353.html</guid>
+<title>下一场智驾价格战，光靠技术降本不够了</title>
+<link>https://m.gasgoo.com/news/70480434.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480434.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>“小鹏悠游”落地，Robotaxi再迎“新军”</title>
-<link>https://m.gasgoo.com/news/70480347.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480347.html</guid>
+<title>11月乘用车车市:出口“突围”,内需“分化”</title>
+<link>https://m.gasgoo.com/news/70480444.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480444.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>从FSD进入中国，看智驾如何走向全球？</title>
-<link>https://m.gasgoo.com/news/70480310.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480310.html</guid>
+<title>国际快讯 | 特斯拉与SpaceX终止合并谈判</title>
+<link>https://m.gasgoo.com/news/70480406.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480406.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>

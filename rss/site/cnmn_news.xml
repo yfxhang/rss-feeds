@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:02:55 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:51:47 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>全球海拔最高220kV输变电工程在火烧云投运</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475914</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475914</guid>
+<pubDate>Wed, 09 Dec 2026 09:41:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>兰州铝业以“专项+职能”双轮驱动构建“大监督”格局</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475913</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475913</guid>
+<pubDate>Wed, 09 Dec 2026 09:30:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>杜达矿业机场征地工作完成土地确权和勘界</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475912</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475912</guid>
+<pubDate>Wed, 09 Dec 2026 09:25:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国共产党中国有色金属工业协会第五次党员代表大会召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475910</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475910</guid>
+<pubDate>Tue, 08 Dec 2026 20:42:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>2026腾冲科学家论坛——算力金属产业研讨会暨稀贵金属论坛举行</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475874</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475749</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475749</guid>
 <pubDate>Tue, 01 Dec 2026 21:32:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>“高强韧耐服役再生铝合金制备关键技术及应用”项目通过中国有色金属工业协会科技成果评价</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475696</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475696</guid>
-<pubDate>Tue, 01 Dec 2026 11:22:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝西南铝成功研制直径13米整体铝合金锻环</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475694</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475694</guid>
-<pubDate>Tue, 01 Dec 2026 11:20:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝集团举办首届职工创新工作室竞赛</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475693</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475693</guid>
-<pubDate>Tue, 01 Dec 2026 11:04:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色集团与华为公司签署战略合作框架协议</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475692</guid>
-<pubDate>Tue, 01 Dec 2026 11:03:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

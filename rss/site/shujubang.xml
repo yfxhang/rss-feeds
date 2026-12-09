@@ -4,10 +4,19 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:02:48 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:51:44 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026年中国商用车车联网行业研究报告</title>
+<link>https://www.shujubang.com/detail/21594</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21594</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<description>商用车车联网研究：2030年单车价值有望突破2万元，价值重心转向运营与数据</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026年智能汽车训练闭环研究报告</title>
 <link>https://www.shujubang.com/detail/21592</link>
@@ -50,15 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21589</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
 <description>彻底改变智驾芯片重点</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>大众汽车下一代域控核心：NXP的S32K5 MCU</title>
-<link>https://www.shujubang.com/detail/21587</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21587</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<description>德国人追上来了</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
