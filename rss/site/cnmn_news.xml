@@ -4,10 +4,74 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 09:51:47 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:17:23 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026中国新能源·新材料产业大会在广州召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475953</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475953</guid>
+<pubDate>Thu, 10 Dec 2026 13:40:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>第六届全国循环经济与减污降碳大会召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475952</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475952</guid>
+<pubDate>Thu, 10 Dec 2026 13:33:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铝集团进入世界一流建设第一梯队</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</guid>
+<pubDate>Thu, 10 Dec 2026 13:27:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>把“雄安质量”“雄安标准”“雄安速度”写进未来之城</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475950</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475950</guid>
+<pubDate>Thu, 10 Dec 2026 11:29:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>江西理工大学与江铜集团签署新一轮战略合作协议</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475949</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475949</guid>
+<pubDate>Thu, 10 Dec 2026 11:01:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>矿冶集团北矿机电大型立磨机成套技术研发推广团队获评第22届全国青年文明号</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475948</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475948</guid>
+<pubDate>Thu, 10 Dec 2026 10:50:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>奋力谱写有色行业高质量发展新篇章——写在中国共产党中国有色金属工业协会第五次党员代表大会召开之际</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475946</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475946</guid>
+<pubDate>Wed, 09 Dec 2026 21:44:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>“城市矿山”的重生——滇中有色智能化绿色发展纪实</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475915</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475915</guid>
+<pubDate>Wed, 09 Dec 2026 09:57:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>全球海拔最高220kV输变电工程在火烧云投运</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475914</link>
@@ -101,70 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475797</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475797</guid>
 <pubDate>Fri, 04 Dec 2026 10:15:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色金属工业协会：全力支持商务部就欧盟碳边境调节机制及其扩围提案可能造成的影响公开征求意见</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475796</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475796</guid>
-<pubDate>Fri, 04 Dec 2026 10:14:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>甘肃省铜铅锌资源高值高效利用创新联合体攻关见效、扩容增智</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475795</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475795</guid>
-<pubDate>Fri, 04 Dec 2026 10:13:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>从“卖铝水”到“造航空级高端铝材”：张波和他的宏桥，正在改写中国铝工业的叙事</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475794</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475794</guid>
-<pubDate>Fri, 04 Dec 2026 10:11:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色金属工业协会钛锆铪钒分会2026年度工作会议召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475793</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475793</guid>
-<pubDate>Fri, 04 Dec 2026 09:32:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色金属工业协会与哈萨克斯坦矿业联盟签署合作备忘录</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475773</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475773</guid>
-<pubDate>Thu, 03 Dec 2026 16:10:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026年中国再生铜产业绿色发展大会在赤峰召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475772</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475772</guid>
-<pubDate>Thu, 03 Dec 2026 16:03:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026年有色金属行业统计信息化年会召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475771</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475771</guid>
-<pubDate>Thu, 03 Dec 2026 15:50:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色金属工业协会全力支持商务部就欧盟碳边境调节机制及其扩围提案可能造成的影响公开征求意见的声明</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475749</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475749</guid>
-<pubDate>Tue, 01 Dec 2026 21:32:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

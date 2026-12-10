@@ -5,6 +5,13 @@
 <description>工信部官网 RSS 订阅中心「工信动态」组，清洗后按时间倒序保留最近 60 条</description>
 <language>zh-cn</language>
 <item>
+<title>海外反垄断合规讲堂暨“制造业公益法律服务万里行”专题活动在新疆举办</title>
+<link>http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_dfcce6d636684b7796312b78386879e4.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_dfcce6d636684b7796312b78386879e4.html</guid>
+<description>2026年12月4日，市场监管总局反垄断执法二司、工业和信息化部产业政策与法规司在新疆联合开展海外反垄断合规讲堂暨“制造业公益法律服务万里行”专题活动。200余家企业及行业协会代表参训。</description>
+<pubDate>Wed, 09 Dec 2026 10:04:55 +0800</pubDate>
+</item>
+<item>
 <title>河北通信管理局党组传达学习全国信息通信监管工作座谈会精神</title>
 <link>http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_780ab4d57b3e43fd96a76a12419fa34d.html</link>
 <guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_780ab4d57b3e43fd96a76a12419fa34d.html</guid>
@@ -416,11 +423,4 @@
 <description>近日，第十二届国际和谐核能研讨会（ISSNP2026）在哈尔滨工程大学召开。本届研讨会以“共生核能，永续未来”为主题，由哈尔滨工程大学、船舶热能动力全国重点实验室、黑龙江省核学会联合主办，来自全球14个国家和地区31所高校、科研机构的180余位专家学者及师生代表，围绕核能前沿议题进行深入交流研讨。国际原子能机构退役和环境治理司主管格洛丽亚出席开幕式。</description>
 <pubDate>Tue, 17 Nov 2026 15:00:21 +0800</pubDate>
 </item>
-<item>
-<title>第十五届全国减轻企业负担政策宣传周正式启动</title>
-<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1993a696de354c07a246cc6324f18efe.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1993a696de354c07a246cc6324f18efe.html</guid>
-<description>2026年11月17日，国务院减轻企业负担部际联席会议召开全国电视电话会议，总结前一阶段减轻企业负担工作情况，部署下一阶段重点任务，并正式启动第十五届全国减轻企业负担政策宣传周活动。工业和信息化部党组成员、副部长辛国斌出席会议并讲话。会议指出，党中央、国务院高度重视减轻企业负担工作。</description>
-<pubDate>Tue, 17 Nov 2026 14:54:22 +0800</pubDate>
-</item>
-</channel></rss>miit_news.py: 输出 60 条（源站共 19623 条）
+</channel></rss>miit_news.py: 输出 60 条（源站共 19624 条）

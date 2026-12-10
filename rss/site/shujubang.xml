@@ -4,10 +4,28 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 09:51:44 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:17:19 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026年具身智能与人形机器人市场研究：产品技术前瞻与供应链分析</title>
+<link>https://www.shujubang.com/detail/21595</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21595</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<description>具身智能研究：量产元年开启，六维力传感器、灵巧手等部件国产阵营崛起</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>小鹏图灵芯片大揭秘，核心是Cadence的IP</title>
+<link>https://www.shujubang.com/detail/21596</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21596</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<description>中规中矩</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026年中国商用车车联网行业研究报告</title>
 <link>https://www.shujubang.com/detail/21594</link>
@@ -41,24 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21591</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
 <description>物理AI在仓储物流落地研究：23家公司的五大落地趋势和四条落地路径</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026年L4出行生态研究报告</title>
-<link>https://www.shujubang.com/detail/21590</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21590</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-<description>L4出行研究：市场迎来商业化拐点</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>​自动驾驶与具身智能算法领域的重大突破：扩散块击破内存墙</title>
-<link>https://www.shujubang.com/detail/21589</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21589</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-<description>彻底改变智驾芯片重点</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
