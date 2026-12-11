@@ -4,10 +4,19 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 10 Dec 2026 14:17:19 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 16:06:01 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>通用模型Agent加入，具身智能第四次革命开始</title>
+<link>https://www.shujubang.com/detail/21597</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21597</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<description>大革命到来</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026年具身智能与人形机器人市场研究：产品技术前瞻与供应链分析</title>
 <link>https://www.shujubang.com/detail/21595</link>
@@ -50,15 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21593</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
 <description>世界模型，估值缩水</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026年物理AI在仓储物流行业落地应用研究报告</title>
-<link>https://www.shujubang.com/detail/21591</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21591</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<description>物理AI在仓储物流落地研究：23家公司的五大落地趋势和四条落地路径</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>

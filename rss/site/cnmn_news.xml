@@ -4,10 +4,34 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 10 Dec 2026 14:17:23 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 16:06:07 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>矿冶集团举办2026年对标管理提升暨价值创造培训交流会</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475978</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475978</guid>
+<pubDate>Fri, 11 Dec 2026 10:26:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>共赴微观“铝”程 中铝材料院第三期“铝途溯源”主题沙龙举办</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475976</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475976</guid>
+<pubDate>Fri, 11 Dec 2026 10:00:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>株冶集团召开高质量发展大会</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475974</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475974</guid>
+<pubDate>Fri, 11 Dec 2026 09:42:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>2026中国新能源·新材料产业大会在广州召开</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475953</link>
@@ -141,30 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</guid>
 <pubDate>Mon, 07 Dec 2026 08:17:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>重塑硅产业竞争逻辑：逆周期跨周期的协同调节</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475799</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475799</guid>
-<pubDate>Fri, 04 Dec 2026 10:19:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝西南铝重型模锻压机与挤压机项目入选第八批国家工业遗产名单</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475798</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475798</guid>
-<pubDate>Fri, 04 Dec 2026 10:16:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国恩菲参编的国家标准《智能制造 流程工业智能工厂业务管理规范》获批发布</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475797</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475797</guid>
-<pubDate>Fri, 04 Dec 2026 10:15:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
