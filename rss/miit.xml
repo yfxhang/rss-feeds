@@ -5,6 +5,20 @@
 <description>工信部官网 RSS 订阅中心「工信动态」组，清洗后按时间倒序保留最近 60 条</description>
 <language>zh-cn</language>
 <item>
+<title>工业和信息化部党组传达学习中央经济工作会议精神</title>
+<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_bbedf3069e654b9ca9d6c62811ccbb9a.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_bbedf3069e654b9ca9d6c62811ccbb9a.html</guid>
+<description>2026年12月11日，工业和信息化部召开党组会议，传达学习中央经济工作会议精神，研究贯彻落实举措。会议指出，习近平总书记的重要讲话，高瞻远瞩、统揽全局、把握大势，具有很强的政治性、思想性、战略性、指导性，为做好明年及今后一个时期经济工作指明了前进方向、提供了根本遵循。</description>
+<pubDate>Fri, 11 Dec 2026 22:41:03 +0800</pubDate>
+</item>
+<item>
+<title>江苏三企业通过禁止化学武器组织现场视察</title>
+<link>http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_1790d03490634aec970434c61d291075.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_1790d03490634aec970434c61d291075.html</guid>
+<description>2026年12月6—11日，分别位于江苏省南京市、盐城市、宿迁市的南京鲸轮制药有限公司、江苏联化科技有限公司、江苏阿尔法药业股份有限公司的第四类监控化学品生产设施，接受禁止化学武器组织现场视察并顺利通过。视察结果表明，企业提交的宣布信息与企业生产经营活动一致，企业没有从事《禁止化学武器公约》禁止的任何活动。</description>
+<pubDate>Fri, 11 Dec 2026 17:49:33 +0800</pubDate>
+</item>
+<item>
 <title>江苏通信管理局召开会议 传达学习全国信息通信监管工作座谈会精神</title>
 <link>http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_995eb9ff42764e39a769c628ea27b8a7.html</link>
 <guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_995eb9ff42764e39a769c628ea27b8a7.html</guid>
@@ -409,18 +423,4 @@
 <description>近日，为纪念长征胜利90周年，传承和弘扬伟大长征精神，强化支部间工作交流和学习互动，贵州省通信管理局信息通信管理处党支部、贵州省工业和信息化厅信息技术发展处党支部10余名党员干部，赴遵义会议会址开展主题党日活动，在转折之城接受沉浸式红色洗礼，感悟伟大长征精神。</description>
 <pubDate>Wed, 18 Nov 2026 10:53:15 +0800</pubDate>
 </item>
-<item>
-<title>工业和信息化部党组理论学习中心组专题学习党的二十届五中全会精神</title>
-<link>http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_b96cc14ba819449596d06747044ffa3c.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_b96cc14ba819449596d06747044ffa3c.html</guid>
-<description>2026年11月17日，工业和信息化部开展党组理论学习中心组集体学习，深入学习贯彻党的二十届五中全会精神。部党组理论学习中心组成员围绕学习主题，结合工作实际，深入研讨交流。会议指出，党的二十届五中全会对持之以恒推进全面从严治党作出战略部署，充分体现了党中央对管党治党、兴党强党内在规律的深刻把握，彰显了我们党坚持不懈把全面从严治党向纵深推进的清醒坚定。</description>
-<pubDate>Wed, 18 Nov 2026 10:10:53 +0800</pubDate>
-</item>
-<item>
-<title>亚太空间合作组织理事会第二十次会议在京召开</title>
-<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_fc21699833274e299e46af1d02f997ca.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_fc21699833274e299e46af1d02f997ca.html</guid>
-<description>2026年11月16日，亚太空间合作组织理事会第二十次会议在北京召开，对战略规划、规则修订、项目合作、人才培养、对外交流等26项议题进行审议。孟加拉国、中国、伊朗、蒙古、巴基斯坦、秘鲁、泰国、土耳其等成员国理事或代表出席会议。工业和信息化部副部长、国家航天局局长单忠德率团出席会议并发言。外交部、工业和信息化部、国家航天局有关司局负责人，有关单位代表参加会议。</description>
-<pubDate>Wed, 18 Nov 2026 10:08:55 +0800</pubDate>
-</item>
-</channel></rss>miit_news.py: 输出 60 条（源站共 19630 条）
+</channel></rss>miit_news.py: 输出 60 条（源站共 19632 条）

@@ -4,10 +4,37 @@
 <link>https://www.aibanglib.com/</link>
 <description>艾邦锂电网资讯（原 WordPress /feed 已由官方关闭），XPath 自建源；列表页改用站点首页（/a/category/news『行业动态』栏目已多日不更新，最新一条停在 09-18），日期 XPath 修正为「该条文章所在卡片内」的 mg-blog-date（此前误取整个区块的第一条日期，10 条共用一个日期）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:06:22 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:14:48 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/aibanglib.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>中科源本1MWh车载硫化物全固态电池产线投产！</title>
+<link>https://www.aibanglib.com/a/33027</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33027</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<description>12月9日，据青岛中科源本新能源有限公司（以下简称“中科源本…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>电芯狭小间隙隔热防蔓延：材料选型、工程实施与装配核对要点</title>
+<link>https://www.aibanglib.com/a/33034</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33034</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<description>在动力电池能量密度持续攀升的背景下，电芯之间极度受限的空间与…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>大众集团向SK On追加动力电池订单！</title>
+<link>https://www.aibanglib.com/a/33018</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33018</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<description>得益于欧洲电动汽车销量的增长，近日，SK On 获得了大众汽…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
 <item>
 <title>利元亨：全固态整线已交付，关键机型进入客户验证</title>
 <link>https://www.aibanglib.com/a/32980</link>
@@ -68,24 +95,6 @@
 <guid isPermaLink="true">https://www.aibanglib.com/a/32916</guid>
 <pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
 <description>近日，深圳交易集团公示出让结果，光明区A543-0458工业…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>高端磷酸铁锂供应偏紧，多家正极龙头扩产转向第四代及以上</title>
-<link>https://www.aibanglib.com/a/32921</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32921</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<description>除湖南裕能、德方纳米、国轩高科、容百科技及协鑫集团外，多家正…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>总投资35.55亿元！贵州高性能锂电池负极材料项目开工</title>
-<link>https://www.aibanglib.com/a/32929</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32929</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
-<description>近日，贵安新区年产20万吨高端锂电池材料智能制造项目开工。开…</description>
 <category>材料</category>
 <source>艾邦锂电网·资讯</source>
 </item>

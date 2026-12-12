@@ -4,10 +4,19 @@
 <link>https://www.cencenelec.eu/news-events/news/</link>
 <description>CEN/CENELEC 新闻列表（欧洲标准化委员会），XPath 自建源</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:06:14 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:14:37 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cencenelec.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>Protecting Machinery Safety in the Digital Age with EN 50742:2026</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<description>As industrial machinery becomes increasingly digitalized and connected, ensuring its safety goes beyond protecting against traditional mechanical and electrical hazards. Software vulnerabilities, unauthorized modifications and cyberattacks can compromise safety functions, potentially putting workers and equipment at risk. The new European Standard EN 50742:2026 'Safety of machinery - Protection against corruption' addresses these emerging challenges by helping manufacturers protect machinery against digital interference that could affect its safe operation. EN 50742:2026 ‘Safety of machinery - Protection against corruption’ specifies requirements and recommendations for protecting machinery against corruption or unauthorized manipulation that could affect the safety of machinery. It covers</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
 <item>
 <title>EQIN partners sign revised Memorandum of Understanding</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/press-releases/2026-12-08-eqin-cen-clc-mou/</link>
@@ -76,7 +85,6 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-standards-norway/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-78-standards-norway/</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<description>Standards Norway has launched a new campaign built around the concept and tagline “Agreed. Since 1923.” The campaign is part of Standards Norway’s recent rebranding and represents an evolution of the Standards Norway brand and visual identity, not the introduction of a new brand. Building on more than 100 years of history, the concept highlights the role Standards Norway has played in bringing people, businesses and industries together to find common ground and develop solutions through consensus. Since 1923, Standards Norway has helped facilitate more than 40,000 agreements through standardization – at the national, regional and international levels. Each agreement represents collaboration, shared understanding and a common commitment to making things work better. The tagline “Agreed. Sin</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -84,14 +92,6 @@
 <title>CEN OSD is expanding to Harmonized Standards!</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-cen-osd-for-hens/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-cen-osd-for-hens/</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>Camelia Tulcan receives the 2026 Standards+Innovation Education Award</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-2026-standards-innovation-education-award/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-11-27-2026-standards-innovation-education-award/</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>

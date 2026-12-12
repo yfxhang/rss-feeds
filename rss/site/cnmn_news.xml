@@ -4,10 +4,26 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:06:07 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:14:34 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026年度有色金属工业科学技术奖评审会召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476001</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476001</guid>
+<pubDate>Fri, 11 Dec 2026 20:18:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>第十一届再生资源产业发展暨园区建设工作会议在柳州召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476000</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476000</guid>
+<pubDate>Fri, 11 Dec 2026 20:15:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>矿冶集团举办2026年对标管理提升暨价值创造培训交流会</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475978</link>
@@ -149,22 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</guid>
 <pubDate>Mon, 07 Dec 2026 08:43:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国有色金属工业协会与哈萨克斯坦矿业联盟签署合作备忘录 推动中哈有色金属矿业务实合作</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475843</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475843</guid>
-<pubDate>Mon, 07 Dec 2026 08:22:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>西部矿业集团有限公司连续21年位居青海企业50强榜首</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475842</guid>
-<pubDate>Mon, 07 Dec 2026 08:17:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
