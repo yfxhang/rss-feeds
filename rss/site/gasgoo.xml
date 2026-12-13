@@ -4,10 +4,26 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 12 Dec 2026 16:14:33 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 14:26:47 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>小智一周要闻 | 智元机器人进领益工厂“干活”了；它石智航完成股改</title>
+<link>https://m.gasgoo.com/news/70480853.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480853.html</guid>
+<pubDate>Sun, 13 Dec 2026 08:39:25 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>28.98万元起，领克900L加入大型SUV混战</title>
+<link>https://m.gasgoo.com/news/70480908.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480908.html</guid>
+<pubDate>Sat, 12 Dec 2026 20:55:54 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>年底，谁在冲量？</title>
 <link>https://m.gasgoo.com/news/70480829.html</link>
@@ -113,32 +129,9 @@
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>蒂森克虏伯2025/2026财年调整后息税前利润8.04亿欧元</title>
-<link>https://m.gasgoo.com/news/70480809.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480809.html</guid>
-<pubDate>Fri, 11 Dec 2026 13:22:11 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>采埃孚AI道路感知系统首发量产，落地奇瑞捷豹路虎FREELANDER神行者8</title>
-<link>https://m.gasgoo.com/news/70480808.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480808.html</guid>
-<pubDate>Fri, 11 Dec 2026 13:16:26 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>融资|鹿明、华威科完成数亿元融资</title>
-<link>https://m.gasgoo.com/news/70480830.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480830.html</guid>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>玛莎拉蒂把翻盘希望交给了华为和江汽</title>
-<link>https://m.gasgoo.com/news/70480831.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480831.html</guid>
+<title>年底，谁在冲量？</title>
+<link>https://m.gasgoo.com/news/70480829.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480829.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
@@ -146,6 +139,13 @@
 <title>岚图汽车换帅，CEO蒋焘接任董事长</title>
 <link>https://m.gasgoo.com/news/70480890.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70480890.html</guid>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>玛莎拉蒂把翻盘希望交给了华为和江汽</title>
+<link>https://m.gasgoo.com/news/70480831.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480831.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
