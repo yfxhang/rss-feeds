@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:26:50 +0800</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:29:35 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>金诚信股份与默迪卡公司举行TB铜金矿开采项目签约仪式</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476014</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476014</guid>
+<pubDate>Mon, 14 Dec 2026 10:55:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铁资源新鑫公司通过蒙古国年度环保计划验收</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</guid>
+<pubDate>Mon, 14 Dec 2026 10:44:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国恩菲参编的《采矿业生物多样性影响管理指南》正式发布</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476010</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476010</guid>
+<pubDate>Mon, 14 Dec 2026 10:41:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>社会工作系统2026年宣传工作座谈会暨社会工作新闻宣传专题培训班在海南海口举办</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476009</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476009</guid>
+<pubDate>Mon, 14 Dec 2026 10:04:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>2026年度有色金属工业科学技术奖评审会召开</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476001</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475912</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475912</guid>
 <pubDate>Wed, 09 Dec 2026 09:25:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国共产党中国有色金属工业协会第五次党员代表大会召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475910</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475910</guid>
-<pubDate>Tue, 08 Dec 2026 20:42:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026腾冲科学家论坛——算力金属产业研讨会暨稀贵金属论坛举行</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475874</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475874</guid>
-<pubDate>Mon, 07 Dec 2026 11:58:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>融创无界 智启新局 2026第七届钛民品发展大会在娄底召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475873</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475873</guid>
-<pubDate>Mon, 07 Dec 2026 11:50:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>锚定攻坚目标 聚力冲刺收官——有研新材奋力打好年终攻坚战</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475844</guid>
-<pubDate>Mon, 07 Dec 2026 08:43:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

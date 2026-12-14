@@ -4,10 +4,19 @@
 <link>https://www.aibanglib.com/</link>
 <description>艾邦锂电网资讯（原 WordPress /feed 已由官方关闭），XPath 自建源；列表页改用站点首页（/a/category/news『行业动态』栏目已多日不更新，最新一条停在 09-18），日期 XPath 修正为「该条文章所在卡片内」的 mg-blog-date（此前误取整个区块的第一条日期，10 条共用一个日期）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:31:04 +0800</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:29:51 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/aibanglib.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>潍柴动力“蓝芯”品牌正式发布，烟台产业园4条PACK产线将陆续投产！</title>
+<link>https://www.aibanglib.com/a/33044</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33044</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+<description>日前，《每日经济新闻》记者获悉，潍柴正加快动力电池产能扩张。…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
 <item>
 <title>中科源本1MWh车载硫化物全固态电池产线投产！</title>
 <link>https://www.aibanglib.com/a/33027</link>
@@ -27,74 +36,65 @@
 <source>艾邦锂电网·资讯</source>
 </item>
 <item>
+<title>年产20万组！大川新能源锂电池智慧工厂项目落地苏州！</title>
+<link>https://www.aibanglib.com/a/33053</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33053</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<description>大川新能源智慧工厂项目计划总投资超3亿元，用地约20亩，将建…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>天赐材料：新能源锂离子电池材料生产项目正式开工！</title>
+<link>https://www.aibanglib.com/a/33057</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33057</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<description>12月8日，天赐材料新能源电池材料产业链项目开工仪式在湖北宜…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>赛伍先进材料：电芯连接系统（CCS）用绝缘膜</title>
+<link>https://www.aibanglib.com/a/33067</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33067</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<description>随着动力电池和储能电池对空间利用率、集成度和制造效率提出更高…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>比亚迪布局巴西锂谷，拟投资约20亿美元建电池厂</title>
+<link>https://www.aibanglib.com/a/33061</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33061</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<description>中国汽车制造商比亚迪(BYDDY)计划在巴西米纳斯吉拉斯州投…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>毅华新能源新型固态电池总部及研发生产基地项目签约！</title>
+<link>https://www.aibanglib.com/a/33077</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33077</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<description>12月3日，由长沙市人民政府主办的2026年长沙市低空经济产…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
+<title>国科能源30GWh新能源电池（一期）项目投产，首批电芯下线</title>
+<link>https://www.aibanglib.com/a/33070</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33070</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<description>12月6日，国科能源兰州新区30GWh新能源电池项目（一期）…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
+<item>
 <title>大众集团向SK On追加动力电池订单！</title>
 <link>https://www.aibanglib.com/a/33018</link>
 <guid isPermaLink="true">https://www.aibanglib.com/a/33018</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
 <description>得益于欧洲电动汽车销量的增长，近日，SK On 获得了大众汽…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>利元亨：全固态整线已交付，关键机型进入客户验证</title>
-<link>https://www.aibanglib.com/a/32980</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32980</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
-<description>公司固态电池设备业务正从技术研发阶段转向客户验证与小规模交付…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>宝马集团与三星SDI、LG新能源签订电池供货合同，强化本地采购</title>
-<link>https://www.aibanglib.com/a/32968</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32968</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
-<description>宝马集团将扩大与韩国电池企业的合作。宝马集团10日表示，已新…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>中科院团队背景！千吨级锂电池硅碳负极用多孔碳材料落地淮安</title>
-<link>https://www.aibanglib.com/a/32949</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32949</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<description>近日，淮安工业园区发布消息，江苏格源碳材料有限公司年产100…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>星源材质锁定大众8年隔膜供应，天赐材料获亿纬锂能45万吨电解液订单</title>
-<link>https://www.aibanglib.com/a/32953</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32953</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<description>1、星源材质：欧洲星源与大众动力电池子公司签8年湿法涂覆隔膜…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>普兰干法超级电容火储联调项目成功并网投运</title>
-<link>https://www.aibanglib.com/a/32937</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32937</guid>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<description>近日，普兰参与的“3MW×6min干法超级电容+9MW/18…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>LG新能源中国签约南京城建集团，围绕新能源多领域供应磷酸铁锂电芯</title>
-<link>https://www.aibanglib.com/a/32943</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32943</guid>
-<pubDate>Sun, 08 Nov 2026 00:00:00 +0800</pubDate>
-<description>11月5日，第九届中国国际进口博览会（以下简称“进博会”）开…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>用地成交！欣旺达动力总部及研发中心落子光明，聚焦固态、钠离子电池</title>
-<link>https://www.aibanglib.com/a/32916</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/32916</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<description>近日，深圳交易集团公示出让结果，光明区A543-0458工业…</description>
 <category>材料</category>
 <source>艾邦锂电网·资讯</source>
 </item>
