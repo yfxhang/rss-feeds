@@ -4,10 +4,19 @@
 <link>https://www.aibanglib.com/</link>
 <description>艾邦锂电网资讯（原 WordPress /feed 已由官方关闭），XPath 自建源；列表页改用站点首页（/a/category/news『行业动态』栏目已多日不更新，最新一条停在 09-18），日期 XPath 修正为「该条文章所在卡片内」的 mg-blog-date（此前误取整个区块的第一条日期，10 条共用一个日期）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:29:51 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 20:41:45 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/aibanglib.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>设备进场！安徽普兰干法超级电容项目开启量产倒计时</title>
+<link>https://www.aibanglib.com/a/33093</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33093</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<description>12 月 8 日起，安徽普兰能源科技有限公司的干法超级电容器…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
 <item>
 <title>潍柴动力“蓝芯”品牌正式发布，烟台产业园4条PACK产线将陆续投产！</title>
 <link>https://www.aibanglib.com/a/33044</link>
@@ -86,15 +95,6 @@
 <guid isPermaLink="true">https://www.aibanglib.com/a/33070</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
 <description>12月6日，国科能源兰州新区30GWh新能源电池项目（一期）…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>大众集团向SK On追加动力电池订单！</title>
-<link>https://www.aibanglib.com/a/33018</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/33018</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<description>得益于欧洲电动汽车销量的增长，近日，SK On 获得了大众汽…</description>
 <category>材料</category>
 <source>艾邦锂电网·资讯</source>
 </item>
