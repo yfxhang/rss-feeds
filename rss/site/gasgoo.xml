@@ -4,10 +4,66 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 15:44:32 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 07:03:34 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>大众第二轮劳资谈判无果，4000工人抬棺抗议，罢工风险升温</title>
+<link>https://m.gasgoo.com/news/70481247.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481247.html</guid>
+<pubDate>Wed, 16 Dec 2026 21:59:55 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>中国方案·全球价值｜2026金辑奖观察： 中国智能座舱跨入“整车智能体”量产元年</title>
+<link>https://m.gasgoo.com/news/70481245.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481245.html</guid>
+<pubDate>Wed, 16 Dec 2026 20:39:56 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>新能源淘汰赛，开始“清账”</title>
+<link>https://m.gasgoo.com/news/70481237.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481237.html</guid>
+<pubDate>Wed, 16 Dec 2026 18:21:37 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>马斯克的“天地算力”的牌局，才刚铺开</title>
+<link>https://m.gasgoo.com/news/70481235.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481235.html</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:34 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>提效与结构调整见效，这家跨国供应商利润率提升了</title>
+<link>https://m.gasgoo.com/news/70481234.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481234.html</guid>
+<pubDate>Wed, 16 Dec 2026 17:14:36 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>萝卜快跑迪拜新增三大片区，运营范围扩至200平方公里</title>
+<link>https://m.gasgoo.com/news/70481222.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481222.html</guid>
+<pubDate>Wed, 16 Dec 2026 16:21:24 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>0.4%背后，中国车企为何重仓东南亚？</title>
+<link>https://m.gasgoo.com/news/70480352.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70480352.html</guid>
+<pubDate>Wed, 16 Dec 2026 16:20:27 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>福瑞泰克再获两轮车新车型定点，项目预计2027年量产</title>
 <link>https://m.gasgoo.com/news/70481221.html</link>
@@ -69,62 +125,6 @@
 <link>https://m.gasgoo.com/news/70481174.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70481174.html</guid>
 <pubDate>Wed, 16 Dec 2026 12:40:29 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>别克至境E7发运韩国，合资车企开启“反向出海”新阶段</title>
-<link>https://m.gasgoo.com/news/70481204.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481204.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:34:38 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>问界新M7上市首小时大定突破5800台</title>
-<link>https://m.gasgoo.com/news/70481202.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481202.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:17:01 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>比亚迪闪充旗舰站落户马来西亚吉隆坡</title>
-<link>https://m.gasgoo.com/news/70481201.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481201.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:07:30 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>吉利千里浩瀚G-ASD开启主驾无人公开道路测试</title>
-<link>https://m.gasgoo.com/news/70481199.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481199.html</guid>
-<pubDate>Wed, 16 Dec 2026 11:56:04 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>美国对进口电池及储能系统启动232调查，或进一步加征关税</title>
-<link>https://m.gasgoo.com/news/70481195.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481195.html</guid>
-<pubDate>Wed, 16 Dec 2026 11:50:38 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>车灯智能化迭代提速！英迪芯微国产3通道Buck LED控制芯片iND87542量产</title>
-<link>https://m.gasgoo.com/news/70481198.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481198.html</guid>
-<pubDate>Wed, 16 Dec 2026 11:48:56 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>岚图梦想家9右舵版香港上市，最高售价139.9万港元</title>
-<link>https://m.gasgoo.com/news/70481197.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481197.html</guid>
-<pubDate>Wed, 16 Dec 2026 11:45:33 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>

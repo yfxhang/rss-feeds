@@ -4,10 +4,46 @@
 <link>https://www.cencenelec.eu/news-events/news/</link>
 <description>CEN/CENELEC 新闻列表（欧洲标准化委员会），XPath 自建源</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 15:44:39 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 07:03:46 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cencenelec.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>Standards Norway pilots a new AI Assistant to make standards easier to use</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-standards-norway/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-standards-norway/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>Standards Norway develops its digital services around how customers use standards in their day-to-day work. As part of this effort, customers in Norway are testing a new AI Assistant that helps them find the information they need in the same online viewer they use to read standards. Their feedback will guide the further development of the assistant. Users can ask questions about the standard they have open, get quick answers and summaries of key points, and find relevant clauses and requirements. They can ask questions and receive answers in their own language, even when the standard is published in another language. Answers appear alongside the document, so users can spend less time searching, and they can check what they find against the standard’s wording. When you are working with a st</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>Standards in action: Real stories from European SMEs</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>Growth. Innovation. Efficiency. Market access. Customer trust. Lower costs. And a voice in shaping the standards that can affect their business. What does this mean for an SME in practice? These are the stories we want to tell. As part of the CEN-CENELEC SME-WG Action Plan, SIS, DKE, European DIGITAL SME Alliance and Small Business Standards (SBS) joined forces to bring to life the business case for standards through the voice of SMEs themselves, with the support of CCMC and building on the initial concept proposed by DIN. Through a series of short testimonials, SMEs and experts share firsthand how using and contributing to standards supports their businesses, from innovation and competitiveness to market growth and long-term strategic value. The campaign deliberately combines different se</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>CEN and CENELEC Activities</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>We are pleased to inform you about the upcoming CEN and CENELEC activities in 2026. 14 January 2027 – Kick-off Meeting for CEN Workshop “RE-WITCH” A new workshop will build on the outcomes of the RE-WITCH project (REnewable and Waste heat valorisation in Industries via Technologies for Cooling production and energy Harvesting). In particular, the CEN Workshop will focus on innovative adsorption- and absorption-based chillers, it and will produce a CWA that will support the assessment of the energy and operational performance of these technologies and their integration into industrial applications. Target audience: All interested stakeholders Contact person: Claire Van Thielen, (cwa@cencenelec.eu) 20 January 2027 – Kick-off Meeting for CEN Workshop “NARCOSIS” A Workshop under CEN is being l</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>How European Standards support the Cyber Resilience Act: An interview with Ben Kokx</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>CEN and CENELEC have reached an important milestone in supporting the implementation of the European Cyber Resilience Act (CRA), with the publication of two new European Standards: EN 40000-1-1 on cybersecurity terminology and EN 40000-1-2 on cybersecurity principles, product risk management and lifecycle activities. These are among the first standards developed under Standardization Request M/606, through which the European Commission has asked the European Standardization Organizations, CEN, CENELEC and ETSI, to develop standards supporting the implementation of the CRA. The CRA introduces a common European framework for the cybersecurity of products with digital elements, covering a wide range of hardware and software products. It represents a major step towards making cybersecurity an </description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
 <item>
 <title>The first European Circular Economy deliverable has been published</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-anec/</link>
@@ -49,7 +85,6 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-ipq/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-ipq/</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>The Portuguese Institute for Quality (IPQ) has launched IPQ – Isto é um Podcast de Qualidade, a new podcast exploring how standards help industry address energy and climate challenges. Launched as part of IPQ’s activities marking World Standards Day 2026, the first series focuses on UN Sustainable Development Goal 7, Affordable and Clean Energy. Its opening episodes feature two sectors with very different challenges: meat processing and cement production. In the first episode, Graça Mariano from Portugal’s meat industry association (APICarnes) explains how processors can improve energy efficiency while keeping food safe throughout the cold chain. She also highlights how participation in technical committees allows companies to bring their operational experience into the development of stan</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -58,41 +93,6 @@
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-sbs/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-sbs/</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>Together, Small Business Standards (SBS), SMEunited and European Builders Confederation (EBC) published a joint position paper on the proposal for a New Standardization Regulation. While SBS, SMEunited and EBC support the main policy objectives underpinning the proposal, they believe that the proposal in its current form could lead to a considerable loss of effective contribution and impact from SMEs and their representatives in European and international standardization, with tangible economic damage to European SMEs.The proposal has several areas where fundamental improvements are necessary for SMEs to remain competitive: chiefly, restricting the scope of action of European stakeholders’ organizations under Article 18 exclusively to referenced standards in support of EU legislation and p</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>Italian unions meet in Milan to discuss standards as a tool for better working conditions</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-etuc/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-etuc/</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>On 25 November, the ETUC and its Italian affiliates, CGIL, CISL and UIL, co-organized an awareness-raising event in Milan entitled ‘How trade union participation in technical standardization can improve workers’ conditions’. Held under the ETUC STAND project, the event aimed to deepen trade unionists’ understanding of how standards shape working conditions and strengthen workers’ representation in standardization. The session opened with the launch of the Italian translation of the ETUC handbook Standards at the workplace: What they are and why you need to know about them, highlighting why technical standards matter to workers. From personal protective equipment (such as helmets, gloves, and safety footwear) to machinery safety, ladders, and office chairs, standards directly shape working </description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>Protecting Machinery Safety in the Digital Age with EN 50742:2026</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-<description>As industrial machinery becomes increasingly digitalized and connected, ensuring its safety goes beyond protecting against traditional mechanical and electrical hazards. Software vulnerabilities, unauthorized modifications and cyberattacks can compromise safety functions, potentially putting workers and equipment at risk. The new European Standard EN 50742:2026 'Safety of machinery - Protection against corruption' addresses these emerging challenges by helping manufacturers protect machinery against digital interference that could affect its safe operation. EN 50742:2026 ‘Safety of machinery - Protection against corruption’ specifies requirements and recommendations for protecting machinery against corruption or unauthorized manipulation that could affect the safety of machinery. It covers</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>EQIN partners sign revised Memorandum of Understanding</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/press-releases/2026-12-08-eqin-cen-clc-mou/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/press-releases/2026-12-08-eqin-cen-clc-mou/</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>EN 286: Renewing the Technical Foundation for Simple Pressure Vessel Safety in Europe</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-06-en-286/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-06-en-286/</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
