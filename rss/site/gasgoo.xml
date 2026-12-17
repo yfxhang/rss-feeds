@@ -4,141 +4,141 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:03:34 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:34:22 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
 <item>
-<title>大众第二轮劳资谈判无果，4000工人抬棺抗议，罢工风险升温</title>
-<link>https://m.gasgoo.com/news/70481247.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481247.html</guid>
-<pubDate>Wed, 16 Dec 2026 21:59:55 +0800</pubDate>
+<title>全新智己LS9 2.0正式上市，31.98万元起</title>
+<link>https://m.gasgoo.com/news/70481371.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481371.html</guid>
+<pubDate>Thu, 17 Dec 2026 22:48:18 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>中国方案·全球价值｜2026金辑奖观察： 中国智能座舱跨入“整车智能体”量产元年</title>
-<link>https://m.gasgoo.com/news/70481245.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481245.html</guid>
-<pubDate>Wed, 16 Dec 2026 20:39:56 +0800</pubDate>
+<title>十几座工厂停产、供应商货款延期，欧洲一汽车巨头承压</title>
+<link>https://m.gasgoo.com/news/70481365.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481365.html</guid>
+<pubDate>Thu, 17 Dec 2026 20:12:28 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>新能源淘汰赛，开始“清账”</title>
-<link>https://m.gasgoo.com/news/70481237.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481237.html</guid>
-<pubDate>Wed, 16 Dec 2026 18:21:37 +0800</pubDate>
+<title>Seeds | 潜界科技完成数亿元天使轮融资，首个具身基座模型 Versal即将发布</title>
+<link>https://m.gasgoo.com/news/70481366.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481366.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:45:07 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>马斯克的“天地算力”的牌局，才刚铺开</title>
-<link>https://m.gasgoo.com/news/70481235.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481235.html</guid>
-<pubDate>Wed, 16 Dec 2026 17:25:34 +0800</pubDate>
+<title>高精度电流传感器集成电路设计</title>
+<link>https://m.gasgoo.com/news/70481328.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481328.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:34:03 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>提效与结构调整见效，这家跨国供应商利润率提升了</title>
-<link>https://m.gasgoo.com/news/70481234.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481234.html</guid>
-<pubDate>Wed, 16 Dec 2026 17:14:36 +0800</pubDate>
+<title>斯凯孚5,680万美元出售汽车密封件业务给ECCO Group</title>
+<link>https://m.gasgoo.com/news/70481364.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481364.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:20:18 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>萝卜快跑迪拜新增三大片区，运营范围扩至200平方公里</title>
-<link>https://m.gasgoo.com/news/70481222.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481222.html</guid>
-<pubDate>Wed, 16 Dec 2026 16:21:24 +0800</pubDate>
+<title>利纳马入股加拿大智能纺织企业Myant</title>
+<link>https://m.gasgoo.com/news/70481363.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481363.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:17:49 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>0.4%背后，中国车企为何重仓东南亚？</title>
-<link>https://m.gasgoo.com/news/70480352.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70480352.html</guid>
-<pubDate>Wed, 16 Dec 2026 16:20:27 +0800</pubDate>
+<title>大众监事会批准奥迪40亿美元美国工厂项目，年产能约20万辆</title>
+<link>https://m.gasgoo.com/news/70481362.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481362.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:14:39 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>福瑞泰克再获两轮车新车型定点，项目预计2027年量产</title>
-<link>https://m.gasgoo.com/news/70481221.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481221.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:51:50 +0800</pubDate>
+<title>加拿大10月零排放车销量同比增长超四成，渗透率12.4%</title>
+<link>https://m.gasgoo.com/news/70481361.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481361.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:02:54 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>德赛西威与中汽中心签署战略合作</title>
-<link>https://m.gasgoo.com/news/70481213.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481213.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:42:40 +0800</pubDate>
+<title>欧盟拟将日韩汽车零部件排除在电动车补贴本地含量认定之外</title>
+<link>https://m.gasgoo.com/news/70481359.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481359.html</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:28 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>万里扬马来西亚工厂开业，首期CVT年产能7.5万台</title>
-<link>https://m.gasgoo.com/news/70481212.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481212.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:35:00 +0800</pubDate>
+<title>曝斯泰兰蒂斯部分供应商款项推迟至2027年结算 米兰股价盘中最多下跌11%</title>
+<link>https://m.gasgoo.com/news/70481352.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481352.html</guid>
+<pubDate>Thu, 17 Dec 2026 18:34:34 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>佛瑞亚海拉多个新项目在中国投入量产</title>
-<link>https://m.gasgoo.com/news/70481211.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481211.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:25:21 +0800</pubDate>
+<title>曝大众评估将中国开发的车载软件适配欧洲现有车型 SSP平台仍采用与Rivian合作架构</title>
+<link>https://m.gasgoo.com/news/70481351.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481351.html</guid>
+<pubDate>Thu, 17 Dec 2026 18:27:18 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>宇树拟用不超过35亿元闲置募资开展现金管理</title>
-<link>https://m.gasgoo.com/news/70481210.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481210.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:19:48 +0800</pubDate>
+<title>11月欧洲19个主要市场纯电乘用车渗透率达34.4%，同比升幅显著</title>
+<link>https://m.gasgoo.com/news/70481350.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481350.html</guid>
+<pubDate>Thu, 17 Dec 2026 18:23:52 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>Agility将在CES 2027首秀Digit 5原型机</title>
-<link>https://m.gasgoo.com/news/70481209.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481209.html</guid>
-<pubDate>Wed, 16 Dec 2026 14:18:09 +0800</pubDate>
+<title>2026年10月中国车企出口新动态：欧洲、独联体及中南美成主要市场丨盖世汽车研究院</title>
+<link>https://m.gasgoo.com/news/70481329.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481329.html</guid>
+<pubDate>Thu, 17 Dec 2026 16:41:27 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>通用汽车调整高层架构：Sterling Anderson升任总裁，Mark Reuss转任副董事长</title>
-<link>https://m.gasgoo.com/news/70481203.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481203.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:45:48 +0800</pubDate>
+<title>2026年1-10月中国乘用车出海，谁在领航：比亚迪、奇瑞、吉利多区域领跑丨盖世汽车研究院</title>
+<link>https://m.gasgoo.com/news/70481326.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481326.html</guid>
+<pubDate>Thu, 17 Dec 2026 16:27:18 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>三部门明确2027年起调整部分消费税征收环节及税率</title>
-<link>https://m.gasgoo.com/news/70481174.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481174.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:40:29 +0800</pubDate>
+<title>亿纬锂能亚洲总部在吉隆坡揭牌，马来西亚基地已投运</title>
+<link>https://m.gasgoo.com/news/70481313.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481313.html</guid>
+<pubDate>Thu, 17 Dec 2026 13:42:46 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>车企的L4，先从椅子开始“超前点播”</title>
-<link>https://m.gasgoo.com/news/70481128.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481128.html</guid>
+<title>ACEA炮轰75%“欧洲制造”门槛</title>
+<link>https://m.gasgoo.com/news/70481248.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481248.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>机器人供应商，等来的不只是订单</title>
-<link>https://m.gasgoo.com/news/70481136.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481136.html</guid>
+<title>机器人冲规模，质量一致性才是“隐形产能”</title>
+<link>https://m.gasgoo.com/news/70481249.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481249.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>

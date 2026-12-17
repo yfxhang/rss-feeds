@@ -4,34 +4,52 @@
 <link>https://www.cencenelec.eu/news-events/news/</link>
 <description>CEN/CENELEC 新闻列表（欧洲标准化委员会），XPath 自建源</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:03:46 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:34:31 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cencenelec.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>Launch of the CEN Workshop 'A Portable SVG-Based Container Linking Evidence Images, Regions of Interest and Embedded JCAMP-DX Spectral Data for Forensic Reporting of New Psychoactive Substances'</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/workshop/2026-12-17-narcosis/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/workshop/2026-12-17-narcosis/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<description>A new CEN Workshop is being planned as part of the activities of the EU project “NARCOSIS”. This project focuses its energies on the creation of a diagnostic platform to aid in the classification of illicit substances. The number of illicit drug classes is growing exponentially. This equates to an increasing problem of being able to make quick and accurate analyses of unidentified New Psychoactive Substances (NPS) for those working in forensics. Current systems struggle to facilitate the speed with which the market for drugs is changing: instruments’ libraries are not consistently updated, detection is made difficult by trafficking in smaller quantities and the matrix effect, and there is a general lack of structural information and commercial reference materials. In order to improve this </description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>Building trust in data sharing with EN 18235-2</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-17-en-18235-2/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-17-en-18235-2/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<description>As data sharing becomes increasingly important for Europe's digital economy, ensuring that data is exchanged securely, transparently and under agreed conditions is essential. The new European Standard EN 18235-2 provides a common framework for trustworthy data transactions, helping organizations share and use data with greater confidence. The newly published EN 18235-2:2026 ‘Trusted data transactions - Part 2: Trustworthiness requirements’ is the first European Standard to set testable trustworthiness requirements for every step of a data transaction in data spaces or beyond, from granting data-usage rights to the actual use of data. Making trust in data transactions verifiable EN 18235-2 introduces a structured approach to establishing and verifying trust between parties involved in data </description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>Launch of the CEN Workshop 'Water Credits: quantification, verification and validation – requirements and guidelines'</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/workshop/20261217_watercredit/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/workshop/20261217_watercredit/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<description>A new CEN Workshop is being established to build upon the work of the LIFE SVOLTA BLU project (Grant Agreement No. 101157983), coordinated by VIACQUA S.p.A. The project is developing and testing a voluntary Water Credit market in the Vicenza area (Veneto, Italy) to reward actions that generate measurable benefits for water resources. Water Credits recognize measurable benefits from actions such as water reuse, more efficient irrigation, groundwater recharge, and the protection of water resources. Without common requirements for measuring and verifying these benefits, emerging schemes are harder to compare and replicate. The CEN Workshop aims to develop a voluntary CEN Workshop Agreement (CWA) setting out common principles, requirements, and guidelines for generating, quantifying, verifying</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>Standards Build Bridges: Celebrating the EU–India FTA and a Shared Future</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-17-eu-india-fta/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/brief-news/2026-12-17-eu-india-fta/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<description>From renewed dialogue to a historic milestone: a journey of commitment, partnership and shared ambition, built on trade, technology, trust and standards. The signing of the historic EU–India Free Trade Agreement (FTA) on 16 December 2026 marks the culmination of nearly two decades of aspirations, perseverance and collective determination. From the commencement of negotiations in 2007, through a prolonged pause and their formal relaunch in June 2022, the European Union and India have worked relentlessly to bridge differences, address sensitivities and achieve successive milestones together. This landmark agreement is a testament to their sustained commitment, mutual trust and shared vision. Technology and Innovation – Bringing Two Global Economic Powerhouses Together One of the most signifi</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
 <item>
 <title>Standards Norway pilots a new AI Assistant to make standards easier to use</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-standards-norway/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-standards-norway/</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
 <description>Standards Norway develops its digital services around how customers use standards in their day-to-day work. As part of this effort, customers in Norway are testing a new AI Assistant that helps them find the information they need in the same online viewer they use to read standards. Their feedback will guide the further development of the assistant. Users can ask questions about the standard they have open, get quick answers and summaries of key points, and find relevant clauses and requirements. They can ask questions and receive answers in their own language, even when the standard is published in another language. Answers appear alongside the document, so users can spend less time searching, and they can check what they find against the standard’s wording. When you are working with a st</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>Standards in action: Real stories from European SMEs</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>Growth. Innovation. Efficiency. Market access. Customer trust. Lower costs. And a voice in shaping the standards that can affect their business. What does this mean for an SME in practice? These are the stories we want to tell. As part of the CEN-CENELEC SME-WG Action Plan, SIS, DKE, European DIGITAL SME Alliance and Small Business Standards (SBS) joined forces to bring to life the business case for standards through the voice of SMEs themselves, with the support of CCMC and building on the initial concept proposed by DIN. Through a series of short testimonials, SMEs and experts share firsthand how using and contributing to standards supports their businesses, from innovation and competitiveness to market growth and long-term strategic value. The campaign deliberately combines different se</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>CEN and CENELEC Activities</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>We are pleased to inform you about the upcoming CEN and CENELEC activities in 2026. 14 January 2027 – Kick-off Meeting for CEN Workshop “RE-WITCH” A new workshop will build on the outcomes of the RE-WITCH project (REnewable and Waste heat valorisation in Industries via Technologies for Cooling production and energy Harvesting). In particular, the CEN Workshop will focus on innovative adsorption- and absorption-based chillers, it and will produce a CWA that will support the assessment of the energy and operational performance of these technologies and their integration into industrial applications. Target audience: All interested stakeholders Contact person: Claire Van Thielen, (cwa@cencenelec.eu) 20 January 2027 – Kick-off Meeting for CEN Workshop “NARCOSIS” A Workshop under CEN is being l</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -45,11 +63,28 @@
 <source>CEN/CENELEC·新闻</source>
 </item>
 <item>
+<title>CEN and CENELEC Activities</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-activities/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>We are pleased to inform you about the upcoming CEN and CENELEC activities in 2026. 14 January 2027 – Kick-off Meeting for CEN Workshop “RE-WITCH” A new workshop will build on the outcomes of the RE-WITCH project (REnewable and Waste heat valorisation in Industries via Technologies for Cooling production and energy Harvesting). In particular, the CEN Workshop will focus on innovative adsorption- and absorption-based chillers, and it will produce a CWA that will support the assessment of the energy and operational performance of these technologies and their integration into industrial applications. Target audience: All interested stakeholders Contact person: Claire Van Thielen, (cwa@cencenelec.eu) 20 January 2027 – Kick-off Meeting for CEN Workshop “NARCOSIS” A Workshop under CEN is being l</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
+<title>Standards in action: Real stories from European SMEs</title>
+<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</link>
+<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-smes/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<description>Growth. Innovation. Efficiency. Market access. Customer trust. Lower costs. And a voice in shaping the standards that can affect their business. What does this mean for an SME in practice? These are the stories we want to tell. As part of the CEN-CENELEC SME-WG Action Plan, SIS, DKE, European DIGITAL SME Alliance and Small Business Standards (SBS) joined forces to bring to life the business case for standards through the voice of SMEs themselves, with the support of CCMC and building on the initial concept proposed by DIN. Through a series of short testimonials, SMEs and experts share first-hand how using and contributing to standards supports their businesses, from innovation and competitiveness to market growth and long-term strategic value. The campaign deliberately combines different s</description>
+<category>标准政策及法规</category>
+<source>CEN/CENELEC·新闻</source>
+</item>
+<item>
 <title>The first European Circular Economy deliverable has been published</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-anec/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-anec/</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>CEN/TS 18333:2026 'Circular Economy – Practical information and guidance for the implementation of ISO 59004:2024 in Europe', has now been published. This marks the first deliverable from CEN/TC 473 'Circular Economy'. ANEC has supported the development of this Technical Specification and welcomes its emphasis on circular design, including the reference to EN 45560:2024 'Method to achieve circular designs of products'. TAGS: Newsletter On the spot ANEC Annex III</description>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>
 </item>
@@ -57,41 +92,6 @@
 <title>ASRO brings construction SMEs to the standardization table</title>
 <link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-asro/</link>
 <guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-asro/</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>On 24 November 2026, the Romanian Standards Association (ASRO) held the conference &quot;Build your identity in standardization. An SME success story&quot; in Bucharest, together with Small Business Standards (SBS) and IMM Romania. The event brought together representatives of small and medium-sized enterprises, architects, public authorities and experts to discuss the changes reshaping the construction sector: Romania's new construction code (CATUC), Building Information Modelling (BIM) and the Digital Product Passport. Speakers highlighted how standards connect these developments, from EN ISO 19650 to the eight European standards supporting the Digital Product Passport, all of which have already been adopted as Romanian standards. SBS presented its work to bring the voice of SMEs into European tec</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>NBN Thank You Event 2026: Celebrating NBN Experts</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-nbn/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-nbn/</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>For the 10th time, NBN organized its annual Thank You Event, a special occasion to celebrate their customers and experts and thank them for their trust, commitment and valuable contributions to standards development. One of the highlights of the evening was the presentation of the four NBN Awards, recognizing experts who have made an outstanding contribution to standardization. The four winners of 2026 are: Lifetime Achievement Award: Pierre Spehl (SECO)Recognized for his long-standing contribution to standards in the construction sector, particularly the Eurocodes. Companies Award: Ben Verhagen (TÜV AUSTRIA)Honoured for his commitment to international standards in welding techniques, quality and safety. Young Expert Award: Mikel Nachtergaele (Centexbel)Recognized for his active contributi</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>HZN Advances Discussions on the Future of European and International Standardization</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-hzn/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-hzn/</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>The Croatian Standards Institute (HZN) recently hosted a regional meeting in Zagreb bringing together representatives of national standardization bodies to discuss the future of European standardization and the implementation of the CEN and CENELEC Long-Term Vision. In a separate interview, ISO Secretary-General Sergio Mujica shared his perspectives on the role of international standards in fostering innovation and competitiveness, as well as the opportunities and challenges of digital transformation. Regional Meeting on the Future of European Standardization Leaders and representatives of ten national standardization bodies from South-East Europe met in Zagreb on 10 and 11 December 2026 for a two-day meeting dedicated to the future of the standardization system, with a particular focus on</description>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>New IPQ podcast explores how standards support the energy transition</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-ipq/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-ipq/</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<category>标准政策及法规</category>
-<source>CEN/CENELEC·新闻</source>
-</item>
-<item>
-<title>SBS, SMEunited and EBC publish joint position paper on the New Standardization Regulation</title>
-<link>https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-sbs/</link>
-<guid isPermaLink="true">https://www.cencenelec.eu/news-events/news/2026/newsletter/ots-79-sbs/</guid>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
 <category>标准政策及法规</category>
 <source>CEN/CENELEC·新闻</source>

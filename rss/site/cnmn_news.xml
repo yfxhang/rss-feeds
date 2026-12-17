@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 07:03:37 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:34:24 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>从“自动”到“智能”——黑紫铜的“黑灯”进阶之路</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476064</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476064</guid>
+<pubDate>Thu, 17 Dec 2026 10:10:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铝集团紧急驰援会宁地震灾区</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</guid>
+<pubDate>Thu, 17 Dec 2026 10:01:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>让匠心在矿山生根——中金岭南广西矿业厚植人才沃土夯实强企根基</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476062</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476062</guid>
+<pubDate>Thu, 17 Dec 2026 09:59:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>希尔威获“年度成长价值”奖 多元资产布局 彰显成长韧性</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476061</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476061</guid>
+<pubDate>Thu, 17 Dec 2026 09:55:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>五矿二十三冶承建的杰瑞新能源科技有限公司10万吨锂离子电池负极材料项目（一期）获鲁班奖</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476055</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</guid>
 <pubDate>Thu, 10 Dec 2026 13:27:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>把“雄安质量”“雄安标准”“雄安速度”写进未来之城</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475950</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475950</guid>
-<pubDate>Thu, 10 Dec 2026 11:29:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>江西理工大学与江铜集团签署新一轮战略合作协议</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475949</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475949</guid>
-<pubDate>Thu, 10 Dec 2026 11:01:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>矿冶集团北矿机电大型立磨机成套技术研发推广团队获评第22届全国青年文明号</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475948</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475948</guid>
-<pubDate>Thu, 10 Dec 2026 10:50:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>奋力谱写有色行业高质量发展新篇章——写在中国共产党中国有色金属工业协会第五次党员代表大会召开之际</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475946</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475946</guid>
-<pubDate>Wed, 09 Dec 2026 21:44:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
