@@ -4,10 +4,19 @@
 <link>https://www.aibanglib.com/</link>
 <description>艾邦锂电网资讯（原 WordPress /feed 已由官方关闭），XPath 自建源；列表页改用站点首页（/a/category/news『行业动态』栏目已多日不更新，最新一条停在 09-18），日期 XPath 修正为「该条文章所在卡片内」的 mg-blog-date（此前误取整个区块的第一条日期，10 条共用一个日期）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:34:41 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:31:46 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/aibanglib.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>超级电容在新能源重卡应用场景的优势</title>
+<link>https://www.aibanglib.com/a/33098</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33098</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<description>超级电容在新能源重卡应用场景的优势</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
 <item>
 <title>设备进场！安徽普兰干法超级电容项目开启量产倒计时</title>
 <link>https://www.aibanglib.com/a/33093</link>
@@ -86,15 +95,6 @@
 <guid isPermaLink="true">https://www.aibanglib.com/a/33077</guid>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
 <description>12月3日，由长沙市人民政府主办的2026年长沙市低空经济产…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>国科能源30GWh新能源电池（一期）项目投产，首批电芯下线</title>
-<link>https://www.aibanglib.com/a/33070</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/33070</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>12月6日，国科能源兰州新区30GWh新能源电池项目（一期）…</description>
 <category>材料</category>
 <source>艾邦锂电网·资讯</source>
 </item>

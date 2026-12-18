@@ -4,10 +4,66 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:34:24 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:31:28 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>敖宏会见文山州委书记赵国良</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476092</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476092</guid>
+<pubDate>Fri, 18 Dec 2026 20:35:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>有色企业驰援甘肃地震灾区</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476091</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476091</guid>
+<pubDate>Fri, 18 Dec 2026 20:34:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>迎寒风战冰雪 中冶南方在行动</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476090</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476090</guid>
+<pubDate>Fri, 18 Dec 2026 20:31:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国铜业13座在产矿山全部建成绿色矿山</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476088</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476088</guid>
+<pubDate>Fri, 18 Dec 2026 09:29:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>从“算油账”到“看太阳” 五矿中亚南亚山达克铜矿书写绿色转型新答卷</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476087</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476087</guid>
+<pubDate>Fri, 18 Dec 2026 09:26:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>希尔威Chaarat金矿新获采矿许可 分期开发稳步推进</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476086</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476086</guid>
+<pubDate>Fri, 18 Dec 2026 09:24:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中色国贸与赞比亚工业发展公司签署项目备忘录</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476085</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476085</guid>
+<pubDate>Fri, 18 Dec 2026 09:22:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>从“自动”到“智能”——黑紫铜的“黑灯”进阶之路</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476064</link>
@@ -109,62 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476001</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476001</guid>
 <pubDate>Fri, 11 Dec 2026 20:18:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>第十一届再生资源产业发展暨园区建设工作会议在柳州召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476000</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476000</guid>
-<pubDate>Fri, 11 Dec 2026 20:15:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>矿冶集团举办2026年对标管理提升暨价值创造培训交流会</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475978</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475978</guid>
-<pubDate>Fri, 11 Dec 2026 10:26:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>共赴微观“铝”程 中铝材料院第三期“铝途溯源”主题沙龙举办</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475976</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475976</guid>
-<pubDate>Fri, 11 Dec 2026 10:00:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>株冶集团召开高质量发展大会</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475974</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475974</guid>
-<pubDate>Fri, 11 Dec 2026 09:42:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026中国新能源·新材料产业大会在广州召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475953</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475953</guid>
-<pubDate>Thu, 10 Dec 2026 13:40:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>第六届全国循环经济与减污降碳大会召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475952</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475952</guid>
-<pubDate>Thu, 10 Dec 2026 13:33:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝集团进入世界一流建设第一梯队</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=475951</guid>
-<pubDate>Thu, 10 Dec 2026 13:27:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
