@@ -4,10 +4,42 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 20 Dec 2026 03:50:40 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:02:22 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>E周看点 | 贾跃亭退出造车；奇瑞、蔚来、江淮等合资获批</title>
+<link>https://m.gasgoo.com/news/70481625.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481625.html</guid>
+<pubDate>Sun, 20 Dec 2026 16:55:03 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>具身机器人进厂了，但还没真正“接班”</title>
+<link>https://m.gasgoo.com/news/70481622.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481622.html</guid>
+<pubDate>Sun, 20 Dec 2026 13:02:32 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>共议整车智能下一程，探索物理AI新领域，2026地平线技术生态大会成功举办</title>
+<link>https://m.gasgoo.com/news/70481647.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481647.html</guid>
+<pubDate>Sun, 20 Dec 2026 11:07:34 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>小智一周要闻｜赛力斯发布物理AI品牌AIROB；地瓜机器人芯片出货量超1000万</title>
+<link>https://m.gasgoo.com/news/70481596.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481596.html</guid>
+<pubDate>Sun, 20 Dec 2026 08:26:40 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>全新蔚来ET5T开启预定，27.88万元起</title>
 <link>https://m.gasgoo.com/news/70481624.html</link>
@@ -97,48 +129,16 @@
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>地平线的尽头，不止自动驾驶</title>
-<link>https://m.gasgoo.com/news/70481501.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481501.html</guid>
-<pubDate>Sat, 19 Dec 2026 07:31:55 +0800</pubDate>
+<title>E周看点 | 奇瑞、蔚来、江淮等合资获批</title>
+<link>https://m.gasgoo.com/news/70481625.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481625.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>今年车市，年末冲量也没冲起来</title>
-<link>https://m.gasgoo.com/news/70481509.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481509.html</guid>
-<pubDate>Sat, 19 Dec 2026 07:06:46 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>12年造车，贾跃亭没能跑出汽车生意经</title>
-<link>https://m.gasgoo.com/news/70481506.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481506.html</guid>
-<pubDate>Sat, 19 Dec 2026 07:05:27 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>无线控，不旗舰，智己LS9 2.0正式上市</title>
-<link>https://m.gasgoo.com/news/70481541.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481541.html</guid>
-<pubDate>Sat, 19 Dec 2026 00:21:21 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>地平线的尽头，不止自动驾驶</title>
-<link>https://m.gasgoo.com/news/70481501.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481501.html</guid>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>12年造车，贾跃亭没能跑出汽车生意经</title>
-<link>https://m.gasgoo.com/news/70481506.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481506.html</guid>
+<title>小智一周要闻｜赛力斯发布物理AI AIROB</title>
+<link>https://m.gasgoo.com/news/70481596.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481596.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
