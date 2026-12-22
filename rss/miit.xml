@@ -5,6 +5,13 @@
 <description>工信部官网 RSS 订阅中心「工信动态」组，清洗后按时间倒序保留最近 60 条</description>
 <language>zh-cn</language>
 <item>
+<title>我国成功发射卫星互联网低轨32组卫星</title>
+<link>http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_4fea8886a7b848fe956c3722e2899a0c.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_4fea8886a7b848fe956c3722e2899a0c.html</guid>
+<description>2026年12月21日，我国在海南商业航天发射场使用长征八号甲运载火箭，成功将卫星互联网低轨32组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。前期，工业和信息化部指导完成了相关卫星的国内频率协调，批量颁发了空间无线电台执照和无线电频率使用许可证，为卫星互联网项目的顺利实施提供了有力支撑。</description>
+<pubDate>Tue, 22 Dec 2026 09:32:23 +0800</pubDate>
+</item>
+<item>
 <title>工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报</title>
 <link>http://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_19e111267a2f4584aabf7ed74b8eaed0.html</link>
 <guid isPermaLink="true">http://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2026/art_19e111267a2f4584aabf7ed74b8eaed0.html</guid>
@@ -417,11 +424,4 @@
 <description>2026年11月20日，为深入贯彻习近平总书记“人民至上、生命至上”重要指示精神，落实工业和信息化部、陕西省委省政府安全生产工作部署，2026年全省通信建设工程安全生产能力提升活动在西安成功举办。当前正值“十五五”开局起步、统筹推进“六张网”建设的关键阶段。</description>
 <pubDate>Fri, 27 Nov 2026 09:29:47 +0800</pubDate>
 </item>
-<item>
-<title>贵州通信管理局召开基础电信市场竞争秩序规范治理工作会议</title>
-<link>http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_7d745523688c4db8b82aebadeb9f9583.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_7d745523688c4db8b82aebadeb9f9583.html</guid>
-<description>近日，为进一步规范全省基础电信市场竞争秩序，营造公平有序的市场环境，积极推动行业高质量健康发展，贵州省通信管理局组织召开全省基础电信市场竞争秩序规范治理暨市场竞争协调工作会议。会议宣贯《贵州省进一步规范基础电信市场竞争秩序实施方案》，通报“新风行动”专项检查发现问题，对进一步规范基础电信市场竞争秩序工作进行再推进、再部署。</description>
-<pubDate>Thu, 26 Nov 2026 17:52:50 +0800</pubDate>
-</item>
-</channel></rss>miit_news.py: 输出 60 条（源站共 19650 条）
+</channel></rss>miit_news.py: 输出 60 条（源站共 19651 条）
