@@ -4,10 +4,37 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 05:28:12 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:20:08 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>2026-2027年新能源汽车电驱动系统和动力域跨域融合趋势研究报告</title>
+<link>https://www.shujubang.com/detail/21606</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21606</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<description>电驱动和动力域研究：XYZ三项协同融合控制、多电机驱制动一体化是动</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>10月 智驾域控SoC榜单：地平线跻身第二</title>
+<link>https://www.shujubang.com/detail/21607</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21607</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<description>水清木华研究中心和佐思汽研数据库</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>看透算力数字游戏，智驾芯片TOP20大排名</title>
+<link>https://www.shujubang.com/detail/21605</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21605</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<description>稀疏不是关键</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026年10月中国乘用车ADAS数据和供应商排名</title>
 <link>https://www.shujubang.com/detail/21602</link>
@@ -32,33 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21601</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
 <description>销量下降，大模型等渗透率提升</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>极氪009车型数据分析报告</title>
-<link>https://www.shujubang.com/detail/21600</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21600</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<description>水清智能体（https://db.pday.com.cn/agent.html）</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>从一句提问，到一份汽车市场分析报告——水清智能体来了</title>
-<link>https://www.shujubang.com/detail/21599</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21599</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<description>水清智能体页面(https://db.pday.com.cn/agent.html)</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026年全球及中国电子后视镜行业研究报告</title>
-<link>https://www.shujubang.com/detail/21598</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21598</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<description>电子后视镜研究：系统方案向感知融合、画质增强等方向升级</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
