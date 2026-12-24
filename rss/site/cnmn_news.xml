@@ -4,10 +4,18 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 05:20:12 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:17:49 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>陕西黄金集团西安秦金通过IATF 16949汽车质量管理体系认证</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476135</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476135</guid>
+<pubDate>Thu, 24 Dec 2026 09:25:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>财务数智化转型研讨会举行 远光软件助力穿透式监管落地实践</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476098</link>
@@ -157,14 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</guid>
 <pubDate>Mon, 14 Dec 2026 10:44:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中国恩菲参编的《采矿业生物多样性影响管理指南》正式发布</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476010</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476010</guid>
-<pubDate>Mon, 14 Dec 2026 10:41:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>

@@ -4,10 +4,28 @@
 <link>https://www.shujubang.com/</link>
 <description>佐思汽研（shujubang.com）POST /getQbListSou 回 JSON，session_key 可空；智能汽车/ADAS/芯片方向的报告与快讯</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 05:20:08 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:17:47 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/shujubang.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>10月 智驾域控SoC榜单：地平线跻身第二</title>
+<link>https://www.shujubang.com/detail/21607</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21607</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<description>水清木华研究中心和佐思汽研数据库</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
+<item>
+<title>机器人新品动向：11月发布90款，初创公司大幅减少，上市公司增长迅速</title>
+<link>https://www.shujubang.com/detail/21608</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21608</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<description>上市公司体系占比由10月16.7%升至本月的33.3%</description>
+<category>新能源汽车</category>
+<source>佐思汽研·研究报告与资讯</source>
+</item>
 <item>
 <title>2026-2027年新能源汽车电驱动系统和动力域跨域融合趋势研究报告</title>
 <link>https://www.shujubang.com/detail/21606</link>
@@ -18,9 +36,9 @@
 <source>佐思汽研·研究报告与资讯</source>
 </item>
 <item>
-<title>10月 智驾域控SoC榜单：地平线跻身第二</title>
-<link>https://www.shujubang.com/detail/21607</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21607</guid>
+<title>10月智驾域控榜单：吉利银河挺进前三，比亚迪向20–40万中高端拓展</title>
+<link>https://www.shujubang.com/detail/21609</link>
+<guid isPermaLink="true">https://www.shujubang.com/detail/21609</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
 <description>水清木华研究中心和佐思汽研数据库</description>
 <category>新能源汽车</category>
@@ -41,24 +59,6 @@
 <guid isPermaLink="true">https://www.shujubang.com/detail/21602</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
 <description>域控集中化提速，传感器与泊车系统格局分化</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026-2027年汽车AI Box研究报告</title>
-<link>https://www.shujubang.com/detail/21603</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21603</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-<description>汽车AI Box 研究：从座舱向各终端场景延伸</description>
-<category>新能源汽车</category>
-<source>佐思汽研·研究报告与资讯</source>
-</item>
-<item>
-<title>2026年10月智能座舱数据和供应商排名</title>
-<link>https://www.shujubang.com/detail/21601</link>
-<guid isPermaLink="true">https://www.shujubang.com/detail/21601</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-<description>销量下降，大模型等渗透率提升</description>
 <category>新能源汽车</category>
 <source>佐思汽研·研究报告与资讯</source>
 </item>
