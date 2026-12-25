@@ -4,10 +4,19 @@
 <link>https://www.aibanglib.com/</link>
 <description>艾邦锂电网资讯（原 WordPress /feed 已由官方关闭），XPath 自建源；列表页改用站点首页（/a/category/news『行业动态』栏目已多日不更新，最新一条停在 09-18），日期 XPath 修正为「该条文章所在卡片内」的 mg-blog-date（此前误取整个区块的第一条日期，10 条共用一个日期）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 05:18:03 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:20:09 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/aibanglib.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>丰田全固态电池进入产线建设阶段：首批 2027—2028 年量产！</title>
+<link>https://www.aibanglib.com/a/33102</link>
+<guid isPermaLink="true">https://www.aibanglib.com/a/33102</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<description>日前，丰田面向欧美投资者召开多场技术沟通会，披露纯电、下一代…</description>
+<category>材料</category>
+<source>艾邦锂电网·资讯</source>
+</item>
 <item>
 <title>超级电容在新能源重卡应用场景的优势</title>
 <link>https://www.aibanglib.com/a/33098</link>
@@ -86,15 +95,6 @@
 <guid isPermaLink="true">https://www.aibanglib.com/a/33061</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
 <description>中国汽车制造商比亚迪(BYDDY)计划在巴西米纳斯吉拉斯州投…</description>
-<category>材料</category>
-<source>艾邦锂电网·资讯</source>
-</item>
-<item>
-<title>毅华新能源新型固态电池总部及研发生产基地项目签约！</title>
-<link>https://www.aibanglib.com/a/33077</link>
-<guid isPermaLink="true">https://www.aibanglib.com/a/33077</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<description>12月3日，由长沙市人民政府主办的2026年长沙市低空经济产…</description>
 <category>材料</category>
 <source>艾邦锂电网·资讯</source>
 </item>

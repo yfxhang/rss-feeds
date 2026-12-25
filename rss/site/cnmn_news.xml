@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 05:17:49 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:19:55 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>中铝集团多个班组获评5A级全国质量信得过班组</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476161</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476161</guid>
+<pubDate>Fri, 25 Dec 2026 13:56:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476160</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476160</guid>
+<pubDate>Fri, 25 Dec 2026 12:31:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中铝集团两项案例荣获2026中国企业国际形象建设优秀案例</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476158</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476158</guid>
+<pubDate>Fri, 25 Dec 2026 11:19:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>铜陵有色冬瓜山铜矿：一块屏管全矿</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476156</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476156</guid>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>陕西黄金集团西安秦金通过IATF 16949汽车质量管理体系认证</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476135</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476054</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476054</guid>
 <pubDate>Tue, 15 Dec 2026 13:41:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝国际获中国上市公司协会多项认可</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476052</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476052</guid>
-<pubDate>Tue, 15 Dec 2026 13:34:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>2026矿业前沿与信息化智能化科技年会在萍乡召开</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476050</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476050</guid>
-<pubDate>Tue, 15 Dec 2026 09:47:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>金诚信股份与默迪卡公司举行TB铜金矿开采项目签约仪式</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476014</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476014</guid>
-<pubDate>Mon, 14 Dec 2026 10:55:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铁资源新鑫公司通过蒙古国年度环保计划验收</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476011</guid>
-<pubDate>Mon, 14 Dec 2026 10:44:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
