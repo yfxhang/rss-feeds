@@ -5,6 +5,13 @@
 <description>工信部官网 RSS 订阅中心「工信动态」组，清洗后按时间倒序保留最近 60 条</description>
 <language>zh-cn</language>
 <item>
+<title>全国工业和信息化工作会议在京召开</title>
+<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html</guid>
+<description>12月25日至26日，全国工业和信息化工作会议在京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面落实中央经济工作会议和全国先进制造业大会部署，总结2026年工作，分析当前形势，部署2027年任务。</description>
+<pubDate>Sat, 26 Dec 2026 11:55:52 +0800</pubDate>
+</item>
+<item>
 <title>广西通信管理局召开电信企业工作座谈会</title>
 <link>http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_1105294f77e34a328e4af1a774b4ae1d.html</link>
 <guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_1105294f77e34a328e4af1a774b4ae1d.html</guid>
@@ -417,11 +424,4 @@
 <description>2026年12月1—2日，全国中小企业工作座谈会在山东省济南市召开。会议坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，落实党中央、国务院决策部署和全国先进制造业大会要求，全面总结今年以来中小企业工作开展情况，分析研判当前形势，部署下一阶段重点任务。工业和信息化部党组成员、副部长柯吉欣，山东省副省长孙喜民出席会议并讲话。</description>
 <pubDate>Wed, 02 Dec 2026 17:27:16 +0800</pubDate>
 </item>
-<item>
-<title>新疆通信管理局召开行业安全生产重点工作推进会</title>
-<link>http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_a9d20d891dc24e9aae89e334d56b1bf0.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_a9d20d891dc24e9aae89e334d56b1bf0.html</guid>
-<description>2026年11月25日，新疆维吾尔自治区通信管理局组织召开行业安全生产重点工作推进会，传达学习习近平总书记关于安全生产工作的重要指示批示精神，贯彻落实工业和信息化部及自治区相关工作要求，通报了2026年信息通信业安全生产综合检查情况，并对安全生产重点工作作出部署，各电信企业相关负责同志参会。</description>
-<pubDate>Wed, 02 Dec 2026 15:27:55 +0800</pubDate>
-</item>
-</channel></rss>miit_news.py: 输出 60 条（源站共 19661 条）
+</channel></rss>miit_news.py: 输出 60 条（源站共 19662 条）

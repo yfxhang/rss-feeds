@@ -4,10 +4,18 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 05:19:53 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 04:08:22 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>10万级唯一2.0T 5米大方盒子，北汽星钽5X燃油版上市</title>
+<link>https://m.gasgoo.com/news/70482241.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482241.html</guid>
+<pubDate>Sat, 26 Dec 2026 09:46:37 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>车规内存涨价延续，车企怎么接招？</title>
 <link>https://m.gasgoo.com/news/70482206.html</link>
@@ -117,14 +125,6 @@
 <link>https://m.gasgoo.com/news/70482185.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70482185.html</guid>
 <pubDate>Fri, 25 Dec 2026 10:48:16 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>比亚迪第3000座闪充高速站明日落成</title>
-<link>https://m.gasgoo.com/news/70482184.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482184.html</guid>
-<pubDate>Fri, 25 Dec 2026 10:34:30 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
