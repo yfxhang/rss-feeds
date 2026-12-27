@@ -4,7 +4,7 @@
 <link>https://www.miit.gov.cn/jgsj/jns/index.html</link>
 <description>工信部节能与综合利用司（原 jpaas RSS 接口已返回 9 字节空内容，改抓司局栏目页）；逐篇抓正文</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 04:08:33 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:40:29 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/miit_jns.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
@@ -151,14 +151,6 @@
 <source>工信部·节能与综合利用司</source>
 </item>
 <item>
-<title>国家级零碳工厂、零碳算力设施建设名单（第一批）公示</title>
-<link>https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_3427326e6b9e43f3a618dd3516333a16.html</link>
-<guid isPermaLink="true">https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_3427326e6b9e43f3a618dd3516333a16.html</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-<category>政策法规</category>
-<source>工信部·节能与综合利用司</source>
-</item>
-<item>
 <title>重庆发布《重庆市稳就业稳企业稳市场稳预期若干政策举措》</title>
 <link>https://www.miit.gov.cn/jgsj/jns/dfdt/art/2026/art_caa96bb45ac741adaf2c4cb7d8055a01.html</link>
 <guid isPermaLink="true">https://www.miit.gov.cn/jgsj/jns/dfdt/art/2026/art_caa96bb45ac741adaf2c4cb7d8055a01.html</guid>
@@ -299,6 +291,14 @@
 <link>https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_7e59c2c45a734335aac8a5d77edd6849.html</link>
 <guid isPermaLink="true">https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_7e59c2c45a734335aac8a5d77edd6849.html</guid>
 <pubDate>Wed, 28 Oct 2026 00:00:00 +0800</pubDate>
+<category>政策法规</category>
+<source>工信部·节能与综合利用司</source>
+</item>
+<item>
+<title>专家解读之四：算清碳排放双控“三笔账” 稳妥推进工业领域碳达峰碳中和</title>
+<link>https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_ab1b122f2ada4a8dbf73fd86cd84631f.html</link>
+<guid isPermaLink="true">https://www.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_ab1b122f2ada4a8dbf73fd86cd84631f.html</guid>
+<pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
 <category>政策法规</category>
 <source>工信部·节能与综合利用司</source>
 </item>

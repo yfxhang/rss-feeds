@@ -5,6 +5,13 @@
 <description>工信部官网 RSS 订阅中心「工信动态」组，清洗后按时间倒序保留最近 60 条</description>
 <language>zh-cn</language>
 <item>
+<title>全国工业和信息化人才工作会议在京召开</title>
+<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4a42f60902af42b9ba278234217424a4.html</link>
+<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4a42f60902af42b9ba278234217424a4.html</guid>
+<description>2026年12月26日，全国工业和信息化人才工作会议在京召开。会议坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，总结前期工作，分析形势和任务，部署当前和今后一个时期工业和信息化人才工作。</description>
+<pubDate>Sun, 27 Dec 2026 14:48:50 +0800</pubDate>
+</item>
+<item>
 <title>全国工业和信息化工作会议在京召开</title>
 <link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html</link>
 <guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html</guid>
@@ -417,11 +424,4 @@
 <description>2026年11月26日，在卡塔尔多哈召开的国际电信联盟（ITU）2026年全权代表大会（PP-26）上，我国联合俄罗斯、巴西提交的新决议草案《ITU在支持月球探索活动中的作用》经大会审议正式通过。这是我国在ITU全权代表大会层面主导推动的首份无线电通信领域新决议，也是ITU首份聚焦月球探索频谱治理的大会决议，标志着我国深度参与地月空间无线电频谱资源国际规则制定取得重要突破。</description>
 <pubDate>Thu, 03 Dec 2026 10:50:46 +0800</pubDate>
 </item>
-<item>
-<title>全国中小企业工作座谈会在济南召开</title>
-<link>http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_e1c55e5e1614479c8a3f65565a7cc8d8.html</link>
-<guid isPermaLink="true">http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_e1c55e5e1614479c8a3f65565a7cc8d8.html</guid>
-<description>2026年12月1—2日，全国中小企业工作座谈会在山东省济南市召开。会议坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，落实党中央、国务院决策部署和全国先进制造业大会要求，全面总结今年以来中小企业工作开展情况，分析研判当前形势，部署下一阶段重点任务。工业和信息化部党组成员、副部长柯吉欣，山东省副省长孙喜民出席会议并讲话。</description>
-<pubDate>Wed, 02 Dec 2026 17:27:16 +0800</pubDate>
-</item>
-</channel></rss>miit_news.py: 输出 60 条（源站共 19662 条）
+</channel></rss>miit_news.py: 输出 60 条（源站共 19663 条）
