@@ -4,10 +4,34 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 04:40:19 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:18:26 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>启元机器人签下地中海度假集团，首场活动已上线</title>
+<link>https://m.gasgoo.com/news/70482272.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482272.html</guid>
+<pubDate>Mon, 28 Dec 2026 07:30:58 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>蔚来ES9累计交付突破5万台</title>
+<link>https://m.gasgoo.com/news/70482273.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482273.html</guid>
+<pubDate>Mon, 28 Dec 2026 07:30:03 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>【国际快讯】日本车企在华投资首次出现大幅净流出；美国关税成本2027年将大规模转嫁到车价上；马自达寻求开辟直达东南亚的新航线</title>
+<link>https://m.gasgoo.com/news/70482274.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482274.html</guid>
+<pubDate>Mon, 28 Dec 2026 07:00:39 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
 <item>
 <title>比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面</title>
 <link>https://m.gasgoo.com/news/70482271.html</link>
@@ -101,30 +125,6 @@
 <link>https://m.gasgoo.com/news/70482197.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70482197.html</guid>
 <pubDate>Fri, 25 Dec 2026 14:07:22 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>宇通重工20台纯电无人矿卡交付，将用于露天矿运输</title>
-<link>https://m.gasgoo.com/news/70482196.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482196.html</guid>
-<pubDate>Fri, 25 Dec 2026 13:56:01 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>北京明确普通小客车指标可不限次数切换购车，买新能源车后更新仍保留普通指标</title>
-<link>https://m.gasgoo.com/news/70482195.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482195.html</guid>
-<pubDate>Fri, 25 Dec 2026 13:24:26 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>日本上市公司上半财年回购额首次超过分红，丰田集团合计约4.68万亿日元</title>
-<link>https://m.gasgoo.com/news/70482191.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482191.html</guid>
-<pubDate>Fri, 25 Dec 2026 12:09:24 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
