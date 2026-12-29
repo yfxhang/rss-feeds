@@ -4,148 +4,148 @@
 <link>https://m.gasgoo.com/</link>
 <description>盖世汽车移动端新闻列表（JS 渲染，实际数据在 c2.gasgoo.com 的 news_list_*.json，文件名带版本号会变，运行时从首页正则抽取）；整车/供应链/智能化新闻为主</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:18:26 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:38:36 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/gasgoo.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
 <item>
-<title>启元机器人签下地中海度假集团，首场活动已上线</title>
-<link>https://m.gasgoo.com/news/70482272.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482272.html</guid>
-<pubDate>Mon, 28 Dec 2026 07:30:58 +0800</pubDate>
+<title>华为靠汽车大赚，字节跳动可太羡慕了</title>
+<link>https://m.gasgoo.com/news/70482350.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482350.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:35:21 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>蔚来ES9累计交付突破5万台</title>
-<link>https://m.gasgoo.com/news/70482273.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482273.html</guid>
-<pubDate>Mon, 28 Dec 2026 07:30:03 +0800</pubDate>
+<title>英媒盘点2026：奇瑞登顶年度“最佳汽车品牌”第一</title>
+<link>https://m.gasgoo.com/news/70482323.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482323.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:43 +0800</pubDate>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>
 <item>
-<title>【国际快讯】日本车企在华投资首次出现大幅净流出；美国关税成本2027年将大规模转嫁到车价上；马自达寻求开辟直达东南亚的新航线</title>
+<title>丰田第13代卡罗拉预计2027年首发，已发布比例模型视频</title>
+<link>https://m.gasgoo.com/news/70482348.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482348.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:25 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>广汽传祺GN8 PHEV在越南市场上市</title>
+<link>https://m.gasgoo.com/news/70482341.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482341.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:24 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>接连换掉中方一把手，南北本田要的是话语权</title>
+<link>https://m.gasgoo.com/news/70482349.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482349.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:15 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>【国际快讯】特朗普允许美芯片出口管制法案不经签署生效；韩厄自贸协定生效，现代起亚短期受益或有限；首尔扩大夜间无人驾驶出租车服务</title>
+<link>https://m.gasgoo.com/news/70482331.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482331.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:30:00 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>天赐材料与宁德时代签三年长单，预计采购电解液225万吨</title>
+<link>https://m.gasgoo.com/news/70482351.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482351.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:21:54 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>2026年，发生了什么？</title>
+<link>https://m.gasgoo.com/news/70482327.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482327.html</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:05 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>燃油大盘跌了，奇瑞却“复活”艾瑞泽7</title>
+<link>https://m.gasgoo.com/news/70482344.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482344.html</guid>
+<pubDate>Tue, 29 Dec 2026 01:14:42 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>大模型上车，该换一本账了</title>
+<link>https://m.gasgoo.com/news/70482291.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482291.html</guid>
+<pubDate>Mon, 28 Dec 2026 19:35:39 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>无界动力获国内首张欧盟CRA漏洞处理标准草案认证</title>
+<link>https://m.gasgoo.com/news/70482329.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482329.html</guid>
+<pubDate>Mon, 28 Dec 2026 18:18:06 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>比奇堡登陆上海地铁！ID. ERA 5X把快乐带进城市通勤</title>
+<link>https://m.gasgoo.com/news/70481445.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70481445.html</guid>
+<pubDate>Mon, 28 Dec 2026 16:16:58 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>何小鹏：小鹏2027年起转向“2C硬件+2C软件+全球2B合作”</title>
+<link>https://m.gasgoo.com/news/70482311.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482311.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:33:44 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>Seeds | 禾赛、理想都投了，MirroS完成天使+轮融资</title>
+<link>https://m.gasgoo.com/news/70482310.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482310.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:30:06 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>博世SMI980在华获定点，对接全球车企Local-for-Global项目</title>
+<link>https://m.gasgoo.com/news/70482309.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482309.html</guid>
+<pubDate>Mon, 28 Dec 2026 14:11:43 +0800</pubDate>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>晓莺说 | 汽车芯片公司如何改变赚钱逻辑？</title>
+<link>https://m.gasgoo.com/news/70482263.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482263.html</guid>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>特朗普称不会签署芯片出口管制法案</title>
+<link>https://m.gasgoo.com/news/70482302.html</link>
+<guid isPermaLink="true">https://m.gasgoo.com/news/70482302.html</guid>
+<category>新能源汽车</category>
+<source>盖世汽车·最新资讯</source>
+</item>
+<item>
+<title>日本车企在华投资首次出现大幅净流出</title>
 <link>https://m.gasgoo.com/news/70482274.html</link>
 <guid isPermaLink="true">https://m.gasgoo.com/news/70482274.html</guid>
-<pubDate>Mon, 28 Dec 2026 07:00:39 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>比亚迪7.8亿港元追投地平线，合作覆盖芯片、智驾、出海等方面</title>
-<link>https://m.gasgoo.com/news/70482271.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482271.html</guid>
-<pubDate>Sun, 27 Dec 2026 20:10:16 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>E周看点｜蔚来与宁德时代共研大圆柱电池；大众在华开发新能源车首次出口</title>
-<link>https://m.gasgoo.com/news/70482260.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482260.html</guid>
-<pubDate>Sun, 27 Dec 2026 17:28:51 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>融资周报｜中科第五纪完成两轮融资，苏度科技新一轮融资估值超35亿美元</title>
-<link>https://m.gasgoo.com/news/70482205.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482205.html</guid>
-<pubDate>Sun, 27 Dec 2026 08:12:53 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>卫蓝新能源完成Pre-IPO轮融资，募资约20亿元</title>
-<link>https://m.gasgoo.com/news/70482261.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482261.html</guid>
-<pubDate>Sat, 26 Dec 2026 13:27:16 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>10万级唯一2.0T 5米大方盒子，北汽星钽5X燃油版上市</title>
-<link>https://m.gasgoo.com/news/70482241.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482241.html</guid>
-<pubDate>Sat, 26 Dec 2026 09:46:37 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>车规内存涨价延续，车企怎么接招？</title>
-<link>https://m.gasgoo.com/news/70482206.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482206.html</guid>
-<pubDate>Fri, 25 Dec 2026 21:13:47 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>25年合作走到尽头，本田通用分道扬镳</title>
-<link>https://m.gasgoo.com/news/70482226.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482226.html</guid>
-<pubDate>Fri, 25 Dec 2026 20:58:07 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>融资超30亿，接连合作北汽、VinFast，元戎不只押注智驾</title>
-<link>https://m.gasgoo.com/news/70482220.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482220.html</guid>
-<pubDate>Fri, 25 Dec 2026 19:27:38 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>进厂“上班”的机器人，交出了第一份考勤表</title>
-<link>https://m.gasgoo.com/news/70482140.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482140.html</guid>
-<pubDate>Fri, 25 Dec 2026 17:39:38 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>北汽星钽5X燃油版上市，限时10.69万元起补齐燃油动力</title>
-<link>https://m.gasgoo.com/news/70482201.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482201.html</guid>
-<pubDate>Fri, 25 Dec 2026 15:59:43 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>LPDDR6进入汽车市场，距离规模化上车还有多远？</title>
-<link>https://m.gasgoo.com/news/70482151.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482151.html</guid>
-<pubDate>Fri, 25 Dec 2026 14:33:06 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>比亚迪融资租赁发行43.7亿元绿色ABN</title>
-<link>https://m.gasgoo.com/news/70482197.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70482197.html</guid>
-<pubDate>Fri, 25 Dec 2026 14:07:22 +0800</pubDate>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>越南汽车本地化，卡在工厂之外</title>
-<link>https://m.gasgoo.com/news/70481368.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481368.html</guid>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>小智一周要闻｜赛力斯发布物理AI AIROB</title>
-<link>https://m.gasgoo.com/news/70481596.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481596.html</guid>
-<category>新能源汽车</category>
-<source>盖世汽车·最新资讯</source>
-</item>
-<item>
-<title>【国际】通用汽车放缓供应链“去中国化”</title>
-<link>https://m.gasgoo.com/news/70481711.html</link>
-<guid isPermaLink="true">https://m.gasgoo.com/news/70481711.html</guid>
 <category>新能源汽车</category>
 <source>盖世汽车·最新资讯</source>
 </item>

@@ -4,712 +4,10 @@
 <link>https://std.samr.gov.cn/gb/search/gbQueryPage</link>
 <description>国家标准（含发布/实施日期、状态），按公开日期倒序；接口：std.samr.gov.cn gbQueryPage</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:18:25 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:38:36 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/samr_gb.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
-<item>
-<title>GB 48762-2026 防伪标识、包装、数字信息系统质量安全通则</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C02297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C02297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48762-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 4094-2026 汽车操纵件、指示器及信号装置的标志</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C12297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C12297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 4094-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-07-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48761-2026 海上助航特殊应用报文（ASM）信息技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C22297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C22297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48761-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 32479-2026 再加工纤维基本安全技术要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C32297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C32297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 32479-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 21085-2026 机动车出厂合格证</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C42297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C42297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 21085-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-07-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48758-2026 清水离心泵机组能效限定值及能效等级</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C52297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C52297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48758-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48759-2026 角膜塑形用硬性透气接触镜</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C62297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C62297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48759-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2029-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48752-2026 轻型汽车制动辅助系统（BAS）性能要求及试验方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C72297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C72297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48752-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2028-01-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48763-2026 城镇燃气经营安全重大隐患判定准则</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C82297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C82297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48763-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 12263-2026 心肺转流系统 热交换水箱</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C92297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1C92297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 12263-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2029-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 12260-2026 心肺转流系统 滚压式血泵</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CA2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CA2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 12260-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2029-12-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48760-2026 牙膏 安全通用技术要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CB2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CB2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48760-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2028-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 39800.4-2026 个体防护装备配备规范 第4部分：非煤矿山</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CC2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CC2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 39800.4-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2028-01-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48753-2026 地下储气库安全规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CD2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CD2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48753-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48754-2026 陆上油气田雷电防护安全规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CE2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CE2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48754-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48755-2026 浮式生产储油装置（FPSO）安全规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CF2297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1CF2297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48755-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48756-2026 陆上油气田停产井安全规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D02297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D02297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48756-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48757-2026 危险化学品试剂仓库储存安全技术要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D12297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D12297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48757-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 39800.13-2026 个体防护装备配备规范 第13部分：煤矿</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D22297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D22297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 39800.13-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2028-01-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48766-2026 金属非金属地下矿山5G通信系统技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D32297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D32297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48766-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB 48800-2026 煤矿井下5G通信系统技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D42297E06397BE0A0AE60B</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B72495D1D42297E06397BE0A0AE60B</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB 48800-2026；性质：强制性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 27542-2026 蓄电池托盘搬运车</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1763800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1763800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 27542-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 42610.6-2026 气瓶和阀门材料与盛装气体的相容性 第6部分：氧气压力激燃试验</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1773800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1773800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 42610.6-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 11640-2026 铝合金无缝气瓶</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1783800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1783800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 11640-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 223.53-2026 钢铁及合金 铜含量的测定 火焰原子吸收光谱法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1793800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1793800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 223.53-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 34439-2026 家用电器 无线电能发射器</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17A3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17A3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 34439-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 38048.7-2026 表面清洁器具 第7部分：家用和类似用途干式清洁机器人 性能测试方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17B3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17B3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 38048.7-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 39392-2026 家用电器专用智能功率模块技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17C3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17C3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 39392-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 39393-2026 家用电器专用智能控制单元技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17D3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17D3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 39393-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48504-2026 微波频率下覆铜箔层压板的相对介电常数和介质损耗角正切测试方法 带状线法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17E3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17E3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48504-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 8804.2-2026 热塑性塑料管材 拉伸性能的测定 第2部分：硬聚氯乙烯（PVC-U）、取向硬聚氯乙烯（PVC-O）、氯化聚氯乙烯（PVC-C）和高抗冲击聚氯乙烯（PVC-HI）管材</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17F3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F17F3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 8804.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 31567-2026 用于空气-烟气、烟气-烟气再生式热交换器的搪瓷换热元件</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1803800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1803800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 31567-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 31995-2026 医疗产品灭菌 辐射 证实选定的灭菌剂量：VDmaxSD方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1813800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1813800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 31995-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 37167-2026 颗粒 无机粉体中微量和痕量磁性物质分离与检测</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1823800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1823800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 37167-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 1149.5-2026 内燃机 活塞环 第5部分：检验方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1833800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1833800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 1149.5-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 1149.9-2026 内燃机 活塞环 第9部分：梯形铸铁环</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1843800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1843800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 1149.9-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 6809.2-2026 往复式内燃机 零部件和系统术语 第2部分：气门、凸轮轴传动和驱动机构</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1853800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1853800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 6809.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 8190.9-2026 往复式内燃机 排放测量 第9部分：使用不透光烟度计测量压燃式发动机排气烟度的试验循环和测试规程</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1863800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1863800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 8190.9-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 8243.5-2026 内燃机全流式机油滤清器试验方法 第5部分：液压脉冲耐久试验</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1873800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1873800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 8243.5-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 21079.2-2026 金融服务 安全加密设备（零售） 第2部分：金融交易中设备安全符合性检测清单</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1883800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1883800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 21079.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48767-2026 第三方支付服务信息系统的安全目的</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1893800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1893800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48767-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 223.4-2026 钢铁及合金 锰含量的测定 滴定法和分光光度法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18A3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18A3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 223.4-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5656-2026 离心泵技术规范（Ⅱ类）</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18B3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18B3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5656-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 25140-2026 无轴封回转动力泵技术条件（II类）</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18C3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18C3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 25140-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 6109.16-2026 漆包圆绕组线 第16部分:155级自粘性直焊聚氨酯漆包铜圆线</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18D3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18D3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 6109.16-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 6109.20-2026 漆包圆绕组线 第20部分：200级聚酰胺酰亚胺复合聚酯或聚酯亚胺漆包铜圆线</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18E3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18E3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 6109.20-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 7095.2-2026 漆包铜扁绕组线 第2部分：120级缩醛漆包铜扁线</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18F3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F18F3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 7095.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 7095.4-2026 漆包铜扁绕组线 第4部分：180级聚酯亚胺漆包铜扁线</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1903800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1903800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 7095.4-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 9327.3-2026 电力电缆用压接式和机械式连接金具 第3部分：额定电压1kV（Um=1.2kV）到35kV（Um=40.5kV）电力电缆用压接式和机械式连接金具与无绝缘导体配合的试验方法和要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1913800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1913800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 9327.3-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 9332-2026 船舶电气装置 控制和仪器回路用150/250V（300V）电缆</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1923800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1923800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 9332-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 18015.1-2026 数字通信用对绞或星绞多芯对称电缆 第1部分：总规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1933800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1933800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 18015.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 22078.1-2026 额定电压330kV和500kV交联聚乙烯绝缘电力电缆及其附件 第1部分：试验方法和要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1943800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1943800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 22078.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 22078.2-2026 额定电压330kV和500kV交联聚乙烯绝缘电力电缆及其附件 第2部分：电缆</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1953800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1953800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 22078.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 24717-2026 道路预成形标线带</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1963800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1963800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 24717-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 24720-2026 交通锥</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1973800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1973800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 24720-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 24972-2026 弹性交通柱</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1983800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1983800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 24972-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 26189.1-2026 工作场所照明 第1部分：室内</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1993800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1993800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 26189.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 26210-2026 光与照明 维护系数的确定 工作方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19A3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19A3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 26210-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48610-2026 海域地震动参数区划及编图要求</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19B3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19B3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48610-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48619-2026 机械式停车设备 安装验收规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19C3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19C3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48619-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48620-2026 起重机 设计寿命计算方法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19D3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19D3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48620-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48712-2026 地理实体分类与数据获取处理技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19E3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19E3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48712-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48713-2026 地理实体语义模型基本规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19F3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F19F3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48713-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48714-2026 永久基本农田数据库规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A03800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A03800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48714-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 7778-2026 制冷剂编号方法和安全性分类</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A13800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A13800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 7778-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48719-2026 视音频内容分发数字版权管理（DRM）技术规范</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A23800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A23800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48719-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48512-2026 绿色产品评价 音视频设备</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A33800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A33800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48512-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 1479.1-2026 金属粉末 松装密度的测定 第1部分：漏斗法</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A43800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A43800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 1479.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.1-2026 铜及铜合金化学分析方法 第1部分：铜含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A53800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A53800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.5-2026 铜及铜合金化学分析方法 第5部分：镍含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A63800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A63800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.5-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.6-2026 铜及铜合金化学分析方法 第6部分：铋含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A73800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A73800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.6-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.10-2026 铜及铜合金化学分析方法 第10部分：锡含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A83800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A83800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.10-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.12-2026 铜及铜合金化学分析方法 第12部分：锑含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A93800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1A93800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.12-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 5121.18-2026 铜及铜合金化学分析方法 第18部分：镁含量的测定</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AA3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AA3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 5121.18-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 48739-2026 化妆品微生物学上低风险产品的识别与评估指南</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AB3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AB3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 48739-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 27419-2026 测量不确定度评定和表示 补充文件1：基于蒙特卡洛方法的分布传播</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AC3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AC3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 27419-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 10180-2026 工业锅炉热工性能试验规程</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AD3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AD3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 10180-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
-<item>
-<title>GB/T 26466-2026 固定式高压储氢用钢带错绕式容器</title>
-<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AE3800E06397BE0A0A8F4E</link>
-<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AE3800E06397BE0A0A8F4E</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<description>标准号：GB/T 26466-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
-<category>标准政策及法规</category>
-<source>全国标准信息公共服务平台·国家标准动态</source>
-</item>
 <item>
 <title>GB/T 34348-2026 电站锅炉技术规范</title>
 <link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1AF3800E06397BE0A0A8F4E</link>
@@ -1085,6 +383,708 @@
 <guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1D83800E06397BE0A0A8F4E</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 <description>标准号：GB/T 44561.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48518-2026 温室气体 产品碳足迹量化方法与要求 原油</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1D93800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1D93800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48518-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48522-2026 钛及钛合金连续油管</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DA3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DA3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48522-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48525-2026 石油天然气工业 钻井废物资源化利用技术规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DB3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DB3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48525-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48573-2026 二氧化碳驱油与封存腐蚀防护技术指南</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DC3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DC3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48573-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48606-2026 铁路液化天然气罐车和罐式集装箱的装卸技术要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DD3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DD3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48606-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48607-2026 石油天然气工业 生产保障和可靠性管理</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DE3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DE3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48607-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48608-2026 石油管材术语</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DF3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1DF3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48608-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48609-2026 石油天然气工业 管道输送系统 海洋管道全生命周期完整性管理规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E03800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E03800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48609-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48672-2026 石油天然气工业 北极作业 环境监测</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E13800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E13800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48672-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48673-2026 石油天然气工业及低碳能源 钢制储罐内涂层和衬里</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E23800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E23800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48673-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48674.2-2026 石油天然气工业及低碳能源 海上平台和陆上工厂的管道系统 第2部分：材料</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E33800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E33800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48674.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48676-2026 石油天然气工业 管道输送系统 陆上管道地质灾害风险管理</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E43800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E43800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48676-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 37718-2026 机器人用精密行星摆线减速器</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E53800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E53800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 37718-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 33405-2026 白酒感官品评术语</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E63800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E63800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 33405-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 28945-2026 便携式制动性能测试仪</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E73800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E73800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 28945-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 28946-2026 移动式摩托车安全技术检测线</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E83800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E83800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 28946-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 34592-2026 汽车转向盘转向力-转向角检测仪</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E93800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1E93800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 34592-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 35347-2026 机动车检验机构</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EA3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EA3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 35347-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 35349-2026 汽车驻车制动性能检验方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EB3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EB3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 35349-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 36987-2026 汽车防抱制动系统（ABS）性能检验方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EC3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EC3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 36987-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 34578-2026 火力发电厂热工仪表与执行装置运行维护与试验技术规程</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1ED3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1ED3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 34578-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 30294-2026 聚丁二酸丁二酯</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EE3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EE3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 30294-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 39715.5-2026 塑料 生物基含量 第5部分：生物基碳含量、生物基合成聚合物含量与生物基物质含量的声明</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EF3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1EF3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 39715.5-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 35509-2026 油气田缓蚀剂的应用和评价</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F03800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F03800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 35509-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 37587-2026 埋地钢质弯管聚乙烯防腐带耐蚀作业技术规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F13800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F13800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 37587-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48601-2026 碱性水电解用聚苯硫醚膜性能测试方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F23800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F23800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48601-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 34777-2026 中国仓鼠卵巢（CHO）细胞表达产品残留DNA检测 荧光定量PCR法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F33800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F33800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 34777-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 35833-2026 厨房油污清洁剂</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F43800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F43800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 35833-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 1797-2026 生丝</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F53800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F53800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 1797-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 1798-2026 生丝试验方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F63800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F63800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 1798-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 4742-2026 日用陶瓷冲击韧性测定方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F73800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F73800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 4742-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 10813.4-2026 青瓷器 第4部分：青瓷包装容器</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F83800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F83800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 10813.4-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 29491-2026 日用白云陶器</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F93800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1F93800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 29491-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48530-2026 循环经济 循环性绩效的测量和评估</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FA3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FA3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48530-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48531-2026 循环经济 商业模式和价值网络转型指南</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FB3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FB3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48531-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 6145-2026 铜基精密电阻合金</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FC3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FC3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 6145-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 31185-2026 石油天然气管道工程用管材制造监理技术要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FD3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FD3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 31185-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 31478.1-2026 航空电子过程管理 管理计划 第1部分：电子元器件管理计划的准备和维护</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FE3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FE3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 31478.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48646-2026 乙烯装置 裂解炉</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FF3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F1FF3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48646-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48652-2026 化工装置用管式炉钢结构设计规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2003800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2003800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48652-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48514-2026 航空航天 UNJ螺纹 一般要求和极限尺寸</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2013800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2013800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48514-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48516-2026 航空航天流体系统轴向对准管路夹紧块技术规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2023800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2023800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48516-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48517-2026 航空器一般用途按拔式三极断路器性能通用要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2033800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2033800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48517-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48520-2026 航空航天用MJ螺纹中径杆偏心十字槽盘头螺钉 尺寸</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2043800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2043800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48520-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48521-2026 航空器操纵钢丝绳 耐腐蚀钢压接螺柱 尺寸与载荷</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2053800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2053800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48521-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48523-2026 航空航天系列 流体系统和部件 液压油中固体颗粒污染的系统取样和测量方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2063800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2063800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48523-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48524.1-2026 航空航天 聚四氟乙烯（PTFE）内管软管组件试验方法 第1部分：金属（不锈钢）编织层</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2073800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2073800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48524.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48524.2-2026 航空航天 聚四氟乙烯（PTFE）内管软管组件试验方法 第2部分：非金属编织层</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2083800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2083800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48524.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48574-2026 航空航天用UNJ螺纹测量技术要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2093800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2093800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48574-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48575-2026 航空航天 MJ螺纹 测量</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20A3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20A3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48575-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48576-2026 飞机智能接触器通用要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20B3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20B3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48576-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48577-2026 飞机 电气连接器 试验程序</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20C3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20C3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48577-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48578-2026 飞机滑行灯系统通用要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20D3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20D3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48578-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48579.1-2026 航空器杠杆开关 性能要求 第1部分：Ⅰ类和Ⅱ类</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20E3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20E3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48579.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48579.2-2026 航空器杠杆开关 性能要求 第2部分：Ⅲ类</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20F3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F20F3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48579.2-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48580.1-2026 航空航天流体系统 O形圈内径和端面部分公差和尺寸识别代码 第1部分：液压系统的紧密公差</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2103800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2103800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48580.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48605-2026 飞机液压系统地面用螺纹型快卸接头</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2113800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2113800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48605-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48675-2026 航空航天流体系统弹性体密封件贮存要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2123800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2123800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48675-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48677-2026 航空航天液压系统用24°锥可拆卸式管路连接件通用规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2133800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2133800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48677-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48678-2026 航空航天 135℃/21MPa等级芳纶增强型轻质聚四氟乙烯软管组件</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2143800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2143800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48678-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48515-2026 机载北斗先进接收机自主完好性监测系统最低运行性能要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2153800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2153800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48515-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 2006-2026 焦炭机械强度的测定方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2163800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2163800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 2006-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 2281-2026 焦化油类产品密度试验方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2173800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2173800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 2281-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 24208-2026 洗油中萘含量的测定方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2183800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2183800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 24208-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 34538-2026 高温炼焦试验及焦化产品产率评价方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2193800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2193800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 34538-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 29622-2026 电子商务信用 卖方交易信用信息披露要求</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21A3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21A3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 29622-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 36314-2026 电子商务企业信用信息数据分类分级通则</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21B3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21B3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 36314-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 7416.1-2026 啤酒原料质量要求 第1部分：啤酒大麦</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21C3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21C3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 7416.1-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-12-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48728-2026 激光熔覆修复区域抗蠕变性能试验方法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21D3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21D3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48728-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 31532-2026 口腔护理用品中丁磺氨钾和糖精钠的测定 高效液相色谱法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21E3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21E3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 31532-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48688-2026 口腔护理用品中分散蓝1、分散黑9、分散紫4的测定 液相色谱串联质谱法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21F3800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F21F3800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48688-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48690-2026 口腔护理用品中桉叶素、侧柏酮、石竹烯、樟脑的测定 气相色谱-质谱联用法</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2203800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2203800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48690-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48615-2026 猫保定操作技术规范</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2213800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2213800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48615-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 15069-2026 罐头食品机械术语</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2223800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2223800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 15069-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 29343-2026 木薯淀粉</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2233800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2233800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 29343-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48709-2026 创新管理 知识产权管理 指南</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2243800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2243800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48709-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48621-2026 增材制造 设计 金属材料电子束粉末床熔融</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2253800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2253800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48621-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-06-01</description>
+<category>标准政策及法规</category>
+<source>全国标准信息公共服务平台·国家标准动态</source>
+</item>
+<item>
+<title>GB/T 48691-2026 感官分析 方法学 序贯分析</title>
+<link>https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2263800E06397BE0A0A8F4E</link>
+<guid isPermaLink="true">https://std.samr.gov.cn/gb/search/gbDetailed?id=61B74BF6F2263800E06397BE0A0A8F4E</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<description>标准号：GB/T 48691-2026；性质：推荐性；状态：即将实施；发布日期：2026-11-30；实施日期：2027-03-01</description>
 <category>标准政策及法规</category>
 <source>全国标准信息公共服务平台·国家标准动态</source>
 </item>

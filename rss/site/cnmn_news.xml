@@ -4,10 +4,42 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:18:28 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:38:38 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
+<item>
+<title>中国共产党中国铝业股份有限公司第三次代表大会召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476195</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476195</guid>
+<pubDate>Mon, 28 Dec 2026 10:13:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国行业报协会成立40周年座谈会在京举行</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</guid>
+<pubDate>Mon, 28 Dec 2026 10:13:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>我国首个汽车用铝数字化选材平台在京发布</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476194</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476194</guid>
+<pubDate>Mon, 28 Dec 2026 10:12:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>2026年全国杰出专业技术人才和中华技能大奖表彰会在京举行</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476192</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476192</guid>
+<pubDate>Mon, 28 Dec 2026 10:09:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
 <item>
 <title>中铝集团多个班组获评5A级全国质量信得过班组</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476161</link>
@@ -133,38 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</guid>
 <pubDate>Thu, 17 Dec 2026 10:01:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>让匠心在矿山生根——中金岭南广西矿业厚植人才沃土夯实强企根基</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476062</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476062</guid>
-<pubDate>Thu, 17 Dec 2026 09:59:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>希尔威获“年度成长价值”奖 多元资产布局 彰显成长韧性</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476061</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476061</guid>
-<pubDate>Thu, 17 Dec 2026 09:55:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>五矿二十三冶承建的杰瑞新能源科技有限公司10万吨锂离子电池负极材料项目（一期）获鲁班奖</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476055</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476055</guid>
-<pubDate>Tue, 15 Dec 2026 13:48:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>神火集团14名选手在职业技能竞赛中斩获佳绩</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476054</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476054</guid>
-<pubDate>Tue, 15 Dec 2026 13:41:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
