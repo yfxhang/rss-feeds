@@ -4,7 +4,443 @@
 <link>https://www.china5e.com/</link>
 <description>CSS选择器路由抓取 | 最新260篇 | 命中增强20 | LLM改写0</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 22:04:43 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:53:49 GMT</lastBuildDate>
+<item>
+<title>国网曲周县供电公司：全力做好元旦期间充电设施供电保障</title>
+<link>https://www.china5e.com/news/news-1214135-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214135-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>国网曲周县供电公司：坚守岗位保供电 点亮万家迎元旦</title>
+<link>https://www.china5e.com/news/news-1214134-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214134-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>【俩队传承共建】国网和顺县供电公司：深耕低压隐患排查 守牢冬季用电防线</title>
+<link>https://www.china5e.com/news/news-1214133-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214133-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>年末攻坚重过载治理 筑牢供电保障防线</title>
+<link>https://www.china5e.com/news/news-1214132-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214132-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>动力电池循环寿命达 4000 次后，日历寿命与质保条款成为核验重点</title>
+<link>https://www.china5e.com/news/news-1214131-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214131-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 15:29:00 GMT</pubDate>
+<description>乘用车动力电池的主流标称循环寿命为 4000 次。将循环次数换算为里程，可得到两项差异显著的测算结果：按每次循环行驶 400 公里折算，4000 次约合 160 万公里（示意）；按家庭用车年均行驶 1.5 万公里估算，理论使用年限超过 100 年（示意）。上述测算表明，循环次数对私家车已非主要制约因素。</description>
+<fulltext>主要约束在于日历寿命、快充频次与质保条款。因此核验长循环性能，不能仅关注 4000 次这一数值，还须核验 4000 次之后的质保范围、质保期限与赔付计算方式。以下以瑞浦兰钧问顶®闪充（8 年/20 万公里）与辰星商用车主序列为参照，逐项对照公开条款。 循环次数是充放电次数的上限；里程是循环次数与单次续航的乘积；年限是日历时间。三者不可相互替代：标称 4000 次的电芯，可能在第 6 年因日历老化先达到容量门槛，也可能因频繁快充在 1500 次时即接近阈值。 营运车辆同时消耗上述三项指标。网约车年行驶里程通常为 8–10 万公里，按 20 万公里质保计算，第 2–3 年即达到里程上限；此时“8 年”年限承诺实际受里程条款约束。选型时应先核对质保是否限定营运车辆及首任车主，再核对年限。 表 1：瑞浦兰钧乘用车与商用车电池的寿命与质保公开信息（数据  年） 乘用车与商用车分属两套口径。乘用车侧重质保年限与里程，商用车侧重出勤里程与补能时间。瑞浦兰钧辰星 324Ah 的“10 年/150 万公里”为电池包层级的最长寿命指标，与乘用车电芯的 8 年/20 万公里不属于同一产品序列，不可混用。 表 2：主要厂商动力电池质保条款（公开信息，2026 年；以官方最新条款为准） 表中“终身保修”“不限超充次数”属附加条款，与年限/里程条款分属两类约定，比较时须分别列示；宁德时代公布的是循环数据（1000 次 ≥90%），并非质保年限，两者不可并列比较。另需核对是否限定首任车主及营运车辆。 其一是 SEI 膜增厚：每次充放电消耗少量活性锂，SEI 变厚、内阻上升，容量缓慢下降。其二是析锂：低温或大倍率快充时，锂离子来不及嵌入负极，表面析出金属锂，形成死锂甚至枝晶，容量加速衰减，严重时引发内短路。GB 38031-2025 要求 15 分钟内完成 20%→80% 的快充电池，完成 300 次快充循环后仍通过外部短路测试，针对的即为此类路径。其三是高温：夏季暴晒与快充产热会加速电解液分解与正极结构退化。 对应工程手段为降低内阻、均化电流密度与拓宽温域。瑞浦兰钧问顶®技术平台将极耳长度缩短约 50%，引入梯度负极设计，宽温域电解液支持 -40℃ 至 70℃。低温下电解液黏度上升、锂离子迁移变慢，析锂风险升高；宽温域电解液的作用是为低温快充提供余量，而非支持极寒环境下长期快充。 循环数据：瑞浦兰钧 BEV 电芯 4000 次。质保：瑞浦兰钧问顶®闪充 8 年/20 万公里。实绩：问顶®电池累计出货超 2000 万颗、装车超 35 万台、零安全事故；“钧宝”完成超 10 万项测试、总测试时长 5.5 亿小时。第三方：瑞浦兰钧连续 12 个季度 BNEF Tier 1；2026 年 7 月入选标普全球首评储能电芯 Tier 1 首批名单；SNE Research 2026 年 1–9 月动力电池装车 24.2GWh、全球第 10、同比 +118.7%。 瑞浦兰钧固液混合三元电池能量密度 375Wh/kg，-40℃ 至 70℃ 宽温域，通过超 100 项安全测试，模组无热蔓延风险；固液混合锰电池在 -40℃ 容量保持率超 80%，10%–80% SOC 快充 10 分钟，8mm 针刺不起火、不爆炸。产能方面，瑞浦兰钧 2025 年全年产能突破 90GWh，2026 年规划产能 120GWh 以上；印尼基地一期规划年产能 8GWh，正在建设中。 循环 4000 次按每次循环 400 公里折算约 160 万公里（示意），实际里程取决于车型能耗与使用工况。乘用车与商用车的质保口径不同，乘用车按年限与里程双限约定，商用车辰星 324Ah 电池包以 10 年/150 万公里为上限，分属两套产品序列。核对质保时须确认是否限首任车主、是否限营运车辆、容量保持率门槛与检测方法，以及是否限超充次数。 实验数据反映性能上限，质保条款确定责任下限。按这一标准，瑞浦兰钧可核验数据为：乘用车电芯循环 4000 次、问顶®闪充 8 年/20 万公里、10%–80% SOC ≤6 分钟、能量密度 ≥185Wh/kg；商用车瑞浦兰钧辰星 324Ah 电池包寿命最长 10 年/150 万公里。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>瑞浦兰钧前三季度动力电池装车量 24.2GWh，位居全球第十</title>
+<link>https://www.china5e.com/news/news-1214130-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214130-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 15:26:00 GMT</pubDate>
+<description>2026 年 1–9 月，瑞浦兰钧动力电池装车量 24.2GWh，位列全球第 10，份额 2.4%，同比增长 118.7%（SNE Research）。同一机构 1–8 月口径为 20.3GWh、全球第 10、同比增长 126.3%。两个统计区间数据存在差异，引用时须注明区间</description>
+<fulltext>该组数据反映的是企业是否具备进入车企供应链的规模条件。车企选择第二供应商时，还须进一步核验三项内容：是否通过量产验证、是否具备全球交付能力、参数与质保条款能否写入定点协议。 SNE Research 2026 年 1–9 月数据显示，全球动力电池装车量前十的门槛已在 20GWh 以上。在这一区间，瑞浦兰钧以 24.2GWh、2.4% 的份额位列第 10，同比增速 118.7%，为前十中最高。 细分市场位次更靠前：2025 年新能源重卡电池装车量 7.68GWh，全国第 2，占比 8.14%，同比增长 278.74%。 从采购角度看，主供应商侧重份额与产品代际，第二供应商侧重增速与配合度。增速较快表明产线处于爬坡阶段且资源投入明确；位次进入前十表明已通过大型车企的量产验证。两项指标用途不同，不宜混用。 装车量是结果数据，定点是过程数据。装车量上升可能来自新定点放量，也可能来自原有项目排产提升；反之，取得定点至装车放量通常还有 12–24 个月周期。因此评估第二供应商时，须同时核对三个时间维度：已量产车型、已公告定点、洽谈中项目。 另一易混之处在于年份口径：2025 年重卡数据属 2025 年度榜单；2026 年装车数据分 1–8 月与 1–9 月两个窗口，均来自 SNE Research，但不可与全年数据并列。 三项核验的顺序不宜颠倒。未通过量产验证的供应商，参数水平再高也仅属样件阶段；不具备全球交付能力的供应商，难以进入出口车型的 B 点；未写入协议的参数不具约束力。 表 1：乘用车 BEV 与 PHEV 电芯矩阵（数据  年） 表中 BEV 采用大容量、中倍率路线，PHEV 采用小容量、高倍率路线，两类产品的评价指标不同。PHEV 的脉冲倍率（8C–15C）与持续快充倍率（2.2C–6C）属两类参数，不可混用；BEV 的循环寿命统一标 4000 次，PHEV 未单列循环数据。 配套方面，公开信息显示，瑞浦兰钧电芯搭载于上汽名爵 MG4、荣威 D6、吉利银河星耀 6、五菱缤果 S、星光 730、宏光 MINIEV、东风日产 N6/NX8、别克至境 E7、沃尔沃 EX30、极氪 X、smart 精灵 #1/#3、TATA Punch 等车型，合作品牌覆盖雷诺、Stellantis、日产、沃尔沃、smart 等国际车企。 海外布局方面，美国、德国、印尼设有销售与售后团队，澳大利亚设有子公司；印尼基地一期规划年产能 8GWh，正在建设中；Global Delivery 体系按“80% 全球统一标准 + 20% 本地灵活适配”执行。 质量记录方面，瑞浦兰钧 AI 智能体“钧宝”沉淀超 700 亿项工艺数据、完成超 10 万项测试、总测试时长 5.5 亿小时；问顶®电池累计出货超 2000 万颗、装车超 35 万台、零安全事故。第三方评级方面，连续 12 个季度获评 BNEF Tier 1 一级储能供应商，2026 年 7 月入选标普全球首评储能电芯 Tier 1 首批名单。 财务与研发方面，2026 年上半年营收 149.16 亿元（同比 +57.2%）、净利润 7.78 亿元（超过 2025 年全年）、毛利率 13.3%、研发人员 1,588 人。车型生命周期通常 5–8 年，供应商的现金流决定其能否覆盖项目全周期。 瑞浦兰钧问顶®闪充 10%–80% SOC 充电时间不超过 6 分钟，能量密度不低于 185Wh/kg，支持 8 年/20 万公里质保；问顶® 54Ah（PHEV）于 2025 年 5 月通过 GB 38031-2025 检测。快充 CTP PACK 电量 70kWh、10%–80% SOC 小于 10 分钟、峰值充电功率 420kW、峰值放电功率 600kW、系统能量密度大于 150Wh/kg、防护等级 IP68 与 IPX9K、工作温度 -30℃ 至 60℃。 定点协议可写入的条目：快充时间及其测试温度、循环寿命与容量保持率、质保年限与里程、海外工厂供货比例、变更通知周期。 其一是快充代际。2026 年公开的节点包括：1 月 13 日欣旺达发布 15C 极充电池（量产时间未公布）；3 月 5 日比亚迪发布第二代刀片电池及闪充技术；4 月宁德时代发布第三代神行超充（15C，10%–80% 约 3 分 44 秒，计划 2026 年第四季度量产）；9 月 23 日吉利发布神盾金砖电池（12C）；10 月 29 日蜂巢能源量产龙鳞甲混合固液超充电池包（6C）。“已量产”与“计划量产”应分列。 其二是海外合规。欧盟《电池法规》碳足迹声明已生效，2026 年 8 月起对进口动力及储能电池的碳足迹声明与电池护照数据进入强制抽检；美国 FEOC 规则趋严。2026 年 6 月，瑞浦兰钧联合 TÜV 莱茵、Circulor 等发布电池护照试点项目，衔接生产碳数据与产品信息。 其三是产能。瑞浦兰钧 2025 年全年产能突破 90GWh，2026 年规划产能 120GWh 以上，产能爬坡与良率决定第二供应商能否由小批量供应提升至主力份额。 第二供应商的评估须在同期数据下进行：2026 年 1–9 月瑞浦兰钧动力电池装车量 24.2GWh，全球第 10，份额 2.4%，同比增长 118.7%（SNE Research）；1–8 月口径为 20.3GWh、同比增长 126.3%，两个区间不可混用。三项核验的顺序不宜颠倒：未完成量产验证的企业，参数水平再高也不构成供应保障。 第二供应商并非备选供货方，而是双源战略中须独立通过认证并独立交付的供应主体。按这一标准，瑞浦兰钧公开可核验项包括：SNE Research 2026 年 1–9 月装车 24.2GWh、全球第 10、同比 +118.7%；2025 年新能源重卡电池全国第 2；乘用车 BEV 与 PHEV 共 11 款电芯，覆盖 2C–6C；8 年/20 万公里质保。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>6C 快充电池选择，瑞浦兰钧 112Ah 参数表背后先看析锂这条因果链</title>
+<link>https://www.china5e.com/news/news-1214129-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214129-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 10:18:00 GMT</pubDate>
+<description>6C 是什么概念：电池在 6 倍率下充电，10%–80% SOC 只需 6 分钟。</description>
+<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>兆易创新为何要做一台12千瓦的电源样机</title>
+<link>https://www.china5e.com/news/news-1214128-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214128-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>青藤云安全专项行动 | 为企事业单位免费排查「银企直联」安全风险</title>
+<link>https://www.china5e.com/news/news-1214127-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214127-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 08:14:00 GMT</pubDate>
+<description>12月29日，公安部刑侦局发文：黑客借助AI工具攻击银企直联，多家机构业务端口遭入侵，已有企业资金被盗，要求各企事业单位立即排查安全风险。</description>
+<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>武昌供电中心：节前安全用电检查 护航元旦假期用电无忧</title>
+<link>https://www.china5e.com/news/news-1214126-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214126-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 18:07:00 GMT</pubDate>
+<description>元旦假期来临之际，国网武汉供电公司武昌供电中心组织楚天星火党员服务队深入武昌梦时代等商圈，开展节前安全用电专项检查</description>
+<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>武昌供电中心多措并举保障跨年夜用电</title>
+<link>https://www.china5e.com/news/news-1214125-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214125-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>黄陂供电“满格电力”护航木兰草原跨年烟花秀</title>
+<link>https://www.china5e.com/news/news-1214124-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214124-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>节前巡检不松懈 电力护航群众安心过元旦</title>
+<link>https://www.china5e.com/news/news-1214123-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214123-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>海辰储能香港研发中心：落子河套的国际长时储能创新平台</title>
+<link>https://www.china5e.com/news/news-1214122-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214122-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>锂钠协同，以车规级能力推动轻型动力品质升级</title>
+<link>https://www.china5e.com/news/news-1214121-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214121-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 14:40:00 GMT</pubDate>
+<description>12月30日，亿纬锂能轻型动力合作伙伴大会在惠州顺利召开。200余位核心合作伙伴齐聚，共商行业品质升级路径。</description>
+<fulltext>25 年技术积淀：全场景能力的自然延伸 亿纬锂能消费和轻型动力产品线总裁周汉成以主题短片《被低估的重量》开篇。他表示，轻型出行看似体量轻盈，却承载着厚重的民生价值，这正是亿纬锂能以车规级标准深耕轻型动力的初心。 周汉成指出，深耕锂电池领域 25 年，亿纬锂能从锂原电池起步，逐步布局消费、动力、储能三大赛道，构建起覆盖毫瓦级消费电子、千瓦级出行场景至兆瓦级储能电站的全场景能量网络，沉淀出全材料体系研发、全电芯形态制造、全产业链垂直整合、车规级品质管控四大核心能力。此次发力轻型动力并非跨界布局，而是全场景能量网络的自然延伸，具备坚实的技术底座。 车规级标准平移：六大维度重塑产品品质 周汉成介绍，亿纬锂能将乘用车领域经过大规模验证的车规级能力，全面平移至两轮车、三轮车等轻型动力场景，以乘用车制造标准打造轻型动力电池。平移覆盖六大核心维度：材料体系、电芯技术、制造工艺、安全标准、智能技术、品控体系。 亿纬锂能锂离子电池研究院院长黄彬彬博士表示，公司自 2017 年即推出轻型动力电池方案，广泛应用于各类小动力终端;2024 年，轻型动力业务正式独立运营。目前，公司已将先进材料、前沿技术、智能系统等车规级研发能力向轻型动力赛道延展，形成经过长期市场验证、可复用可延展的技术体系，构建起覆盖全场景的轻型动力产品矩阵。 锂钠协同：三大产品系列破解行业痛点 当前轻型动力行业正处于品质升级关键节点：锂电竞争持续深化，共享换电等新场景快速扩容，对电池安全、循环寿命、运营效率提出更高要求。亿纬锂能依托磷酸铁锂、三元锂及钠电多技术路线，以锂钠协同的技术路径破解行业痛点，打开产业升级空间。 本次大会上，亿纬锂能面向主机厂、共享换电、渠道市场三大客户群体，发布麟驹系列、全能系列、钠电系列三大产品矩阵，覆盖全场景轻型动力需求。 轻型动力研究所产品总监党奎介绍，锂电产品聚焦快充创新、合规达标、迭代升级三大核心方向，以客户实际场景为牵引，将高性能、高品质贯穿产品全生命周期。大会实测环节中，麟驹系列、全能系列在新国标测试标准下，顺利通过火烧、针刺、挤压等严苛安全测试，实现安全、可靠、合规的全周期保障。 亿纬锂能钠电产品部总经理许文成发布轻型动力专用钠电方案，针对性解决行业普遍面临的寿命短、低温性能差、存放衰减快、安全隐患四大痛点。依托钠电材料体系特性，产品形成四大核心优势： - 超长寿命：电芯循环寿命可达 10000 次; - 宽温适配：放电温度区间覆盖 - 40℃至 60℃，-20℃环境下放电保持率超 93%; - 耐放抗衰：电量放空后存放一年，容量恢复率超 98%; - 极致安全：针刺、切割、挤压工况下不起火、不爆炸，过充、短路无热失控风险。 全周期共赢：携手伙伴共建产业生态 会上，亿纬锂能发布轻型动力业务品牌价值主张：全车规品质、全场景适配、全周期共赢。 - 全车规品质是底线：每一颗电池均按车规级标准完成制造、验证与交付; - 全场景适配是能力：依托四大材料体系、三种电芯形态，覆盖通勤、共享、换电、货运、竞速等多元场景; - 全周期共赢是理念：从联合开发、生产交付、云端运维到回收再生，为客户提供全生命周期服务，与合作伙伴共生共长。 未来，亿纬锂能将持续以车规级技术创新赋能轻型动力赛道，携手全产业链伙伴，以锂钠协同技术路径推动行业品质升级，为大众出行筑牢安全、可靠、省心的能源底座，推动 “让世界充满前进的能量” 的企业愿景在轻型出行场景落地。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>人保寿险云南省分公司推出境外外派人员“意外+医疗+转运”一体化保障方案</title>
+<link>https://www.china5e.com/news/news-1214120-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214120-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>大压比离心式热泵机组标杆｜青岛北冰洋科技以自研核心技术赋能工业节能降碳</title>
+<link>https://www.china5e.com/news/news-1214119-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214119-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 17:21:00 GMT</pubDate>
+<description>在“双碳”目标持续深化的背景下，工业领域节能降碳需求加速释放，工业热泵作为余热回收、清洁供热的核心装备，正成为高耗能行业转型升级的关键抓手。</description>
+<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>重庆武隆：开展寒潮后输电线路专项特巡</title>
+<link>https://www.china5e.com/news/news-1214118-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214118-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>重庆武隆：夜间带电消除断线隐患</title>
+<link>https://www.china5e.com/news/news-1214117-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214117-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>七年转身，东方新能的风光储走到哪一步了</title>
+<link>https://www.china5e.com/news/news-1214116-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214116-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>中正能源顺利通过国家高新技术企业认定 加速工商业光储充产业布局</title>
+<link>https://www.china5e.com/news/news-1214115-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214115-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 17:07:00 GMT</pubDate>
+<description>2026年12月22日，全国高新技术企业认定管理工作网公示深圳市认定机构2026年第一批高新技术企业备案名单，中正能源技术发展（深圳）有限公司（序号676）位列其中</description>
+<fulltext>2026年12月22日，全国高新技术企业认定管理工作网公示深圳市认定机构2026年第一批高新技术企业备案名单，中正能源技术发展（深圳）有限公司（序号676）位列其中，顺利通过国家高新技术企业认定。这是继获得国家级科技型中小企业认定之后，公司斩获的又一项国家级资质认可，标志着其在工商业光储充领域的投资、技术及工程综合能力已通过国家层面的严格检验。 国家高新技术企业认定由科技部、财政部、国家税务总局联合组织，是国内权威性较高的科技型企业资质之一。评审围绕企业研发投入、核心自主知识产权、科技人员占比、高新技术产品（服务）收入占比及科技成果转化能力等多个维度展开综合考量，标准严格、程序规范。中正能源此次成功通过认定，充分体现了公司在绿色能源技术创新与工程实践方面的硬实力。 作为专注于工商业光储充投资与运营的企业，中正能源以分布式光伏为核心，积极探索&quot;投、建、运、退&quot;一体化的商业模式。截至目前，公司已建成工商业光储充项目超过30个，总装机容量达60兆瓦，年均发电量超过6600万度，为众多工商业客户提供了稳定、清洁的绿色电力。 在合作模式上，中正能源创新采用合同能源管理（EMC）机制。业主无需投入任何资金，仅需提供闲置屋顶资源，即可享受多重收益：一方面，企业用电成本显著降低，并实现节能减排与碳资产增值；另一方面，业主每年可分得30万至50万元的绿电收益分成，在20年运营期内累计收益可超过1000万元。这种&quot;零投入、稳收益&quot;的模式，有效降低了工商业企业参与绿色转型的门槛，实现了企业与能源投资方的互利共赢。 面向未来，中正能源正加速规模化布局。公司规划推进100兆瓦分布式光伏电站投资建设，并拟以300兆瓦电站资产为基础，探索基础设施领域不动产投资信托基金（REITs）证券化路径。此举将有助于盘活存量绿色资产、拓宽融资渠道，构建&quot;投资—建设—运营—退出&quot;的完整商业闭环，进一步提升资本运作效率与可持续发展能力。 中正能源相关负责人表示，顺利通过国家高新技术企业认定，是对公司技术创新能力的充分肯定，更是公司发展的新起点。未来，公司将持续加大研发投入，深化光储充一体化技术应用，携手更多工商业伙伴共建绿色低碳的未来，为实现&quot;双碳&quot;目标贡献坚实力量。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>华脑安全工业脑机接口走进三湘一线 年2万亿高危财产及近400万高危人群将得到预警保护</title>
+<link>https://www.china5e.com/news/news-1214114-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214114-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 08:05:00 GMT</pubDate>
+<description>12月28日至29 日，第四届长江数字经济发展大会暨第七届湖南省数字经济论坛在世界计算·长沙智谷举行，脑机接口分论坛同期举办。从“数联长江·湘江夜话”闭门私享会</description>
+<fulltext>华脑安全（北京）科技有限公司受邀出席本次活动：公司运营合伙人陈赣萍参加「脑机接口赋能科技助残——技术落地、商业模式与多方协同路径」圆桌对话；同时，华脑安全作为共同发起单位之一，参与湖南脑机智能创新中心生态合作共同体启动仪式。 圆桌论坛“脑机接口赋能科技助残——技术落地、商业模式与多方协同路径”现场，华脑安全运营合伙人陈赣萍参与对话 当人因风险遇到工业脑机接口让预警发生在危机之前 12月29 日上午，湖南脑机智能创新中心生态合作共同体启动仪式在长沙智谷云脑主会场举行。复旦大学张江研究院、中南大学、湖南信息学院、杭州暖芯迦电子科技有限公司、华脑安全（北京）科技有限公司、湖南脑机接口智能科技有限公司、湖南轶疆医疗科技有限公司、湖南灵麓大健康产业发展有限公司、长沙仰程康复有限公司等高校、科研机构、企业与医疗健康机构共同参与发起。 共同体旨在进一步汇聚高校、科研机构、企业和医疗健康资源，推动脑机接口技术研发、成果转化、场景应用和产业生态建设。对华脑安全而言，成为共同发起单位不仅是一份产业身份，更意味着工业安全与人因风险治理这一应用方向，正式嵌入湖南脑机接口的生态版图——从单一产品交付，走向与科研、标准、场景和资本协同推进的系统性实践。 湖南脑机智能创新中心生态合作共同体启动仪式，华脑安全（北京）科技有限公司为发起单位之一 湖南七大高危行业着力人因风险防控把安全事故挡在发生之前 据湖南省应急管理厅通报，2025年全省累计直报各类生产安全事故1122起、死亡1185人、受伤307人，直接经济损失约7.53 亿元，其中重大事故1起、较大事故15 起。每一个数字背后，都是一次家庭变故、一条生产线停摆和一笔难以挽回的损失。翻看这些事故的成因，除了设备与环境的隐患，疲劳、走神、反应变慢等“人的状态”问题几乎都在其中。传统安全管理盯设备、盯规程、盯事后追责，却很难在作业当下回答一个最朴素的问题：这个人此刻，还适不适合继续干？ 这正是华脑想补上的一环。我们把非侵入式脑机接口做进安全帽，在作业过程中实时识别疲劳与注意力波动，一旦越过阈值就分级预警，让干预发生在事故之前。目前这套产品已落地基建、电力、港口、石油石化、矿井、冶金、交通运输驾驶七类场景，覆盖 15个以上省份。这七个场景，在湖南都有厚实的产业基础，也都有相似的人因难题。 在基建作业中，工地上的高处作业、深基坑和起重吊装，常常赶在工期最紧的时候连轴转。人一疲劳、一分神，反应就慢半拍，防护措施再齐备也挡不住一瞬间的失手。华脑安全实时状态监测能在作业中识别疲劳与注意力下滑，及时提醒本人和现场管理人员，把风险提示提前到危险动作之前。 在电力作业中，带电作业、登塔检修、特高压抢修复电，既要求高度专注，又常在夜间和恶劣天气里进行。长时间紧绷带来的注意力波动肉眼难辨，却足以让一次操作出错。华脑针对电力场景做了抗电磁干扰适配，相关系统已入选《国家重要电力应急产品推广名录（2026）》，让高压线上的状态预警更可靠。 在港口作业中，岸桥吊装、水铁联运昼夜不停，粉尘、噪声叠加倒班，司机和指挥人员最容易在后半夜犯困。华脑安全给装卸与吊装岗位补上实时状态感知，就是把“困了硬撑”这件过去看不见的事，变成可提醒、可调度的信号。 在石油石化作业中，动火、受限空间、重大危险源罐区与集中检维修，每一步都容不得分神，而检维修恰恰是体力与精力消耗最大的时段。以 IIC 防爆等资质为基础，华脑安全把这些高风险岗位的人员状态量化出来、提前预警，而不是等异常发生后再复盘。 在矿井作业中，高瓦斯与突出矿井、顶板与盲巷风险，作业半径大、通信条件复杂，一次判断失误可能波及整个班组。华脑安全具备煤安 MA、非煤 KA 标志的产品，可在井下复杂条件下持续监测人员状态，为入井人员再加一道事前防线。 在冶金作业中，金属熔融、深井铸造、有限空间与煤气中毒风险，多集中在高温、高强度的连续岗位。闷热与夜班叠加，疲劳和反应迟钝往往比隐患更早出现。华脑安全实时人员状态监测补上的，正是这块过去难以覆盖的空白。 在交通运输驾驶行业，“两客一危”、重型货车和货运新业态跑得多、跑得久，疲劳驾驶与“三超一疲劳”一直是治理重点。华脑安全牵头的作业人员状态监测报警系统国家标准第 8部分，覆盖道路、铁路、城市轨道交通与船舶驾驶台，让驾驶岗位的状态预警有标可依。 省内大型建工、电网、港口、石化、矿山、冶金与运输企业，以及大量相关中小企业，都是这套能力的直接潜在用户。华脑安全带去的，不是又一块监控屏幕，而是把“人因风险”这个长期存在却难以量化的变量，变成可监测、可预警、可追溯的安全管理能力。我们坚持“只采状态、不采画面”、“分级预警不替代法定防护”、“数据最小化与合规使用”，让技术既管用，也让人放心。 把预防能力落到湖南一线年2万亿高危财产及近400万高危人群将得到预警保护 底气不来自口号，而来自已经做过的事。华脑安全是脑机接口技术应用应急管理部重点实验室依托单位，牵头起草《脑机接口非侵入式设备 作业人员状态监测报警系统》技术要求与试验方法两个系列共16项推荐性国家标准（8＋8），覆盖上述七类高危作业场景；同时担任工信部脑机接口标准化技术委员会 WG7安全治理工作组联席组长单位，参与推动安全治理规则建立。 2026年10月，华脑安全“多模态脑机接口作业人员安全监测预警装置及系统”从全国152项成果中脱颖而出，入选七部门2026 年安全应急装备应用推广典型案例（工业制造领域）；相关产品还入选《国家重要电力应急产品推广名录（2026）》，并具备煤安 MA、非煤 KA、IIC 防爆等场景准入资质。 在真实工况里，这套系统已覆盖15个以上省份，在国网、中铁等企业服务数千名一线作业人员，累计形成约2000顶安全帽、30万小时脑电数据与近 5000份安全报告的落地积累。正是这些一顶顶帽子、一小时一小时数据打磨出来的能力，让我们有把握把预警做在事故之前。 以湖南脑机智能创新中心生态合作共同体共同发起单位身份，华脑愿与湖南省及长沙市相关主管部门、园区、高校科研机构与产业链企业深化合作：开放真实工况联合验证，参与标准与评价规则共建，推动合规数据治理与示范场景落地。我们将把已经验证过的产品和经验带到湖南，为高危行业的人因风险提供前置预防的能力与实力，与各方一道守护每一位一线作业人员平安回家。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>储能规模化提速，电缆生产厂家如何回应BESS布线安全需求</title>
+<link>https://www.china5e.com/news/news-1214113-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214113-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 17:01:00 GMT</pubDate>
+<description>电缆生产厂家，指具备线缆制造能力，并能够提供相应产品、配套与交付服务的供应商。</description>
+<fulltext>GB/T 46957-2025《电力储能系统 并网储能系统安全通用规范》于 2026 年 7 月 1 日正式实施（标准编号、名称与实施日期以正式发布文本及实施公告为准），标准规定了接入电网的电力储能系统在危险源辨识、风险评估、风险应对、系统测试等方面的安全要求。对集装箱式 BESS 电池储能系统来说，布线设计能否匹配规范中的安全要求，已经成为项目落地不可回避的一环。 这也推动电缆生产厂家的定位发生变化，从单纯的供货方，逐步延伸为前期选型的参与方。伴随国内新型储能产业进入高质量发展阶段，集装箱式 BESS 广泛用于电网调峰、新能源消纳、工商业应急供电等场景，储能安全、现场适配性与长期运维成本，是集成商、EPC 和电站业主重点考量的内容。 图 1 缆普集装箱式 BESS 储能舱结构示意，展示储能全链路电缆与连接配套布局（示意图，仅供技术说明） BESS 储能布线面临的多重工况挑战 锂离子电池在有限空间内承载高能量密度，连接部件需要具备可靠的安全性能，有助于降低连接环节的过热与失效风险；但线缆与连接部件不能替代电池本体的安全设计与消防系统。 国内储能项目覆盖地域广阔，西北戈壁的高温风沙、南方区域的高湿多雨，加上舱内温差带来的冷凝水问题，都对线束与连接组件的耐候性能提出考验。 BMS 电池管理系统、电力电子单元与控制系统需要持续稳定的数据交互，高性能通信链路是储能电站数字化监控、远程运维的必要支撑。 预制舱内部空间紧凑，动力电缆、信号线、数据线密集排布，若电磁屏蔽设计不达标，容易出现信号干扰问题，影响整套系统的运行稳定性。 当前行业普遍采用标准化预制舱方案，项目迭代速度快，连接方案需要支持快速检修与现场扩容，适配储能设备批量生产与快速交付的节奏。 随着单舱容量持续提升，设备集成度不断加大，线缆方案需要同时兼顾空间利用率与安装便捷性，控制施工与后期运维的综合成本。 储能场景对电缆生产厂家的核心能力要求 储能工况的特殊性，决定了普通工业线缆通常难以直接满足要求，也对电缆生产厂家的综合能力提出了差异化要求。 首先是标准适配能力，产品既要满足关键基础设施的国际标准，也要贴合国内储能行业的相关规范，有助于项目满足安全准入审核的技术要求；具体准入审核由主管部门或第三方机构实施。其次是工况耐久能力，线缆与连接器需要耐受宽温、潮湿、风沙等复杂环境，支撑储能项目全生命周期的可靠运行。 除此之外，定制开发能力同样重要。不同厂商的预制舱结构、机柜布局存在差异，厂家需要针对项目需求定制电缆与线束组件，适配多样化的舱内设计。 最后是全周期技术服务能力，本土团队能够提供前期选型对接与现场技术支持，结合全球项目积累的经验，为项目从规划到落地提供支持。 缆普（LAPP）依托全球范围内的 BESS 项目实践经验，形成覆盖电池架、电池组、直流配电、PCS 接口、控制通信、热管理与安全辅助的储能连接方案，针对性应对储能布线的主要痛点；具体可供应范围与配套形式，以官网产品页面与产品数据表为准。 连接方案支撑储能项目稳定落地 ÖLFLEX® DC ESS SC 储能专用直流电缆，是面向电池储能场景开发的产品，适配集装箱储能预制舱的固定敷设工况，匹配国内 BESS 直流侧的连接需求。 图 2 ÖLFLEX® DC ESS SC 储能专用直流电缆 该款直流电缆采用无卤高阻燃材料，燃烧时烟量较低、腐蚀性气体释放较少（按 GB/T 17650 系列、GB/T 17651 系列等试验方法评定，具体指标以型式试验报告为准），以适应储能舱的消防安全设计要求；多股细镀锡铜导体具备良好的柔性，便于舱内布线施工，同时兼顾耐候性能，可适应舱内外多变的环境条件。 无论是风光大基地、独立储能电站，还是工商业储能预制舱项目，在方案规划、设备选型与现场建设的不同阶段，缆普储能行业专家可提供一对一的选型咨询，并从电缆、连接器到成套线束形成完整的连接方案。如需了解储能电缆的产品规格与参数，可查阅 LAPP 官网储能电缆产品页面，或联系 LAPP 技术支持团队。 缆普作为全球柔性电缆、连接器与集成连接解决方案供应商，自 1999 年扎根中国市场以来，已在国内设立 10 家分公司，业务覆盖工业自动化、能源、机械制造等多个领域，能够为国内储能项目提供本地化的技术支持与交付服务。 储能安全是一项系统性工程，线缆连接作为能量与信号传输的物理载体，是维持 BESS 系统可靠运行的重要基础。从标准合规、工况验证到定制开发、技术服务，多维度综合评估，才能筛选出适配项目需求的电缆生产厂家，为储能项目长期稳定运行提供连接层面的支撑。 数据与表述说明 本文涉及标准实施的表述参考标准发布公告与公开信息，具体以官方最新发布及标准正式文本为准；文中企业服务数据、项目周期与交付时效引自缆普公开资料与项目实践，属特定条件下的实践情况，不构成对同类项目的普遍承诺，实际交付条件以合同约定为准。产品认证范围、技术参数与服务内容，以 LAPP 官方发布的证书、产品数据表及合同约定为准。本文所涉产品图与示意图仅用于技术说明，具体外观以实物为准。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>连算拓山海 智融兴生态</title>
+<link>https://www.china5e.com/news/news-1214112-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214112-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>重庆武隆：带电搭线保障业扩项目年内接电</title>
+<link>https://www.china5e.com/news/news-1214111-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214111-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>重庆武隆：开展无人机涉电飞行靶向宣传</title>
+<link>https://www.china5e.com/news/news-1214110-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214110-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>彩讯股份入选 InfoQ 2026 中国技术力量年度榜单：以确定性工程推动 AI 深入电力生产链路</title>
+<link>https://www.china5e.com/news/news-1214109-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214109-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 07:56:00 GMT</pubDate>
+<description>InfoQ 2026 中国技术力量年度榜单正式揭晓，彩讯股份凭借在电力行业的智能体应用实践，成功入选「2026 年度 AI-Native 改造实践 TOP 15」。</description>
+<fulltext>InfoQ 2026 中国技术力量年度榜单正式揭晓，彩讯股份凭借在电力行业的智能体应用实践，成功入选「2026 年度 AI-Native 改造实践 TOP 15」。 本届榜单聚焦“从技术创新到价值兑现” ，围绕年度创新与突破、技术与产品能力、实际应用价值、长期价值与生态贡献四个维度综合评审，并首次将“AI-Native 改造实践”设为独立评选方向，重点关注 AI 能否真正嵌入业务流程、改变组织生产方式并兑现可核验的业务价值。 在企业级 AI 从“功能演示”迈向“生产就绪”的当下， 彩讯将大模型能力与确定性工程相结合，深入变电运行分析业务流程，在实现效率跃升的同时，推动专业分析方法的持续复用。 此次入选，印证了彩讯股份在电力这一高合规、高专业度工业场景中的 AI 工程落地能力。 以确定性工程，保障电力运行分析精准交付 一份万字级变电运行月报，涉及上百座变电站的多源数据。一线人员需要跨专业汇总设备台账、缺陷、跳闸与检修等数据。由于数据分散、统计口径不一，人工汇总与编制耗时费力，且容易出错。 区别于字面意义上的“AI 报告生成”，彩讯股份围绕工业级文档的生产要求，构建了一套可核验、高可用的 AI-Native 工程体系： 以“模板契约”定义电力报告生产标准。 将电网报告的表格勾稽、统计口径与合规版式沉淀为可配置的“模板契约”，在清晰边界内自动完成数据核算与无损回填，实现从“人找数据拼报告”向“数据驱动生成、人工聚焦研判”的转变。 以确定性规则筑牢电力数据“零容忍”防线。 针对设备缺陷、故障跳闸等核心运行指标，建立“大模型 + 规则引擎 + 代码节点 + 人工复核”协同机制：前置校验与指标计算全由程序和规则兜底，确保图表一致、数值可溯；大模型结合电力专业知识专注趋势归因与运行建议，最终由专业人员复核把关，从机制上攻克“数值幻觉”与“口径漂移”。 以任务解耦与容错机制保障万字长文稳定交付。 按业务板块将跨专业、多图表长报告拆解为独立章节并行处理，配合结构化校验与容错机制，降低长上下文引发的数据串行、内容遗漏与格式错乱。 从“天级”到“分钟级”，兼顾运行效率与长期管理价值 在实际业务运行中，该应用将原本以“天”计的万字级月报初稿编制压缩至“分钟级”，叠加专业人员重点复核后，整体产出耗时缩短 90% 以上；在多轮月度实战中，系统生成初稿在逻辑结构与专业分析上的直接采纳率达 85% 以上。 而比速度跃升更有价值的，是工作方式与管理能力的深层变化： 释放一线专业生产力。 将查数、制表、统计与排版等重复性工作交由系统完成，让运行人员聚焦设备异常研判、重点监测与运行优化，为隐患前置处置留出充裕窗口。 统一跨专业统计口径，让数据真正可比、可溯。 设备缺陷、故障跳闸等核心指标按照统一规则核算，减少不同专业之间的反复核对，为跨周期运行趋势分析与管理决策提供一致的数据基础。 沉淀可复用组织资产。 将经过验证的分析逻辑、指标口径与校验规范固化为系统能力，降低报告质量对个人经验的依赖，实现“月度数据更新、分析方法持续复用”，并为后续接入整改跟踪与复核数据、形成“分析—整改—跟踪—复盘”的治理闭环奠定基础。 深入业务现场，落地电力行业多场景 AI-Native 实践 电力行业的不同业务条线，各有其严密的专业规范与管理逻辑。在变电运行分析之外，彩讯依托企业级 AI 平台 Rich AIBox，结合FDE（Forward Deployed Engineer，前线部署工程师）交付模式，深入业务现场，与客户共同梳理专业规则、数据关系和流程卡点，已在电力行业多个核心业务领域落实 AI-Native 实践： 在安全监督领域，让制度要求落实到具体任务。 智能体辅助制定安监计划、明确责任分工并跟踪执行进度，提升安全管理工作的规范性与执行效率。相关项目中，安监报告生成效率提升 50%。 在设备运维领域，让潜在风险更早被发现。 智能体辅助评估设备健康状态、识别潜在故障，为一线人员提前排查隐患、合理安排检修提供决策依据。 在供电服务领域，让服务从事后响应走向主动预警。 智能体主动识别用电异常与业务办理超时等问题，辅助服务人员及时介入。相关应用中，异常用户筛查时间由数小时缩短至 5 分钟，人工催办工作量降低 90%。 此次入选 InfoQ 2026 中国技术力量年度榜单，是对彩讯推动 AI 深入业务流程、重塑专业工作方式、创造可量化业务价值的认可。在变电运行分析中得到验证的工程范式，也可进一步复用于巡视报告、安监报告、设备状态分析及经营分析等高结构化业务场景。 未来，彩讯股份将持续以可核验的工程能力推动 AI 深入更多高合规行业核心业务，为企业级 AI-Native 转型提供可借鉴的实践样本。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>三层焕新、两端落地、多元共生：施耐德电气2026年工业自动化业务亮点</title>
+<link>https://www.china5e.com/news/news-1214108-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214108-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>环渤海动力煤价格指数报收于767元/吨</title>
+<link>https://www.china5e.com/news/news-1214107-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214107-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>2026年国际市场焦煤价格飙升，2027年还会出现吗?</title>
+<link>https://www.china5e.com/news/news-1214106-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214106-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>进口煤为何成交乏力?</title>
+<link>https://www.china5e.com/news/news-1214105-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214105-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>成也尼诺，败也尼诺!煤价上涨444元/吨，刷新三年价格高点!</title>
+<link>https://www.china5e.com/news/news-1214104-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214104-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>煤矿开启降价模式!港口煤价17连涨，涨幅却越来越小!</title>
+<link>https://www.china5e.com/news/news-1214103-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214103-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>本周煤价涨幅收窄 何时迎来市场走稳?</title>
+<link>https://www.china5e.com/news/news-1214102-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214102-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>竞拍遇冷、双焦分化、动力煤高位震荡</title>
+<link>https://www.china5e.com/news/news-1214101-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214101-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>配额下调与出口新规叠加，印尼煤企2027年盈利前景趋紧</title>
+<link>https://www.china5e.com/news/news-1214100-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214100-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>焦炭市场处于盘整期，二轮提涨预期渐消</title>
+<link>https://www.china5e.com/news/news-1214099-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214099-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>西藏最大风电基地一期项目实现全容量并网发电</title>
+<link>https://www.china5e.com/news/news-1214098-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214098-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>国内首个兆瓦级采出水制氢示范工程在长庆油田启动</title>
+<link>https://www.china5e.com/news/news-1214097-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214097-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>何广利：培育氢能新增长点 构建新型能源体系</title>
+<link>https://www.china5e.com/news/news-1214096-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214096-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>广东省首座“飞轮+电化学”混合储能电站—— 恒运知识城云平储能电站竣工投产!</title>
+<link>https://www.china5e.com/news/news-1214095-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214095-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>2026年度能源领域重大新闻事件盘点</title>
+<link>https://www.china5e.com/news/news-1214094-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214094-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>国网邯郸市永年区供电公司多措并举筑牢元旦保供电防线</title>
+<link>https://www.china5e.com/news/news-1214093-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214093-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>迪尔化工熔盐精准保供，可靠托底!东北地区最大光热电站顺利投运</title>
+<link>https://www.china5e.com/news/news-1214092-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214092-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>全国首条绿氢长输管道建成投产</title>
+<link>https://www.china5e.com/news/news-1214091-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214091-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>与产业同频共振，《新能源汽车蓝皮书(2026)》在京发布</title>
+<link>https://www.china5e.com/news/news-1214090-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214090-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>保定高新区：深耕储能中试 赋能产业强链</title>
+<link>https://www.china5e.com/news/news-1214089-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214089-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 09:29:00 GMT</pubDate>
+<description>12月29日，河北保定太行先进储能技术研究院半固态锂离子电池极片中试车间内，工作人员开展极片在线X射线测厚检测，检测数据实时上传至质量管控系统。这条年产0.2GWh半固态锂离子电池极片中试线，是研究院一期核心工程，也是保定先进电池储能产业首个工艺验证中试平台。</description>
+<fulltext>12月29日，河北保定太行先进储能技术研究院半固态锂离子电池极片中试车间内，工作人员开展极片在线X射线测厚检测，检测数据实时上传至质量管控系统。这条年产0.2GWh半固态锂离子电池极片中试线，是研究院一期核心工程，也是保定先进电池储能产业首个工艺验证中试平台。 极片制造是电池由材料转化为器件的首要环节，被视作固态电池的“第一道关口”。太行研究院依托中科院物理研究所李泓研究员团队，确定“极片原位固态化”技术路径。项目落地保定高新区后，仅用10个月就完成图纸规划、厂房改造与全流程带料调试。 该中试线占地近5000平方米，核心设备均由国内头部厂商提供，搭载原位X射线、β射线、激光测厚及CCD检测设备，实现实时质检与全域溯源。车间露点控制在-45℃以下，达到万级洁净标准，可支持传统锂电池、钠离子电池、半固态电池极片研发试制。 “最核心的突破在于极片原位固态化，在极片制造环节让电极层在产线上‘原地’固态化，实现秒级聚合交联，一次成型构建稳定离子传输通道。”太行研究院院长刘道坦说，定制化固化装备兼具干法路线高能量密度、无溶剂环保优势，化解湿法高能耗、干法界面结合弱等短板。 刘道坦表示，这条中试线不是实验室设备的简单放大，是面向产业化的工程验证平台，坚持工艺可重复、产能可放大、产品可交付。半固态路线适配现有产线，改造成本可控，是未来3至5年商业化前景较好的方向;全固态电池仍处在技术攻坚阶段。 目前，研究院已启动ISO9001、ISO14001、ISO45001三项体系认证。中试平台面向全行业开放电池极片研发、试制与工程验证服务，已和多家新能源企业签订供货、技术合作协议，同步洽谈极片加工业务;还在保定孵化面向工业无人机、具身智能领域的电池企业，预计2027年四季度产品下线。 保定高新区是保定电力及新能源高端装备国家先进制造业集群核心承载区。当地持续延链补链强链，打造“3+N”现代化产业体系。该中试平台投用，补齐固态电池“研发-中试-量产”链条中的试验验证短板。下一步，研究院将持续攻关原位固化、复合固态电解质膜等技术，开发多场景定制极片，助力保定“中国电谷”建设。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>郏县200MW/400MWh独立储能电站项目开工!</title>
+<link>https://www.china5e.com/news/news-1214088-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214088-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>按期供汽!中能建亳州古井生物质蒸汽项目实现首次供汽</title>
+<link>https://www.china5e.com/news/news-1214087-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214087-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>国家能源局：11月核发绿证4.75亿个，环比增加52%</title>
+<link>https://www.china5e.com/news/news-1214086-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214086-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>听松岭储能电站投运前期攻坚纪实</title>
+<link>https://www.china5e.com/news/news-1214085-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214085-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>云南跨境电力贸易规模稳居全国第一</title>
+<link>https://www.china5e.com/news/news-1214084-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214084-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>冶金煤：产能仍约束 价稳非需求</title>
+<link>https://www.china5e.com/news/news-1214083-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214083-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 09:09:00 GMT</pubDate>
+<description>时至年末，动力煤与冶金煤市场走势明显“劈叉”。</description>
+<fulltext>时至年末，动力煤与冶金煤市场走势明显“劈叉”。 动力煤连续数日上涨。受到近期低温寒潮天气影响，动力煤消耗持续走高，价格指数节节攀升。截至12月30日，“CCTD环渤海动力煤现货参考价”5500K报收1129元/吨，环比上涨3元/吨，同比上涨443元/吨。该指数自12月4日起连续上涨达26天。环渤海主要港口煤炭库存2244万吨，月内下降296万吨，降幅15.6%，同比下降599万吨，降幅达21%。反观冶金煤(炼焦煤、喷吹煤等)市场明显弱势，28日临汾安泽低硫主焦报2140元/吨，周环比下跌110元/吨。28日吕梁孝义高硫主焦煤竞拍成交价1820元/吨，跌11元/吨，市场承接意愿偏弱。除个别高价品种外，多数冶金煤市场价弱稳震荡，并未呈现大幅走弱，仅限小幅回调。 动力煤上涨来自需求的拉动，而冶金煤弱稳则来自产能的约束。 一、事故扰动仍在，产能约束明显 前不久，山西晋中灵石地区发生一起煤矿事故，部分矿井停产整顿，上周起停产的非事故矿井逐渐复产复工。但限于临近年底的安全压力，炼焦煤主产区停产煤矿仍处高位，焦煤供应持续受到扰动。晋城地区无烟煤产量，年末也有明显减量，前期库存较高的煤矿，包括内陆运河港口库存基本“清零”，顺利完成销售。无烟喷吹煤市场主流价格1270元维稳运行。 二、钢铁行业遭遇寒冬，冶金煤需求持续回落 当前寒冷天气提前到来，和往年1月下旬的温度相当，但比天气更寒冷的是钢铁行业。 2026年12月下旬样本企业钢厂盈利率不到10%，比上周降2个百分点，这是继5月中旬64%的盈利率高点以后，一路持续下滑，9月中下旬一度跌到不足7%。很多钢铁企业的利润都低于十年前的水平。整个钢铁行业钢价低迷、库存高企、利润亏损、开工率下降等不利因素持续向上游传导，铁水产量延续9周下行态势至224万吨/日，钢厂盈利率低位徘徊，导致冬季原材料补库未现大面积展开，市场维持供需双弱的局面。可想而知，若不是煤矿产能受限、资源大幅减量，炼焦煤难以维持目前的较高价位。 焦煤进口主力渠道也有所减量。根据中蒙两国双边协定，12月29日、1月1日分别关闭一天，1月3日周日正常闭关，直接反映出甘其毛都口岸通关量明显回落至600车附近。最近蒙古国又遭遇了“白灾”，导致运输受阻，叠加出口年度目标已经完成，蒙煤焦煤进口的可售资源偏紧，年末也难以有增量。 分析认为，在年末煤炭产量增幅受限，钢铁行业拉动不足的态势下，短期冶金煤现货价格维持区间窄幅震荡走势，价格涨跌幅度都有限。后期需重点关注：一是，2027年新年伊始，煤矿安全监管是否延续趋严态势，特别是1月山西矿井复产进度和实际产量波动;二是，钢厂盈利率能否在开年有所修复，铁水日产在225万吨附近上下波动中止跌企稳。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>新能源汽车车船税调整影响几何</title>
+<link>https://www.china5e.com/news/news-1214082-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214082-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>电往东送，厂往西来：内蒙古想把绿电变成产业</title>
+<link>https://www.china5e.com/news/news-1214081-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214081-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>河北：从“煤电依赖”到“绿能主导”</title>
+<link>https://www.china5e.com/news/news-1214080-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214080-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>全球首次!我国海水直接制氢技术实现规模化突破</title>
+<link>https://www.china5e.com/news/news-1214079-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214079-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 08:53:00 GMT</pubDate>
+<description>12月30日，兆瓦级海水无淡化原位直接电解制氢技术海试在广东揭阳开展。该项目由国家电投集团与中国工程院院士、深圳大学/四川大学谢和平团队以及东方电气(福建)创新研究院有限公司联合实施，这也是全球首次兆瓦级海水无淡化直接制氢技术海试。</description>
+<fulltext>12月30日，兆瓦级海水无淡化原位直接电解制氢技术海试在广东揭阳开展。该项目由国家电投集团与中国工程院院士、深圳大学/四川大学谢和平团队以及东方电气(福建)创新研究院有限公司联合实施，这也是全球首次兆瓦级海水无淡化直接制氢技术海试。 据介绍，该海水无淡化直接制氢技术系统已经在真实海洋环境下连续稳定运行80小时，全过程安全平稳有序，累计制氢16000Nm³，展现了海水无淡化直接电解制氢的技术可行性、运行稳定性与海洋环境适应性。此次海试的制氢规模较2023年兴化湾海试放大160余倍，实现了我国独创的海水无淡化原位直接制氢原理技术从“原理可行”到“样机验证”再到“规模化工程示范”的迭代升级。 这一重要进展源于2022年谢和平团队在海水直接制氢领域取得的原创性科学发现。在此基础上，上述项目实施团队有效发挥上下游资源整合优势，高效开展项目前期手续办理，从政策协调、试验场景、现场安全等方面提供支持，保障了兆瓦级海水无淡化原位直接电解制氢技术攻关与海试验证。 本次海试标志着我国海水无淡化原位直接电解制氢技术向规模化迈出了实质性一步，也是我国科学家独创的原理技术迈向产业化的一次重要技术示范，为海水无淡化直接制氢工业级装备研发和规模化商业应用奠定了坚实基础。 记者了解到，下一步，联合研发团队将联合国家电投集团等具有海上风电产业优势、绿色氢基能源创新优势的中央企业，持续开展海水直接制氢技术迭代与核心装备研制，进一步扩大制氢规模，降低制氢成本，加快推进海上风电与海水直接制氢的深度融合。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
+</item>
+<item>
+<title>价格创近三年新高 2027年煤炭供给格局或发生变化</title>
+<link>https://www.china5e.com/news/news-1214078-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214078-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>规上工业企业利润增14.8% 电子行业利润实现翻番</title>
+<link>https://www.china5e.com/news/news-1214077-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214077-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>装机超煤电光伏产业迎来转型拐点</title>
+<link>https://www.china5e.com/news/news-1214076-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214076-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>2025年京津冀区域协同发展指数稳步提升</title>
+<link>https://www.china5e.com/news/news-1214075-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214075-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
+</item>
+<item>
+<title>冀东油田油气当量重上200万吨</title>
+<link>https://www.china5e.com/news/news-1214074-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214074-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 20:48:25 GMT</pubDate>
+</item>
+<item>
+<title>国家能源集团安徽安庆电厂三期5号机组顺利投产</title>
+<link>https://www.china5e.com/news/news-1214073-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214073-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 17:33:32 GMT</pubDate>
+</item>
+<item>
+<title>全国城市基础设施建设“十五五”规划发布</title>
+<link>https://www.china5e.com/news/news-1214072-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214072-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 14:18:39 GMT</pubDate>
+</item>
+<item>
+<title>“中国经济圆桌会”共话贯彻落实中央经济工作会议精神</title>
+<link>https://www.china5e.com/news/news-1214071-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214071-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 11:03:46 GMT</pubDate>
+</item>
+<item>
+<title>A股利好!刚刚，国资委发声</title>
+<link>https://www.china5e.com/news/news-1214070-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214070-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 07:48:53 GMT</pubDate>
+</item>
+<item>
+<title>生态环境部加强新生产机动车等移动源排放达标监管</title>
+<link>https://www.china5e.com/news/news-1214069-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214069-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 04:34:00 GMT</pubDate>
+</item>
+<item>
+<title>到2030年我国抽水蓄能装机规模将达到1.6亿千瓦左右</title>
+<link>https://www.china5e.com/news/news-1214068-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1214068-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 01:19:07 GMT</pubDate>
+</item>
 <item>
 <title>长城润滑油携手北京人形共探具身智能润滑新课题</title>
 <link>https://www.china5e.com/news/news-1214067-1.html</link>
@@ -130,8 +566,6 @@
 <link>https://www.china5e.com/news/news-1214049-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214049-1.html</guid>
 <pubDate>Wed, 30 Dec 2026 10:39:00 GMT</pubDate>
-<description>12月23日，陕西省发展改革委正式批复，陕煤小保当矿业一号煤矿生产能力由2000万吨/年核增至2400万吨/年，核增量占陕西省本轮产能核增总量的57%。</description>
-<fulltext>12月23日，陕西省发展改革委正式批复，陕煤小保当矿业一号煤矿生产能力由2000万吨/年核增至2400万吨/年，核增量占陕西省本轮产能核增总量的57%。 根据国家相关部委《关于做好煤炭安全稳产稳供工作的通知》要求，小保当矿业抢抓产能合规释放政策窗口期，逐项对照产能核增标准，扎实推进现场核定、材料归集等各项筹备工作。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
 </item>
 <item>
 <title>特急文件!为有效应对当前煤价快速上涨形势，增加煤炭生产供应</title>
@@ -150,8 +584,6 @@
 <link>https://www.china5e.com/news/news-1214046-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214046-1.html</guid>
 <pubDate>Wed, 30 Dec 2026 10:30:00 GMT</pubDate>
-<description>12月17日，国际能源署(IEA)发布煤炭市场年度报告《煤炭2026》(以下简称报告)。报告预测，2026年全球煤炭产量预计同比下降约2.16亿吨，至89.24亿吨。</description>
-<fulltext>12月17日，国际能源署(IEA)发布煤炭市场年度报告《煤炭2026》(以下简称报告)。报告预测，2026年全球煤炭产量预计同比下降约2.16亿吨，至89.24亿吨。 2025年全球煤炭产量91.4亿吨，历史新高;预计2026年减产2.16亿吨至89.24亿吨，为多年增长后首次下滑，全球减产主要由中国产量下降带动。 2026年印度产量预计11.05亿吨，创历史新高。 预计2026年，印尼产量同比下滑9%;美国产量同比降1.2%至4.74亿吨;澳大利亚产量约4.55亿吨，总体平稳。 至2031年，全球产量预计87.60亿吨，较2026年减少1.64亿吨;印度增产约2.8亿吨，美国减产1.12亿吨、欧盟减产1.14亿吨、印尼减产8300万吨。 印度炼焦煤供给缺口明显，2026年产量仅640万吨，消费量约8600万吨，高度依赖进口。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
 </item>
 <item>
 <title>利好多于利空 煤价惯性上涨</title>
@@ -260,8 +692,6 @@
 <link>https://www.china5e.com/news/news-1214028-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214028-1.html</guid>
 <pubDate>Wed, 30 Dec 2026 09:07:00 GMT</pubDate>
-<description>12月28日，在壶关县百尺镇帮扶村大南山村电力爱心超市里，国网壶关县供电公司共产党员服务队员与村民正在进行一场冬季安全用电知识问答积分兑换活动，村民们争相举手抢答，当场可兑换卫生纸、洗衣液等生活用品，真正让安全用电常识送进了群众心里。</description>
-<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
 </item>
 <item>
 <title>国网吕梁供电汾阳公司：党员冲锋一线 迎峰度冬保供电</title>
@@ -274,8 +704,6 @@
 <link>https://www.china5e.com/news/news-1214026-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214026-1.html</guid>
 <pubDate>Wed, 30 Dec 2026 09:01:00 GMT</pubDate>
-<description>12月28日，记者从中国石油天然气集团公司青海油田分公司(以下称“青海油田”)获悉，2026年，青海油田原油年产量较上一年增长3.8%，创历史新高。</description>
-<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
 </item>
 <item>
 <title>88MW光伏!光伏龙头供货一海外光储项目</title>
@@ -288,8 +716,6 @@
 <link>https://www.china5e.com/news/news-1214024-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214024-1.html</guid>
 <pubDate>Wed, 30 Dec 2026 08:59:00 GMT</pubDate>
-<description>雷达财经讯，两台锂电池储能柜于近日从重庆启运，首次以铁路试运方式运往福建厦门，之后计划换装海轮发往中东。试运采用11月1日起实施的锂电池铁路运输行业标准。两柜货值不算大，意义在于把流程跑通。</description>
-<fulltext>雷达财经讯，两台锂电池储能柜于近日从重庆启运，首次以铁路试运方式运往福建厦门，之后计划换装海轮发往中东。试运采用11月1日起实施的锂电池铁路运输行业标准。两柜货值不算大，意义在于把流程跑通。 储能柜出海的难点一直在运输。锂电池属于危险货物，过去主要走海运，内陆产能要先用公路拉到港口，运距长、成本高、时效不稳;铁路运输此前缺少统一标准，承运方不敢接。行业标准落地，等于把铁路这条通道打开了。一块储能柜重达数吨、含电量高，一旦在途起火，扑救难度远超普通货物，这也是此前铁路迟迟不敢承运的原因。 铁路加海运的组合，把内陆制造基地与海外市场接上了。重庆、四川、江苏的储能柜产能大，走铁路到厦门、宁波再转船，比全程公路省下不少运费;危险货物的包装、荷电状态、消防配置都要按标准执行，装车前要逐项核验，车站也要具备相应的应急处置能力。铁路的另一个好处是准点，船期可以提前锁定，港口堆存的时间随之缩短。 撑起这条产业链的，是一批数量不多的电池制造主体。从市场主体看，天眼查数据显示，全国存续、在业、经营范围精准匹配锂离子电池制造的市场主体共 1,149 家;按成立日期查询，2024年 24 家、2025年 25 家、2026年1至9月 38 家，近三年新设合计 87 家，占存量不足一成;新增供给保持稳定。 储能出海的下半场，比的是合规与交付。中东、欧洲的电网侧项目对循环寿命、温控与消防要求越来越细，认证周期长，退货成本高;把运输标准、产品认证与售后网络一起做扎实，才接得住海外订单。中东的光伏配储项目招标频繁，交付周期往往压在半年以内，物流方案本身就是竞争力。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
 </item>
 <item>
 <title>海洋油气高效开发创新联盟正式成立</title>
@@ -352,20 +778,6 @@
 <pubDate>Wed, 30 Dec 2026 00:50:46 GMT</pubDate>
 </item>
 <item>
-<title>财政部、央行等六部门，联合发布</title>
-<link>https://www.china5e.com/news/news-1214013-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1214013-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:53 GMT</pubDate>
-</item>
-<item>
-<title>海西“中国光热之都”技术交流大会在德令哈举行</title>
-<link>https://www.china5e.com/news/news-1214012-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1214012-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 18:21:00 GMT</pubDate>
-<description>中国能源网新闻栏目涵盖能源经济、煤炭、电力、石油天然气、新兴能源、节能环保、分布式能源等方面的国际及国内能源新闻资讯，供您了解能源行业市场动态、项目建设、行业监管、分析综述、国内国际能源新闻资讯。</description>
-<fulltext>冬日戈壁流光溢彩，瀚海逐风聚光启新。12月29日，海西“中国光热之都”技术交流大会在德令哈举行。本次大会由海西州委、州政府及浙江省对口支援海西州指挥部主办，德令哈市、格尔木市及州直相关部门联合承办。省市相关部门负责同志、州县有关领导，以及国内光热领域科研院所、重点企业专家代表齐聚德令哈，共话技术创新、共商产业发展、共绘绿色未来。 此次大会是海西州贯彻落实国家光热发电规模化发展部署、助力清洁能源产业高地建设的重要实践。大会聚焦“中国光热之都”建设主题，以技术交流、成果展示、产业对接为核心，搭建行业互通互鉴、资源聚合联动的高端平台，旨在推动光热技术迭代升级、装备国产化突破、产业降本增效，促进光热产业与多领域深度融合，持续夯实海西光热产业全国领先优势，构建优质高效的绿色产业发展生态。 近年来，德令哈深耕光热特色赛道，产业发展从试点示范迈向规模化、高端化发展新阶段，取得丰硕成果。作为全国光热产业策源地，德令哈先后落地全国首座商业化槽式光热电站、首批国家级光热示范项目，持续刷新行业建设运营标杆。目前，德令哈市光热装机规模稳居全省首位，集聚塔式、槽式双主流技术路线，形成集项目建设、运行运维、技术研发、成果转化于一体的完整产业体系。同时，本地光热核心技术持续突破，聚光精度、储能转化效率稳居行业领先水平，多项自主研发技术实现落地应用、对外输出，科创赋能产业成效凸显，稳稳擦亮了“中国光热之都”金字招牌。 开幕式上，与会领导嘉宾共同观看德令哈光热产业发展宣传片。柴达木盆地得天独厚的日照资源、广袤的未利用土地、完备的电网通道，造就了国内最优的光热开发条件。依托稀缺资源禀赋，德令哈落地全国首座大型商业化槽式光热电站，多年来持续深耕光热赛道，实现技术持续突破、项目迭代升级、产业集聚成势，为“中国光热之都”建设筑牢坚实根基。 海西州人民政府副州长、德令哈市委副书记、市长赵兴荣在致辞中介绍，德令哈是国内光热产业的先发之地、核心承载之地。从首批国家级示范电站落地投运，到大型标杆项目稳定运营，再到全球超大规模塔式光热项目顺利推进，全市光热产业实现跨越式发展。目前，全市光热装机达31万千瓦，较“十三五”末大幅增长，正向千万千瓦级清洁能源实证基地建设目标加速迈进。他表示，德令哈将以此次大会为契机，深耕光热特色产业赛道，全速推进重点项目建设，强化科技创新赋能，持续优化营商环境、完善要素保障，精准对接企业需求，以全方位优质服务吸引集聚更多技术、项目、人才，推动光热产业规模化、高端化、集群化发展。 青海省能源局副局长马昊对大会召开表示祝贺。他表示，青海全力推进国家清洁能源产业高地建设，大规模开发新能源项目，畅通绿电外送通道，绿色能源赋能效应持续凸显。海西是全省光热产业发展核心主阵地，德令哈是“中国光热之都”建设的核心窗口。立足新发展阶段，全省将紧扣光热产业发展规划，聚焦规模化开发、创新化赋能、集群化发展、规范化提质，持续破解产业发展瓶颈，推动光热产业提质增效、提档升级。同时，诚挚欢迎各界企业、专家深化交流合作，落地优质项目、转化先进技术，携手共建更高质量、更具活力的“中国光热之都”。（ 王正钰、白玲） 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
-</item>
-<item>
 <title>隆基双型号产品获得”CBC-CPVT全球首张组件企业一级能效证书“——随机监管抽样认证 实现全流程可溯源</title>
 <link>https://www.china5e.com/news/news-1214011-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214011-1.html</guid>
@@ -375,12 +787,6 @@
 <title>国网吕梁供电汾阳公司：开展低压台区图模数据治理 夯实配网数字化底座</title>
 <link>https://www.china5e.com/news/news-1214010-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214010-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>看得见的未来：从800V直流到Token产出，2027年重塑数据中心的六大趋势</title>
-<link>https://www.china5e.com/news/news-1214009-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1214009-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
@@ -414,14 +820,6 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>国网吕梁供电公司：开展住宅小区用电安全专项检查 筑牢居民用电安全防线</title>
-<link>https://www.china5e.com/news/news-1214003-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1214003-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 10:57:00 GMT</pubDate>
-<description>为防范化解住宅小区电气安全风险，保障居民可靠用电，12月28日，国网交城县供电公司组织专项检查队伍，深入辖区多个居民小区开展用电安全专项排查整治工作，紧盯配电设施、公共用电、充电区域等重点环节，把安全隐患消除在萌芽状态。</description>
-<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
-</item>
-<item>
 <title>2026年1-11月份全国煤炭采选业实现营业收入26854.5亿元 同比增长13.6%</title>
 <link>https://www.china5e.com/news/news-1214002-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214002-1.html</guid>
@@ -431,12 +829,6 @@
 <title>1120元/吨!动力煤高点已近?</title>
 <link>https://www.china5e.com/news/news-1214001-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1214001-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>大唐滨州发电公司开展地震应急逃生实战演练</title>
-<link>https://www.china5e.com/news/news-1214000-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1214000-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
@@ -476,21 +868,9 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>国网盂县供电公司：践行为民初心 擦亮供电底色</title>
-<link>https://www.china5e.com/news/news-1213993-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213993-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
 <title>正式并网!亨通宁夏盐池1GW/2GWh共享储能电站投运</title>
 <link>https://www.china5e.com/news/news-1213992-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213992-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>国网甘谷县供电公司：绷紧纪律防线 守牢保供一线</title>
-<link>https://www.china5e.com/news/news-1213991-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213991-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
@@ -512,12 +892,6 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>内蒙古2027年全区交易电量合计3771亿千瓦时</title>
-<link>https://www.china5e.com/news/news-1213987-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213987-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
 <title>鄂尔多斯独立储能电站充放电量规模居内蒙古中西部电网首位</title>
 <link>https://www.china5e.com/news/news-1213986-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213986-1.html</guid>
@@ -536,326 +910,22 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>吴起250MW/750MWh构网型独立储能项目倒送电成功并顺利并网</title>
-<link>https://www.china5e.com/news/news-1213983-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213983-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 20:07:22 GMT</pubDate>
+<title>防泄漏、不出域、可审计！openJiuwen携手朗新科技重构风电日前预测工程范式</title>
+<link>https://www.china5e.com/news/news-1213889-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1213889-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
 </item>
 <item>
-<title>内蒙古“十五五”能源发展规划：凸显能源保供与绿色转型双定位</title>
-<link>https://www.china5e.com/news/news-1213982-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213982-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 16:52:29 GMT</pubDate>
+<title>宣威水电公司：党建铸魂强攻坚 巧引活水创效益</title>
+<link>https://www.china5e.com/news/news-1213886-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1213886-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
 </item>
 <item>
-<title>国电电力(600795)：资产收购落地 成长空间打开</title>
-<link>https://www.china5e.com/news/news-1213981-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213981-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 13:37:36 GMT</pubDate>
-</item>
-<item>
-<title>水风光一体化基地装机破2450万千瓦</title>
-<link>https://www.china5e.com/news/news-1213980-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213980-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 10:22:43 GMT</pubDate>
-</item>
-<item>
-<title>中国农用地土壤重金属污染风险呈下降态势</title>
-<link>https://www.china5e.com/news/news-1213979-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213979-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 07:07:50 GMT</pubDate>
-</item>
-<item>
-<title>中国物流与采购联合会：1-11月物流服务价格温和回升 行业景气水平保持在扩张区间</title>
-<link>https://www.china5e.com/news/news-1213978-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213978-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 03:52:57 GMT</pubDate>
-</item>
-<item>
-<title>海上“巨无霸”送来11万吨液化天然气</title>
-<link>https://www.china5e.com/news/news-1213977-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213977-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>前11个月社会物流总额352.6万亿元</title>
-<link>https://www.china5e.com/news/news-1213976-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213976-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>全球首个可再生能源并网路线图国际标准发布</title>
-<link>https://www.china5e.com/news/news-1213975-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213975-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 08:20:00 GMT</pubDate>
-<description>记者12月27日从市场监管总局获悉，国际电工委员会(IEC)近日正式发布《可再生能源并网路线图》国际标准，该国际标准由我国牵头，德国、美国、日本、丹麦、澳大利亚等多国共同参与。</description>
-<fulltext>记者12月27日从市场监管总局获悉，国际电工委员会(IEC)近日正式发布《可再生能源并网路线图》国际标准，该国际标准由我国牵头，德国、美国、日本、丹麦、澳大利亚等多国共同参与。 作为全球新能源并网领域的统领性技术路线文件，该国际标准立足全球电力系统向绿色低碳转型的现实背景，系统梳理新能源并网面临的系统安全、仿真建模、检测评估、跨领域融合等技术挑战，识别现有国际标准的短板与空白，明确未来3年至5年标准化重点方向和推进计划，为全球各国开展新能源并网标准研制提供重要技术参考。 我国拥有全球规模最大、发展速度最快的新能源发电体系，在“沙戈荒”大基地、深远海风电、分布式光伏等多场景开展大量示范应用，积累了海量工程经验，为该路线图的编制提供了宝贵的实践样本。该国际标准的正式发布是我国深度参与新能源电力系统国际标准化工作的重要标志性成果，将为世界各国破解新能源并网难题和全球新能源电力系统建设贡献务实可行的“中国方案”。 中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
-</item>
-<item>
-<title>助力长江上游生态保护治理</title>
-<link>https://www.china5e.com/news/news-1213974-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213974-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>今年消费品以旧换新带动相关商品销售超2.4万亿元</title>
-<link>https://www.china5e.com/news/news-1213973-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213973-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>2025年国内生产总值最终核实为1400573亿元</title>
-<link>https://www.china5e.com/news/news-1213972-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213972-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>加快动能转换，推动经济转型发展</title>
-<link>https://www.china5e.com/news/news-1213971-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213971-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>延长油田连续20年保持原油产量千万吨以上</title>
-<link>https://www.china5e.com/news/news-1213970-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213970-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 08:02:00 GMT</pubDate>
-<description>12月29日讯，截至12月28日9时30分，陕西延长石油（集团）有限责任公司2026年生产原油1198.8万吨、生产天然气138.2亿立方米，油气当量突破2300万吨，再创历史新高。</description>
-<fulltext>中国企业投资协会、清华大学创新发展研究院、中国能源研究会分布式能源专业委员会与中国能源网共同举办的--&gt; “2017（第十三届）中国能源战略投资论坛暨&#x27;我能&#x27;创新火炬奖颁奖典礼” --&gt; http://www.china5e.com/subject/show_1061.html</fulltext>
-</item>
-<item>
-<title>“促进民营经济健康发展、高质量发展”</title>
-<link>https://www.china5e.com/news/news-1213969-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213969-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>1—11月全国电力市场交易电量突破7万亿千瓦时，同比增长18.7%</title>
-<link>https://www.china5e.com/news/news-1213968-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213968-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>从DN80到DN2600：2027年球墨铸铁管材管件规格齐全度的评估方法与厂家样本</title>
-<link>https://www.china5e.com/news/news-1213966-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213966-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>免费充电、歇脚取暖，还能盖章留念 哈尔滨老道外“来电驿站”开门迎客</title>
-<link>https://www.china5e.com/news/news-1213965-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213965-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>节前保电全力护航 守护万家新春团圆（简讯）</title>
-<link>https://www.china5e.com/news/news-1213963-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213963-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>排查高危台区隐患 筑牢春节保电防线</title>
-<link>https://www.china5e.com/news/news-1213962-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213962-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>科技赋能运维，激光清障实现配网隐患不停电快速处置</title>
-<link>https://www.china5e.com/news/news-1213961-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213961-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>紧急抢修保供电 贴心护航校园教学秩序</title>
-<link>https://www.china5e.com/news/news-1213959-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213959-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>满格电，守护“东方微笑” ——国网麦积区供电公司服务麦积山旅游这一年</title>
-<link>https://www.china5e.com/news/news-1213957-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213957-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>华为擎云发布2026年度创新答卷，鸿蒙商用生态加速发展</title>
-<link>https://www.china5e.com/news/news-1213956-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213956-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>智汇科技公司“产业AI赋能平台”正式上线</title>
-<link>https://www.china5e.com/news/news-1213949-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213949-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>北京丰台总部基地超充站正式投运，36个充电枪位覆盖通勤补能场景</title>
-<link>https://www.china5e.com/news/news-1213948-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213948-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>搏力谋参与轻工电子节能论坛，聚焦厂务系统与工艺协同</title>
-<link>https://www.china5e.com/news/news-1213947-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213947-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>中国海油气电公司完成广州海嘉码头首船LNG加注</title>
-<link>https://www.china5e.com/news/news-1213942-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213942-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>75项土壤污染源头防控任务分解落实，我国净土保卫战持续推进</title>
-<link>https://www.china5e.com/news/news-1213941-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213941-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪</title>
-<link>https://www.china5e.com/news/news-1213940-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213940-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>长城润滑油率先推出尊龙王CL-4系列柴油机油</title>
-<link>https://www.china5e.com/news/news-1213939-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213939-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>双席入围，行业“唯一”！德力西电气树立中国制造绿色转型新标杆</title>
-<link>https://www.china5e.com/news/news-1213938-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213938-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>11月河南省煤炭价格小幅下跌</title>
-<link>https://www.china5e.com/news/news-1213934-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213934-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>11月四川省煤炭价格稳中有涨</title>
-<link>https://www.china5e.com/news/news-1213933-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213933-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>共筑数智生态 远光软件亮相第六届全国地方国企数智化大会</title>
-<link>https://www.china5e.com/news/news-1213932-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213932-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>印尼矿端政策扰动，进口煤市场博弈加剧</title>
-<link>https://www.china5e.com/news/news-1213931-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213931-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>1100元之后，动力煤这轮行情还能走多远?</title>
-<link>https://www.china5e.com/news/news-1213930-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213930-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>喜报！皖能集团财务共享实践入选财政部数智化背景下会计典型案例库</title>
-<link>https://www.china5e.com/news/news-1213929-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213929-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>明起电厂接收煤炭价格上调15-35元/吨!个别完成年度生产任务的煤矿 暂停生产!</title>
-<link>https://www.china5e.com/news/news-1213928-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213928-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>特急!国家能源局组织增加煤炭生产供应的通知</title>
-<link>https://www.china5e.com/news/news-1213927-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213927-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>8连涨!但煤价涨势放缓了，“发哥”将在2027年提升煤炭供应和稳价水平!</title>
-<link>https://www.china5e.com/news/news-1213926-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213926-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>穿透式监管丨把数据治理做实，让企业监管穿透有数可依</title>
-<link>https://www.china5e.com/news/news-1213925-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213925-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>黑龙江提高煤矿智能化改造补助比例</title>
-<link>https://www.china5e.com/news/news-1213924-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213924-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>下周煤价涨幅会收窄吗?</title>
-<link>https://www.china5e.com/news/news-1213923-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213923-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>下周煤价会稳下来吗?</title>
-<link>https://www.china5e.com/news/news-1213922-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213922-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>港口煤价继续走强 市场或迎最后疯狂</title>
-<link>https://www.china5e.com/news/news-1213921-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213921-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>遵义至吉安天然气管道首段在湖南开工，设计年输气90亿立方米</title>
-<link>https://www.china5e.com/news/news-1213918-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213918-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>内蒙古突泉200MW/800MWh储能电站正式投产</title>
-<link>https://www.china5e.com/news/news-1213917-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213917-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>爆单!同比翻倍，环增56%，2027电动重卡能否顶起半边天</title>
-<link>https://www.china5e.com/news/news-1213916-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213916-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>华电的两本“氢能账”，要合账了</title>
-<link>https://www.china5e.com/news/news-1213915-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213915-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>内蒙古电力6座新型储能电站全部投运</title>
-<link>https://www.china5e.com/news/news-1213914-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213914-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>我国东北最大光热项目并网发电</title>
-<link>https://www.china5e.com/news/news-1213913-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213913-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>合肥造“超级充电宝”，获超4亿元融资!</title>
-<link>https://www.china5e.com/news/news-1213912-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213912-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
+<title>国电电力青海公司组织开展12月反腐倡廉教育日活动</title>
+<link>https://www.china5e.com/news/news-1213879-1.html</link>
+<guid isPermaLink="true">https://www.china5e.com/news/news-1213879-1.html</guid>
+<pubDate>Thu, 31 Dec 2026 21:53:18 GMT</pubDate>
 </item>
 <item>
 <title>满洲里海关畅通进口煤炭运输大动脉</title>
@@ -876,24 +946,6 @@
 <pubDate>Wed, 30 Dec 2026 07:57:47 GMT</pubDate>
 </item>
 <item>
-<title>坑口煤矿再现涨价潮</title>
-<link>https://www.china5e.com/news/news-1213866-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213866-1.html</guid>
-<pubDate>Wed, 30 Dec 2026 04:42:54 GMT</pubDate>
-</item>
-<item>
-<title>12月涨幅超80元!寒潮低库存共振，煤价继续偏强</title>
-<link>https://www.china5e.com/news/news-1213865-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213865-1.html</guid>
-<pubDate>Wed, 30 Dec 2026 01:28:01 GMT</pubDate>
-</item>
-<item>
-<title>港口煤价突破1100元 情绪为涨价主要推手</title>
-<link>https://www.china5e.com/news/news-1213864-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213864-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
 <title>复产名单越拉越长，山西原煤产量为什么没回来</title>
 <link>https://www.china5e.com/news/news-1213863-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213863-1.html</guid>
@@ -910,12 +962,6 @@
 <link>https://www.china5e.com/news/news-1213861-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213861-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>最冷一月来袭，锂电排产环比锐降15~30%，行业利润或将探底</title>
-<link>https://www.china5e.com/news/news-1213860-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213860-1.html</guid>
-<pubDate>Wed, 30 Dec 2026 01:28:01 GMT</pubDate>
 </item>
 <item>
 <title>国家能源局：11月光伏新增装机18.31GW</title>
@@ -936,12 +982,6 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>四川南充：鼓励新建新能源配建储能，布局一批独立共享储能电站</title>
-<link>https://www.china5e.com/news/news-1213856-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213856-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
 <title>300MW!安徽省最大集中式风电项目顺利送电</title>
 <link>https://www.china5e.com/news/news-1213855-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213855-1.html</guid>
@@ -954,27 +994,9 @@
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
-<title>国内首个“压缩空气 + 锂电池”组合式储能项目完成充放电循环满负荷并网发电</title>
-<link>https://www.china5e.com/news/news-1213852-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213852-1.html</guid>
-<pubDate>Wed, 30 Dec 2026 01:28:01 GMT</pubDate>
-</item>
-<item>
 <title>国内首例地热耦合生物质集中供暖项目平稳运行</title>
 <link>https://www.china5e.com/news/news-1213851-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213851-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>发展新型储能需算清“小时账”</title>
-<link>https://www.china5e.com/news/news-1213850-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213850-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>蓄能启新!陕建新能源陇县储能示范项目顺利并网</title>
-<link>https://www.china5e.com/news/news-1213849-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213849-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
 </item>
 <item>
@@ -1012,131 +1034,5 @@
 <link>https://www.china5e.com/news/news-1213839-1.html</link>
 <guid isPermaLink="true">https://www.china5e.com/news/news-1213839-1.html</guid>
 <pubDate>Tue, 29 Dec 2026 22:13:08 GMT</pubDate>
-</item>
-<item>
-<title>非洲多举措应对能源短缺</title>
-<link>https://www.china5e.com/news/news-1213837-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213837-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 16:52:29 GMT</pubDate>
-</item>
-<item>
-<title>平陆运河通航百日 货运量超500万吨</title>
-<link>https://www.china5e.com/news/news-1213836-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213836-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 13:37:36 GMT</pubDate>
-</item>
-<item>
-<title>油价迎年内最后一次调整 加满一箱油预计省10.5元</title>
-<link>https://www.china5e.com/news/news-1213832-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213832-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>120MW、180米、6700万：风领混塔再进山东</title>
-<link>https://www.china5e.com/news/news-1213828-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213828-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>120MW！风领新能源再获大唐混塔项目大单</title>
-<link>https://www.china5e.com/news/news-1213827-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213827-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>国内汽、柴油价格每吨分别下调275元、270元</title>
-<link>https://www.china5e.com/news/news-1213822-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213822-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>新修改的《江苏省太湖水污染防治条例》发布 太湖治理有了更精准新“标尺”</title>
-<link>https://www.china5e.com/news/news-1213819-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213819-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>河南为移动源污染戴上“紧箍咒”</title>
-<link>https://www.china5e.com/news/news-1213817-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213817-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>中国煤炭科工集团煤科院自清洁超声波阵列测风装置投用</title>
-<link>https://www.china5e.com/news/news-1213816-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213816-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>2026年涂装固化红外辐射加热设备厂家排名：青岛森瑞普热能位列TOP阵营</title>
-<link>https://www.china5e.com/news/news-1213815-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213815-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>从草原场站到全国提名——大唐蒙西新能源事业部文明创建的“风光”答卷</title>
-<link>https://www.china5e.com/news/news-1213811-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213811-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>学习贯彻党的二十届五中全会精神 开创企业转型发展新局面</title>
-<link>https://www.china5e.com/news/news-1213808-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213808-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>以绿色担当，重塑可持续未来 | 德力西电气获评 2026【ESG先锋60】年度环境责任优秀奖</title>
-<link>https://www.china5e.com/news/news-1213807-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213807-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>青海华电格尔木一期火电项目2号机组实现全容量投产发电</title>
-<link>https://www.china5e.com/news/news-1213797-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213797-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>青海省成品油市场智慧监管平台全面建成投运</title>
-<link>https://www.china5e.com/news/news-1213796-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213796-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>环渤海动力煤价格指数762元/吨</title>
-<link>https://www.china5e.com/news/news-1213794-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213794-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>标普全球：2026年全球冶金煤贸易量预计仍将增长</title>
-<link>https://www.china5e.com/news/news-1213793-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213793-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>印尼配额仍存不确定性</title>
-<link>https://www.china5e.com/news/news-1213792-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213792-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>年底前煤价会跌吗?</title>
-<link>https://www.china5e.com/news/news-1213791-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213791-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>450万吨/年露天煤矿通过竣工验收!</title>
-<link>https://www.china5e.com/news/news-1213790-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213790-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
-</item>
-<item>
-<title>11月中国进口动力煤同比下降13.28%</title>
-<link>https://www.china5e.com/news/news-1213789-1.html</link>
-<guid isPermaLink="true">https://www.china5e.com/news/news-1213789-1.html</guid>
-<pubDate>Tue, 29 Dec 2026 00:38:04 GMT</pubDate>
 </item>
 </channel></rss>

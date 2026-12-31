@@ -4,15 +4,15 @@
 <link>https://www.cnmn.com.cn/ShowNewsList.aspx?id=43</link>
 <description>中国有色网重点新闻（id=43），XPath 自建源；2026-10-10 复核：h4 与 div.info 为同级兄弟，following-sibling 取日期正确，但日期格式为 2026/10/9（不补零），修 parse_dt 后才能入库</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:04:48 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 05:53:52 +0800</lastBuildDate>
 <atom:link href="http://127.0.0.1:8899/rss/site/cnmn_news.xml" rel="self" type="application/rss+xml"/>
 <ttl>60</ttl>
 <generator>hermes-site-feeds/1.0</generator>
 <item>
-<title>中国行业报协会成立40周年座谈会在京举行</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</guid>
-<pubDate>Mon, 28 Dec 2026 10:13:00 +0800</pubDate>
+<title>2026行业媒体发展年会在京召开</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476290</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476290</guid>
+<pubDate>Thu, 31 Dec 2026 20:39:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
@@ -20,6 +20,14 @@
 <title>中国共产党中国铝业股份有限公司第三次代表大会召开</title>
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476195</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476195</guid>
+<pubDate>Mon, 28 Dec 2026 10:13:00 +0800</pubDate>
+<category>矿产</category>
+<source>中国有色网·重点新闻</source>
+</item>
+<item>
+<title>中国行业报协会成立40周年座谈会在京举行</title>
+<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</link>
+<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476196</guid>
 <pubDate>Mon, 28 Dec 2026 10:13:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
@@ -157,14 +165,6 @@
 <link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476064</link>
 <guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476064</guid>
 <pubDate>Thu, 17 Dec 2026 10:10:00 +0800</pubDate>
-<category>矿产</category>
-<source>中国有色网·重点新闻</source>
-</item>
-<item>
-<title>中铝集团紧急驰援会宁地震灾区</title>
-<link>https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</link>
-<guid isPermaLink="true">https://www.cnmn.com.cn/ShowNews1.aspx?id=476063</guid>
-<pubDate>Thu, 17 Dec 2026 10:01:00 +0800</pubDate>
 <category>矿产</category>
 <source>中国有色网·重点新闻</source>
 </item>
